@@ -1,0 +1,12 @@
+---
+import {
+  smallMenu,
+  withBase,
+} from '../site.config.js'
+---
+
+{if smallMenu.length > 0}|
+{smallMenu.map(item => (
+  <a href={item.en.path}>{item.en.name}</a> |
+))}
+{endif}

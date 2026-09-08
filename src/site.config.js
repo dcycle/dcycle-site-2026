@@ -17,3 +17,16 @@ export const topMenus = [
     },
   },
 ];
+
+export const smallMenu = [
+  {
+    fr: {
+      name: 'Composantes',
+      path: '/no-robots/fr/composantes'
+    },
+    en: {
+      name: 'Components',
+      path: '/no-robots/en/components'
+    },
+  },
+];

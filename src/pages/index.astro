@@ -6,6 +6,7 @@ import NavbarClone from '../components/NavbarClone.astro'
 import Starfall from '../components/Starfall.astro'
 import { Image } from 'astro:assets';
 import patent from '../assets/images/patent-5996743/patent-white-on-transparent.png';
+import randomStuff from '../assets/images/hand-drawn-random-objects/5120469.png';
 const title = 'Home'
 ---
 
@@ -46,9 +47,14 @@ const title = 'Home'
             </div>
             <!-- Hero image -->
             <div class="column is-7">
-              <figure class="image">
-                <Image src={patent} alt="" />
-              </figure>
+              <div class="my-image-wrapper">
+                <figure class="image">
+                  <Image src={patent} alt="" />
+                </figure>
+                <div class="my-image-stuff" style="width: 79px; height: 65px; overflow: hidden;">
+                  <Image src={randomStuff} width="300" style="max-width: none; position: absolute; left: -93px; top: -141px;" alt="..." />
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1218,7 +1224,13 @@ const title = 'Home'
 </Layout>
 
 <style>
-  figure.image {
+  .my-image-wrapper {
+    position: relative;
     margin: 0 10rem;
+  }
+  .my-image-stuff {
+    position: absolute;
+    top: 0;
+    left: 0;
   }
 </style>

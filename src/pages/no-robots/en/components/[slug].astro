@@ -1,0 +1,27 @@
+---
+import Layout from '../../../layouts/Minimal.astro'
+// src/pages/no-robots/en/components/[slug].astro
+export async function getStaticPaths() {
+  const files = import.meta.glob('/src/components/*.astro', { eager: true });
+
+  return Object.entries(files).map(([path, mod]) => {
+    const slug = path.split('/').pop()!.replace('.astro', '');
+    return {
+      params: { slug },
+      props: { title: (mod as any).title ?? null },
+    };
+  });
+}
+
+const { title, description } = Astro.props;
+---
+<html>
+  <head>
+    <title>{title ?? 'Untitled'}</title>
+    <meta name="robots" content="noindex">
+  </head>
+  <body>
+    {title && <h1>{title}</h1>}
+    <p>{description}</p>
+  </body>
+</html>

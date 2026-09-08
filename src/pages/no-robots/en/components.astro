@@ -1,0 +1,13 @@
+---
+import Layout from '../../../layouts/Default.astro'
+
+const componentFiles = Object.keys(import.meta.glob('../../../components/*.astro'))
+  .map((path) => path.split('/').pop())
+  .sort()
+---
+
+<Layout title="Components">
+  <ul>
+    {componentFiles.map((name) => <li>{name}</li>)}
+  </ul>
+</Layout>
