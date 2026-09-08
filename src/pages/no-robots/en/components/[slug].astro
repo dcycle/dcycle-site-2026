@@ -1,16 +1,11 @@
 ---
-import Layout from '../../../layouts/Minimal.astro'
+import { getComponentFiles } from '../../../../lib/components.js'
 // src/pages/no-robots/en/components/[slug].astro
 export async function getStaticPaths() {
-  const files = import.meta.glob('/src/components/*.astro', { eager: true });
-
-  return Object.entries(files).map(([path, mod]) => {
-    const slug = path.split('/').pop()!.replace('.astro', '');
-    return {
-      params: { slug },
-      props: { title: (mod as any).title ?? null },
-    };
-  });
+  return getComponentFiles().map(({ slug, title, description }) => ({
+    params: { slug },
+    props: { title, description },
+  }))
 }
 
 const { title, description } = Astro.props;

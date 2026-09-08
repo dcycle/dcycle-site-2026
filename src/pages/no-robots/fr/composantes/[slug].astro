@@ -1,0 +1,22 @@
+---
+import { getComponentFiles } from '../../../../lib/components.js'
+// src/pages/no-robots/fr/composantes/[slug].astro
+export async function getStaticPaths() {
+  return getComponentFiles().map(({ slug, title, description }) => ({
+    params: { slug },
+    props: { title, description },
+  }))
+}
+
+const { title, description } = Astro.props;
+---
+<html>
+  <head>
+    <title>{title ?? 'Untitled'}</title>
+    <meta name="robots" content="noindex">
+  </head>
+  <body>
+    {title && <h1>{title}</h1>}
+    <p>{description}</p>
+  </body>
+</html>
