@@ -6,6 +6,7 @@
       "@components/*": ["src/components/*"],
       "@layouts/*": ["src/layouts/*"],
       "@lib/*": ["src/lib/*"],
+      "@assets/*": ["src/assets/*"],
       "@site.config.js": ["src/site.config.js"]
     }
   }
