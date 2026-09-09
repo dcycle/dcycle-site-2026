@@ -1,6 +1,6 @@
 ---
 import { ViewTransitions } from 'astro:transitions'
-import { withBase } from '../site.config.js'
+import { siteName, withBase } from '@site.config.js'
 import Footer from '../components/Footer.astro'
 import BackToTop from '../components/BackToTop.astro'
 import Navbar from '@components/Navbar.astro'
@@ -23,7 +23,7 @@ const {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Krypton {'- ' + title}</title>
+    <title>{siteName} {'- ' + title}</title>
     <ViewTransitions />
 
     <!-- Google Tag Manager -->
