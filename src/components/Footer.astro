@@ -5,6 +5,9 @@ import {
   withBase,
 } from '../site.config.js'
 import FooterSmallMenu from './FooterSmallMenu.astro'
+const {
+  lang = 'en',
+} = Astro.props
 ---
 
 <footer class="krypton-footer">
@@ -75,7 +78,7 @@ import FooterSmallMenu from './FooterSmallMenu.astro'
     <!-- Made by -->
     <p class="coded-by">
       Designed and Coded by <a href="https://cssninja.io" target="_blank">Css Ninja</a>
-      <FooterSmallMenu />
+      <FooterSmallMenu lang={lang} />
     </p>
   </div>
 

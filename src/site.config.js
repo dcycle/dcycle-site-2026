@@ -5,7 +5,17 @@ export const siteName = 'Dcycle'
 // is served from a subpath (e.g. GitHub Pages project sites).
 export const withBase = (path) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}${path}`
 
-export const topMenus = [
+export const topMenu = [
+  {
+    fr: {
+      name: 'Services',
+      path: '/fr/services'
+    },
+    en: {
+      name: 'Services',
+      path: '/services'
+    },
+  },
   {
     fr: {
       name: 'Blogue',
@@ -30,3 +40,14 @@ export const smallMenu = [
     },
   },
 ];
+
+export const t = {
+  tagline: {
+    fr: 'Consultant numérique',
+    en: 'Digital Consultant',
+  },
+  subtitle: {
+    fr: 'Drupal, sites statiques, automatisation, assurance qualité, gestion de projet.',
+    en: 'Drupal, static site generation, automation, QA, project management.',
+  },
+};

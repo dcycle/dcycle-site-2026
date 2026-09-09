@@ -1,5 +1,12 @@
 ---
 import { withBase } from '../site.config.js'
+import { Image } from 'astro:assets';
+import logo from '../assets/images/dcycle-logo.png';
+import {
+  siteName,
+  topMenu,
+  withBase,
+} from '../site.config.js'
 ---
 
 <!-- Cloned navbar that comes in on scroll -->
@@ -11,8 +18,8 @@ import { withBase } from '../site.config.js'
     <!-- Brand -->
     <div class="navbar-brand">
       <a href={withBase('/')} class="navbar-item">
-        <img class="rotating" src={withBase('/img/logo/krypton-gradient.svg')} alt="" />
-        <span class="brand-name">Krypton</span>
+        <Image src={logo} width={300} alt={siteName} />
+        <span class="brand-name">{siteName}</span>
       </a>
       <!-- Responsive toggle -->
       <div class="navbar-burger" @click="openMobileMenu()">
@@ -59,6 +66,16 @@ import { withBase } from '../site.config.js'
             Telegram
           </a>
         </div>
+        {topMenu.map(menu => (
+          <div class="navbar-item is-nav-link">
+            <a class="is-centered-responsive" href={menu[lang].path}>{menu[lang].name}</a>
+          </div>
+        ))}
+        {other.map(item => (
+          <div class="navbar-item is-nav-link">
+            <a class="is-centered-responsive" href={withBase(item.path)}>{item.lang}</a>
+          </div>
+        ))}
         <!-- Sign up -->
         <div class="navbar-item is-nav-link">
           <a href="#" class="button k-button k-primary raised has-gradient slanted">
