@@ -1,7 +1,7 @@
 ---
 import { siteName, topMenu, withBase } from '../site.config.js'
 import { Image } from 'astro:assets'
-import logo from '../assets/images/dcycle-logo.png'
+import Logo from '@components/logo.astro'
 
 const {
   lang = 'en',
@@ -17,7 +17,7 @@ const {
   <!-- Brand -->
   <div class="navbar-brand">
     <a href={withBase('/')} class="navbar-item">
-      <Image src={logo} width={300} alt={siteName} />
+      <Logo />
       <span class="brand-name">{siteName}</span>
     </a>
     <!-- Responsive toggle -->
