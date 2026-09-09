@@ -29,6 +29,12 @@ Hamburger menu icon
         width: 30px;
         height: 30px;
 
+        .rotate {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
         &.active > .rotate {
             /*transform*/
             -webkit-transform: rotate(90deg);
