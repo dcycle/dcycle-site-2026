@@ -22,7 +22,7 @@ if [ -z "$DIGITALOCEAN_SSH_KEY" ]; then
 fi
 
 # Create a droplet
-DROPLET_NAME=docker-dcycle-site
+DROPLET_NAME=docker-dcycle-site-broken
 
 doctl compute droplet create "$DROPLET_NAME" --size 4gb --image ubuntu-24-04-x64 --ssh-keys "$DIGITALOCEAN_SSH_KEY"
 
