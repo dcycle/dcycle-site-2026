@@ -1,0 +1,66 @@
+---
+import { siteName, topMenu, withBase } from '../site.config.js'
+import { Image } from 'astro:assets'
+import Logo from '@components/logo.astro'
+import { resolveMenu } from '@lib/pages.js'
+
+const {
+  lang = 'en',
+  other = [],
+  pageId,
+  menuId,
+  menuClass = 'navbar-menu',
+  signupClass = 'navbar-item',
+} = Astro.props
+const menuItems = await resolveMenu(topMenu, lang)
+---
+
+<div class="container">
+  <!-- Brand -->
+  <div class="navbar-brand">
+    <a href={withBase('/')} class="navbar-item">
+      <Logo />
+      <span class="brand-name">{siteName}</span>
+    </a>
+    <!-- Responsive toggle -->
+    <div class="navbar-burger" @click="openMobileMenu()">
+      <div class="menu-toggle">
+        <div class="icon-box-toggle" :class=`{
+              'active': mobileOpen,
+              '': !mobileOpen
+          }`>
+          <div class="rotate">
+            <i class="icon-line-top"></i>
+            <i class="icon-line-center"></i>
+            <i class="icon-line-bottom"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Menu -->
+  <div id={menuId} class={menuClass} :class=`{
+        'is-active': mobileOpen,
+        '': !mobileOpen
+    }`>
+    <div class="navbar-end">
+      {menuItems.map(item => (
+        <div class="navbar-item is-nav-link">
+          <a class:list={['is-centered-responsive', { 'is-active': pageId && item.id === pageId }]} href={withBase(item.path)}>{item.name}</a>
+        </div>
+      ))}
+      {other.map(item => (
+        <div class="navbar-item is-nav-link">
+          <a class="is-centered-responsive" href={withBase(item.path)}>{item.lang}</a>
+        </div>
+      ))}
+      <!-- Sign up -->
+      <div class={signupClass}>
+        <a href="#" class="button k-button k-primary raised has-gradient slanted">
+          <span class="text">Register</span>
+          <span class="front-gradient"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

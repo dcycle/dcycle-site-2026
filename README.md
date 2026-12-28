@@ -7,13 +7,27 @@ https://github.com/cssninjaStudio/krypton
 
 ## Font
 
-
 Fredoka
 Designed by Milena Brandão, Hafontia
 https://fonts.google.com/specimen/Fredoka?categoryFilters=Sans+Serif:%2FSans%2FRounded
 Weight: medium: used for logo
 
 ![Krypton Screenshot](https://media.cssninja.io/products/krypton/product.png "Krypton")
+
+## images
+
+https://www.magnific.com/free-vector/hand-drawn-about-me-concept-with-happy-girl_13220662.htm#fromView=keyword&page=1&position=39&uuid=52861cb3-c8d3-4a5a-890c-0b3214a95fb2&track=ais_hybrid&query=Naive+line+drawing
+
+<a href="https://www.magnific.com/free-vector/hand-drawn-about-me-concept-with-happy-girl_13220662.htm#fromView=keyword&page=1&position=39&uuid=52861cb3-c8d3-4a5a-890c-0b3214a95fb2&track=ais_hybrid&query=Naive+line+drawing">Image by magnific</a>
+
+## Architecture
+
+### ./src/pages is the routing system.
+
+For example, ./src/pages/fr/index.astro and /src/pages/index.astro are very short. All they do is include the ./src/components/homepage.astro component.
+
+./src/components
+./src/content
 
 # 👋 Krypton
 

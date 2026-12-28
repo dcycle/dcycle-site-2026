@@ -1,0 +1,13 @@
+---
+import {
+  smallMenu,
+  withBase,
+} from '../site.config.js'
+const {
+  lang = 'en',
+} = Astro.props
+---
+
+{smallMenu.map(item => (
+  <> | <a href={withBase(item[lang].path)}>{item[lang].name}</a></>
+))}

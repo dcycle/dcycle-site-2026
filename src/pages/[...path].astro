@@ -1,0 +1,19 @@
+---
+// Publishes every page defined in ./src/content/pages, every blog post in
+// ./src/content/blog, and the redirects from the old blog's addresses.
+import Page from '@components/Page.astro'
+import BlogPost from '@components/BlogPost.astro'
+import { getPageStaticPaths } from '@lib/pages.js'
+import { getBlogStaticPaths } from '@lib/blog.js'
+import { withBase } from '@site.config.js'
+
+export async function getStaticPaths() {
+  return [...(await getPageStaticPaths()), ...(await getBlogStaticPaths())]
+}
+
+const { page, post, lang, redirectTo } = Astro.props
+if (redirectTo) return Astro.redirect(withBase(redirectTo), 301)
+---
+
+{page && <Page page={page} lang={lang} />}
+{post && <BlogPost post={post} lang={lang} />}

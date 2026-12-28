@@ -1,5 +1,10 @@
 ---
-import { withBase } from '../site.config.js'
+import NavbarCommon from './NavbarCommon.astro'
+const {
+  lang = 'en',
+  other = [],
+  pageId,
+} = Astro.props;
 ---
 
 <!-- Cloned navbar that comes in on scroll -->
@@ -7,67 +12,13 @@ import { withBase } from '../site.config.js'
   'is-active': scrolled,
   '': !scrolled
 }`>
-  <div class="container">
-    <!-- Brand -->
-    <div class="navbar-brand">
-      <a href={withBase('/')} class="navbar-item">
-        <img class="rotating" src={withBase('/img/logo/krypton-gradient.svg')} alt="" />
-        <span class="brand-name">Krypton</span>
-      </a>
-      <!-- Responsive toggle -->
-      <div class="navbar-burger" @click="openMobileMenu()">
-        <div class="menu-toggle">
-          <span class="icon-box-toggle" :class=`{
-                'active': mobileOpen,
-                '': !mobileOpen
-            }`>
-            <span class="rotate">
-              <i class="icon-line-top"></i>
-              <i class="icon-line-center"></i>
-              <i class="icon-line-bottom"></i>
-            </span>
-          </span>
-        </div>
-      </div>
-    </div>
-    <!-- Menu -->
-    <div id="cloneNavbarMenu" class="navbar-menu" :class=`{
-          'is-active': mobileOpen,
-          '': !mobileOpen
-      }`>
-      <div class="navbar-end">
-        <!-- Menu item -->
-        <div class="navbar-item is-nav-link">
-          <a class="is-centered-responsive" href={withBase('/token')}>Token</a>
-        </div>
-        <!-- Menu item -->
-        <div class="navbar-item is-nav-link">
-          <a class="is-centered-responsive" href={withBase('/ico')}>Ico</a>
-        </div>
-        <!-- Menu item -->
-        <div class="navbar-item is-nav-link">
-          <a class="is-centered-responsive" href={withBase('/roadmap')}>Roadmap</a>
-        </div>
-        <!-- Menu item -->
-        <div class="navbar-item is-nav-link">
-          <a class="is-centered-responsive" href={withBase('/blog')}>Media</a>
-        </div>
-        <!-- Menu item -->
-        <div class="navbar-item is-nav-link">
-          <a class="is-centered-responsive" href="#" target="_blank">
-            <img class="telegram" src={withBase('/img/logo/telegram.svg')} alt="" />
-            Telegram
-          </a>
-        </div>
-        <!-- Sign up -->
-        <div class="navbar-item is-nav-link">
-          <a href="#" class="button k-button k-primary raised has-gradient slanted">
-            <span class="text">Register</span>
-            <span class="front-gradient"></span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
+  <NavbarCommon
+    lang={lang}
+    other={other}
+    pageId={pageId}
+    menuId="cloneNavbarMenu"
+    menuClass="navbar-menu"
+    signupClass="navbar-item is-nav-link"
+  />
 </nav>
 <!-- /Cloned navbar -->

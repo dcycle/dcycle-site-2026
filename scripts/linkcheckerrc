@@ -1,0 +1,26 @@
+# Settings of the broken link checker, used by ./scripts/ci.sh. See
+# https://linkchecker.github.io/linkchecker/man/linkcheckerrc.html
+
+[checking]
+threads=30
+timeout=30
+# Applies only to our own container, which sends a "LinkChecker" header. Other
+# sites get no more than a few requests per second.
+maxrequestspersecond=1000
+
+[filtering]
+# Links which are not checked, one regular expression per line.
+ignore=
+  # Drupal.org always answers 403 forbidden to link checkers.
+  [./]drupal\.org(/|$)
+  # Sample addresses in blog posts, which do not exist.
+  ^https?://([^/]+\.)?example\.(com|org|net)(:|/|$)
+  ^https?://(localhost|127\.0\.0\.1|0\.0\.0\.0)(:|/|$)
+
+[output]
+warnings=0
+status=0
+# Sample addresses such as http://0.0.0.0:PORT are errors even if ignored above,
+# because the port is not a number.
+ignoreerrors=
+  ^https?://0\.0\.0\.0:[A-Za-z] has.invalid.port

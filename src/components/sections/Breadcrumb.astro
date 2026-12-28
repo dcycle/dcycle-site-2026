@@ -1,0 +1,22 @@
+---
+import { z } from 'astro/zod'
+import { withBase } from '../../site.config.js'
+import { getPage } from '../../lib/pages.js'
+
+export const id = 'breadcrumb'
+export const args = z.object({ ids: z.array(z.string()) })
+
+// "ids" are the parent pages, in order. "current" is the title of the page
+// being viewed, which is always added at the end.
+const { ids, current, lang = 'en' } = Astro.props
+const parents = await Promise.all(ids.map((id) => getPage(id)))
+---
+
+<nav class="breadcrumb" aria-label={lang === 'fr' ? "Fil d'Ariane" : 'Breadcrumb'}>
+  <ul>
+    {parents.map(({ data }) => (
+      <li><a href={withBase(data.path[lang])}>{data.title[lang]}</a></li>
+    ))}
+    <li class="is-active"><span aria-current="page">{current}</span></li>
+  </ul>
+</nav>

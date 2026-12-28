@@ -1,0 +1,76 @@
+import { defineCollection, z } from 'astro:content';
+import { translated } from '../lib/schema.js';
+
+// Each project is a markdown file in ./src/content/projects.
+// Only the front matter is used; the markdown body is ignored.
+const projects = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: z.string(),
+    url: z.string().url().optional(),
+    tags: z.array(z.string()).default([]),
+    description: translated,
+  }),
+});
+
+const path = z.string().startsWith('/');
+
+// A section of a page. "structure" is the id of a file in
+// ./src/components/sections; the rest is passed to it (see ./src/lib/sections.js).
+const section = z.object({ structure: z.string() }).passthrough();
+
+// Each markdown file in ./src/content/pages is a page, published in each
+// language at the given path. Only the front matter is used.
+const pages = defineCollection({
+  type: 'content',
+  schema: z.object({
+    // Never change an id: menu items and other pages use it to refer to a page.
+    id: z.string(),
+    title: translated,
+    path: z.object({ fr: path, en: path }),
+    sections: z.array(section).default([]),
+    // True if the page has its own file in ./src/pages, like the homepage.
+    custom_route: z.boolean().default(false),
+  }),
+});
+
+// Each markdown file in ./src/content/studies is a case study. Only the front
+// matter is used.
+const studies = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: translated,
+    // Used by the case_studies_list section to choose which studies to list.
+    tags: z.array(z.string()).default([]),
+    // The client's website.
+    url: z.object({ fr: z.string().url(), en: z.string().url() }).optional(),
+  }),
+});
+
+// YAML reads an unquoted id such as 2026-05-04 as a date, and 17 as a number.
+const id = z.preprocess(
+  (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : String(value ?? '')),
+  z.string().min(1)
+);
+
+// Each markdown file in ./src/content/blog is a post. The body contains each
+// language after a marker such as <!-- lang: en -->.
+const blog = defineCollection({
+  type: 'content',
+  schema: z.object({
+    id,
+    // The original language of the post, which is also that of the title.
+    lang: z.enum(['en', 'fr']).default('en'),
+    title: z.string(),
+    // The title in the other language.
+    translated_title: z.string().optional(),
+    date: z.date().optional(),
+    tags: z.array(z.string()).default([]),
+    // Address on the old blog; its last part is used in the new address.
+    permalink: path,
+    // Other old addresses, which redirect to the post.
+    redirect_from: z.array(path).default([]),
+  }),
+});
+
+export const collections = { projects, pages, studies, blog };

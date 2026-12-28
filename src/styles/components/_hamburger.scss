@@ -29,7 +29,18 @@ Hamburger menu icon
         width: 30px;
         height: 30px;
 
-        &.active > span.rotate {
+        .rotate {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        &.active {
+            top: -6px;
+            left: -6px;
+        }
+
+        &.active > .rotate {
             /*transform*/
             -webkit-transform: rotate(90deg);
             -moz-transform: translate(0px, 0px) rotate(90deg);
@@ -38,14 +49,14 @@ Hamburger menu icon
             transform: translate(0px, 0px) rotate(90deg);
         }
 
-        &.active > span > i.icon-line-center {
+        &.active > .rotate > i.icon-line-center {
             visibility: hidden;
             width: 1px;
             height: 3px;
             left: 70%;
         }
 
-        &.active > span > i.icon-line-bottom {
+        &.active > .rotate > i.icon-line-bottom {
             margin: -2px 0 0 -10px;
             left: 50%;
             top: 12px;
@@ -58,7 +69,7 @@ Hamburger menu icon
             transform: translate(0px, 0px) rotate(135deg);
         }
 
-        &.active > span > i.icon-line-top {
+        &.active > .rotate > i.icon-line-top {
             margin: -2px 0 0 -10px;
             left: 50%;
             top: 12px;

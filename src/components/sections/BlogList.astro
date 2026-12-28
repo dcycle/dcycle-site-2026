@@ -1,0 +1,25 @@
+---
+import { withBase } from '../../site.config.js'
+import { getPosts, postDate, postPath, postTitle } from '../../lib/blog.js'
+import { formatDate } from '../../lib/text.js'
+
+export const id = 'blog_list'
+
+const { lang = 'en' } = Astro.props
+const posts = await Promise.all(
+  (await getPosts()).map(async (post) => ({
+    title: postTitle(post, lang),
+    date: postDate(post),
+    path: await postPath(post, lang),
+  }))
+)
+---
+
+<ul class="blog-list">
+  {posts.map(({ title, date, path }) => (
+    <li>
+      <time datetime={date.toISOString().slice(0, 10)}>{formatDate(date, lang)}</time>
+      <a href={withBase(path)}>{title}</a>
+    </li>
+  ))}
+</ul>

@@ -1,0 +1,17 @@
+---
+import { z } from 'astro/zod'
+import { getStudies } from '../../lib/studies.js'
+
+export const id = 'case_studies_list'
+export const args = z.object({ tags: z.array(z.string()).default([]) })
+
+// "tags" is optional: only the studies with at least one of them are listed.
+const { tags, lang = 'en' } = Astro.props
+const studies = await getStudies(lang, tags)
+---
+
+<ul>
+  {studies.map(({ data: { title, url } }) => (
+    <li>{url ? <a href={url[lang]}>{title[lang]}</a> : title[lang]}</li>
+  ))}
+</ul>
