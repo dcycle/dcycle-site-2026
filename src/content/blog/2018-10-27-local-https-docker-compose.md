@@ -117,7 +117,7 @@ We now need to tell our Nginx proxy that when it receives a request for domain s
 There are a few steps to this, most handled by our script:
 
 * Your project's `docker-compose.yml` file [should look something like this](https://github.com/dcycle/starterkit-drupal8site/blob/master/docker-compose.yml): it needs to contain the environment variable `VIRTUAL_HOST=${VIRTUAL_HOST}`. This takes the VIRTUAL_HOST environment variable that our script added to the `./.env` file, and makes it available inside the container.
-* Our script assumes that your project contains a [`./scripts/deploy.sh`]((https://github.com/dcycle/starterkit-drupal8site/blob/master/scripts/deploy.sh)) file, which deploys our project to a random, non-secure port.
+* Our script assumes that your project contains a [`./scripts/deploy.sh`](https://github.com/dcycle/starterkit-drupal8site/blob/master/scripts/deploy.sh) file, which deploys our project to a random, non-secure port.
 * Our script assumes that only the Nginx Proxy container is published on ports 80 and 443, so if these ports are already used by something else, you'll get an error.
 * Our script appends `VIRTUAL_HOST=starterkit-drupal8.local` to the `./.env` file.
 * Our script attempts to add `127.0.0.1 starterkit-drupal8.local` to our `/etc/hosts` file, which might require a password.
@@ -243,7 +243,7 @@ Nous devons maintenant dire à notre proxy Nginx que lorsqu'il reçoit une requ�
 Cela se fait en quelques étapes, dont la plupart sont prises en charge par notre script :
 
 * Le fichier `docker-compose.yml` de votre projet [devrait ressembler à ceci](https://github.com/dcycle/starterkit-drupal8site/blob/master/docker-compose.yml) : il doit contenir la variable d'environnement `VIRTUAL_HOST=${VIRTUAL_HOST}`. Celle-ci prend la variable d'environnement VIRTUAL_HOST que notre script a ajoutée au fichier `./.env`, et la rend disponible dans le conteneur.
-* Notre script suppose que votre projet contient un fichier [`./scripts/deploy.sh`]((https://github.com/dcycle/starterkit-drupal8site/blob/master/scripts/deploy.sh)), qui déploie notre projet sur un port aléatoire non sécurisé.
+* Notre script suppose que votre projet contient un fichier [`./scripts/deploy.sh`](https://github.com/dcycle/starterkit-drupal8site/blob/master/scripts/deploy.sh), qui déploie notre projet sur un port aléatoire non sécurisé.
 * Notre script suppose que seul le conteneur du proxy Nginx est publié sur les ports 80 et 443; si ces ports sont déjà utilisés par autre chose, vous obtiendrez donc une erreur.
 * Notre script ajoute `VIRTUAL_HOST=starterkit-drupal8.local` au fichier `./.env`.
 * Notre script tente d'ajouter `127.0.0.1 starterkit-drupal8.local` à notre fichier `/etc/hosts`, ce qui peut exiger un mot de passe.

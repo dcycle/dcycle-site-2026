@@ -37,4 +37,4 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build the site and check its internal links
-        run: ./scripts/ci.sh --internal-only
+        run: ./scripts/ci.sh
