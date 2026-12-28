@@ -15,9 +15,20 @@ ignore=
   [./]drupal\.org(/|$)
   # These sites also refuse link checkers, although their pages work in a browser.
   ^https?://([^/]+\.)?(stackoverflow|stackexchange|superuser|medium|amazon|nytimes)\.com(:|/|$)
-  # Sample addresses in blog posts, which do not exist.
+  # So do these pages.
+  ^https?://www\.namecheap\.com/?$
+  ^https?://blog\.kubernauts\.io/ingress-on-kubernetes-with-cert-manager-ad7d413d76f0$
+  # This run is no longer on GitHub.
+  ^https://github\.com/dcycle/starterkit-drupal-ddev/actions/runs/24841626768$
+  # Sample addresses in blog posts, which do not exist: example domains and IP
+  # addresses; names which only work on a local network, such as http://web or
+  # https://my-website.local; and placeholders such as MY_REPO_NAME.
   ^https?://([^/]+\.)?example\.(com|org|net)(:|/|$)
-  ^https?://(localhost|0\.0\.0\.0)(:|/|$)
+  ^mailto:[^@]+@example\.(com|org|net)$
+  ^https?://(0\.0\.0\.0|1\.2\.3\.4)(:|/|$)
+  ^https?://[^./:]+(:|/|$)
+  ^https?://[^/:]+\.(local|localhost|ddev\.site)\.?(:|/|$)
+  (?i)^https?://([^/]+/)*(my|mon)_[a-z]
 
 [output]
 warnings=0
