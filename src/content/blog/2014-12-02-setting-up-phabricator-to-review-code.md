@@ -19,8 +19,8 @@ Phabricator (no longer available) is a free open-source code review and workflow
 Step 1: install Phabricator and make it track a git repo
 ---------------------------
 
- * If you are just evaluating Phabricator you can use [these instructions](http://blog.dcycle.com/blog/79/installing-evaluation-version-phabricator) to set up an evaluation version in less than an hour.
- * Once that is done, [set up Phabricator to track a git repo](http://blog.dcycle.com/blog/80/setting-phabricator-track-git-repo).
+ * If you are just evaluating Phabricator you can use [these instructions](/en/blog/79/installing-evaluation-version-phabricator/) to set up an evaluation version in less than an hour.
+ * Once that is done, [set up Phabricator to track a git repo](/en/blog/80/setting-phabricator-track-git-repo/).
 
 Step 2: understand the difference between reviews and audits
 ------------------------------------------------------------
@@ -81,8 +81,8 @@ Phabricator (n'est plus disponible) est un système gratuit et à code source ou
 Étape 1 : installer Phabricator et lui faire suivre un dépôt git
 ---------------------------
 
- * Si vous ne faites qu'évaluer Phabricator, vous pouvez utiliser [ces instructions](http://blog.dcycle.com/blog/79/installing-evaluation-version-phabricator) pour mettre en place une version d'évaluation en moins d'une heure.
- * Une fois cela fait, [configurez Phabricator pour suivre un dépôt git](http://blog.dcycle.com/blog/80/setting-phabricator-track-git-repo).
+ * Si vous ne faites qu'évaluer Phabricator, vous pouvez utiliser [ces instructions](/fr/blogue/79/installing-evaluation-version-phabricator/) pour mettre en place une version d'évaluation en moins d'une heure.
+ * Une fois cela fait, [configurez Phabricator pour suivre un dépôt git](/fr/blogue/80/setting-phabricator-track-git-repo/).
 
 Étape 2 : comprendre la différence entre les révisions et les audits
 ------------------------------------------------------------

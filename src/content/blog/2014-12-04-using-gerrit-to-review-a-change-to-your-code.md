@@ -19,8 +19,8 @@ redirect_from:
 Step 1: install Gerrit and set up your git repo.
 ----------------------
 
- * Start by [installing a Gerrit server](http://blog.dcycle.com/blog/82) at http://gerrit.example.com:8080.
- * Then, [make sure you have a git repo](http://blog.dcycle.com/blog/82/setting-gerrit-centos-evaluation) on your Gerrit server.
+ * Start by [installing a Gerrit server](/en/blog/82/setting-gerrit-centos-evaluation/) at http://gerrit.example.com:8080.
+ * Then, [make sure you have a git repo](/en/blog/82/setting-gerrit-centos-evaluation/) on your Gerrit server.
 
 Step 2: set up your computer with `git-review`
 --------------
@@ -102,8 +102,8 @@ References
 Étape 1 : installer Gerrit et configurer votre dépôt git
 ----------------------
 
- * Commencez par [installer un serveur Gerrit](http://blog.dcycle.com/blog/82) à http://gerrit.example.com:8080.
- * Ensuite, [assurez-vous d'avoir un dépôt git](http://blog.dcycle.com/blog/82/setting-gerrit-centos-evaluation) sur votre serveur Gerrit.
+ * Commencez par [installer un serveur Gerrit](/fr/blogue/82/setting-gerrit-centos-evaluation/) à http://gerrit.example.com:8080.
+ * Ensuite, [assurez-vous d'avoir un dépôt git](/fr/blogue/82/setting-gerrit-centos-evaluation/) sur votre serveur Gerrit.
 
 Étape 2 : configurer votre ordinateur avec `git-review`
 --------------

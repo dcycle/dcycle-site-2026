@@ -15,7 +15,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-If you are using a [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module), and running simpletests against it in your continuous integration server using `drush test-run`, you might come across Simpletest output like this in your Jenkins console output:
+If you are using a [site deployment module](/en/blog/44/what-site-deployment-module/), and running simpletests against it in your continuous integration server using `drush test-run`, you might come across Simpletest output like this in your Jenkins console output:
 
     Starting test MyModuleTestCase.                                         [ok]
     ...
@@ -89,7 +89,7 @@ Now, all your tests which have this code will fail if there are any watchdog err
 
 <!-- lang: fr -->
 
-Si vous utilisez un [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module) et exécutez des simpletests sur celui-ci dans votre serveur d'intégration continue avec `drush test-run`, vous pourriez voir un résultat Simpletest comme celui-ci dans la sortie de console de Jenkins :
+Si vous utilisez un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) et exécutez des simpletests sur celui-ci dans votre serveur d'intégration continue avec `drush test-run`, vous pourriez voir un résultat Simpletest comme celui-ci dans la sortie de console de Jenkins :
 
     Starting test MyModuleTestCase.                                         [ok]
     ...

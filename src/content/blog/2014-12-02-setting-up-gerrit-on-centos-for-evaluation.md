@@ -16,7 +16,7 @@ redirect_from:
 
 [Gerrit](https://code.google.com/p/gerrit/) is a free open-source code review platform created by Google. Here is how to set up a quick, insecure version of Gerrit for evaluation.
 
-You might also be interested in Phabricator (no longer available) ([installing](http://blog.dcycle.com/blog/79), [linking with git](http://blog.dcycle.com/blog/80), and [reviewing code](http://blog.dcycle.com/blog/81)), another product which I am also evaluating for code review.
+You might also be interested in Phabricator (no longer available) ([installing](/en/blog/79/installing-evaluation-version-phabricator/), [linking with git](/en/blog/80/setting-phabricator-track-git-repo/), and [reviewing code](/en/blog/81/setting-phabricator-review-code/)), another product which I am also evaluating for code review.
 
 Step 1: get a new server
 ------------------------
@@ -60,12 +60,12 @@ Now you can visit gerrit.example.com:8080 and you will see the Gerrit dashboard!
 Next step
 --------
 
- * [Set up Gerrit with a git repo](http://blog.dcycle.com/blog/84/setting-gerrit-git-repo)
+ * [Set up Gerrit with a git repo](/en/blog/84/setting-gerrit-git-repo/)
 
 Next step
 ----
 
- * [Reviewing a code change with Gerrit](http://blog.dcycle.com/blog/85/using-gerrit-review-change-your-code)
+ * [Reviewing a code change with Gerrit](/en/blog/85/using-gerrit-review-change-your-code/)
 
 Resources
 ---------
@@ -76,7 +76,7 @@ Resources
 
 [Gerrit](https://code.google.com/p/gerrit/) est une plateforme de révision de code gratuite et à code source ouvert, créée par Google. Voici comment mettre en place rapidement une version non sécurisée de Gerrit pour l'évaluer.
 
-Vous pourriez aussi être intéressé par Phabricator (n'est plus disponible) ([l'installer](http://blog.dcycle.com/blog/79), [le lier à git](http://blog.dcycle.com/blog/80) et [réviser du code](http://blog.dcycle.com/blog/81)), un autre produit que j'évalue également pour la révision de code.
+Vous pourriez aussi être intéressé par Phabricator (n'est plus disponible) ([l'installer](/fr/blogue/79/installing-evaluation-version-phabricator/), [le lier à git](/fr/blogue/80/setting-phabricator-track-git-repo/) et [réviser du code](/fr/blogue/81/setting-phabricator-review-code/)), un autre produit que j'évalue également pour la révision de code.
 
 Étape 1 : obtenir un nouveau serveur
 ------------------------
@@ -120,12 +120,12 @@ Vous pouvez maintenant visiter gerrit.example.com:8080 et vous verrez le tableau
 Prochaine étape
 --------
 
- * [Configurer Gerrit avec un dépôt git](http://blog.dcycle.com/blog/84/setting-gerrit-git-repo)
+ * [Configurer Gerrit avec un dépôt git](/fr/blogue/84/setting-gerrit-git-repo/)
 
 Prochaine étape
 ----
 
- * [Réviser un changement de code avec Gerrit](http://blog.dcycle.com/blog/85/using-gerrit-review-change-your-code)
+ * [Réviser un changement de code avec Gerrit](/fr/blogue/85/using-gerrit-review-change-your-code/)
 
 Ressources
 ---------

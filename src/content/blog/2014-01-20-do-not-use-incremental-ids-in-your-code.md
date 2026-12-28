@@ -18,9 +18,9 @@ Drupal uses incremental IDs for such data as taxonomy terms and nodes, but not c
 
 But wait, you are thinking, I have only one environment: my production environment.
 
-Even if such is the case, there are advantages to be able to spawn new environments independently of the production environment [without cloning the database upstream](http://blog.dcycle.com/blog/48):
+Even if such is the case, there are advantages to be able to spawn new environments independently of the production environment [without cloning the database upstream](/en/blog/48/do-not-clone-database/):
 
- * Everything you need to create your website, minus the content, is under version control. The production database, being outside version control, should not be needed to install a new environment. See also "[what is a deployment module?](http://blog.dcycle.com/blog/44)".
+ * Everything you need to create your website, minus the content, is under version control. The production database, being outside version control, should not be needed to install a new environment. See also "[what is a deployment module?](/en/blog/44/what-site-deployment-module/)".
  * New developers can be up and running with a predictable environment and dummy content.
  * Your automated tests, using Drupal's Simpletest, by default deploy a new environment without cloning the database.
  * For predictable results in your continuous integration server, it is best to deploy a new envrionment. The production database is unpredictable and unversioned. If you test it, your test results will be unpredictable as well.
@@ -49,7 +49,7 @@ Example #2: filtering a view by taxonomy tag
 
 You might have a website which uses Drupal's default implementation of articles, with a tag taxonomy field. You might decide that all articles tagged with "blog" should appear in your blog, and you might create a new view, filtered to display all articles with the "blog" tag.
 
-Now, you might export your view into a [feature](https://drupal.org/project/features) and, perhaps, make your feature a dependency of a [site deployment module](http://blog.dcycle.com/blog/44) (so that enabling this module on a new environment will deploy your blog feature, and do everything else necessary to make your site unique, such as enabling the default theme, etc.).
+Now, you might export your view into a [feature](https://drupal.org/project/features) and, perhaps, make your feature a dependency of a [site deployment module](/en/blog/44/what-site-deployment-module/) (so that enabling this module on a new environment will deploy your blog feature, and do everything else necessary to make your site unique, such as enabling the default theme, etc.).
 
 It is important to understand that with this approach, you are in effect putting an incremental ID into code. You view is in fact filtering by the _ID of the "blog" taxonomy term as it happens to exist on the site used to create the view_. When creating the view, we have no idea what this ID is, but we are saying that in order for our view to work, the "blog" taxonomy term needs to be identical on all environments.
 
@@ -77,7 +77,7 @@ I myself made this very mistake with my own website code without realizing it. T
 Deploying a fix to an existing site
 -----------------------------------
 
-If you apply these practices from the start of a project, it is relatively straightforward. However, what if a site is already in production with several articles already labelled "blog" (as is the case on the Dcycle website itself)? In this case we need to incrementally deploy the fix. For this, a [site deployment module](http://blog.dcycle.com/blog/44) can be of use: in your site deployment module's `.install` file, you can add a new update hook to update all your existing articles labelled "blog", something like:
+If you apply these practices from the start of a project, it is relatively straightforward. However, what if a site is already in production with several articles already labelled "blog" (as is the case on the Dcycle website itself)? In this case we need to incrementally deploy the fix. For this, a [site deployment module](/en/blog/44/what-site-deployment-module/) can be of use: in your site deployment module's `.install` file, you can add a new update hook to update all your existing articles labelled "blog", something like:
 
     /**
      * Use a machine name rather than an incremental ID to display blog items.
@@ -105,9 +105,9 @@ Drupal utilise des identifiants incrémentiels pour des données comme les terme
 
 Mais attendez, pensez-vous, je n'ai qu'un seul environnement : mon environnement de production.
 
-Même si c'est le cas, il y a des avantages à pouvoir créer de nouveaux environnements indépendamment de l'environnement de production, [sans cloner la base de données vers l'amont](http://blog.dcycle.com/blog/48) :
+Même si c'est le cas, il y a des avantages à pouvoir créer de nouveaux environnements indépendamment de l'environnement de production, [sans cloner la base de données vers l'amont](/fr/blogue/48/do-not-clone-database/) :
 
- * Tout ce qu'il vous faut pour créer votre site web, sauf le contenu, est sous contrôle de version. La base de données de production, étant à l'extérieur du contrôle de version, ne devrait pas être nécessaire pour installer un nouvel environnement. Voir aussi « [qu'est-ce qu'un module de déploiement?](http://blog.dcycle.com/blog/44) ».
+ * Tout ce qu'il vous faut pour créer votre site web, sauf le contenu, est sous contrôle de version. La base de données de production, étant à l'extérieur du contrôle de version, ne devrait pas être nécessaire pour installer un nouvel environnement. Voir aussi « [qu'est-ce qu'un module de déploiement?](/fr/blogue/44/what-site-deployment-module/) ».
  * Les nouveaux développeurs peuvent être opérationnels avec un environnement prévisible et du contenu factice.
  * Vos tests automatisés, avec le Simpletest de Drupal, déploient par défaut un nouvel environnement sans cloner la base de données.
  * Pour des résultats prévisibles dans votre serveur d'intégration continue, il vaut mieux déployer un nouvel environnement. La base de données de production est imprévisible et non versionnée. Si vous la testez, les résultats de vos tests seront imprévisibles eux aussi.
@@ -136,7 +136,7 @@ Exemple no 2 : filtrer une vue par étiquette de taxonomie
 
 Vous pourriez avoir un site web qui utilise la mise en œuvre par défaut des articles dans Drupal, avec un champ de taxonomie pour les étiquettes. Vous pourriez décider que tous les articles étiquetés « blog » doivent apparaître dans votre blogue, et créer une nouvelle vue, filtrée pour afficher tous les articles ayant l'étiquette « blog ».
 
-Vous pourriez ensuite exporter votre vue dans une [feature](https://drupal.org/project/features) et, peut-être, faire de votre feature une dépendance d'un [module de déploiement de site](http://blog.dcycle.com/blog/44) (de sorte qu'activer ce module dans un nouvel environnement déploie votre feature de blogue, et fasse tout ce qui est nécessaire pour rendre votre site unique, comme activer le thème par défaut, etc.).
+Vous pourriez ensuite exporter votre vue dans une [feature](https://drupal.org/project/features) et, peut-être, faire de votre feature une dépendance d'un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) (de sorte qu'activer ce module dans un nouvel environnement déploie votre feature de blogue, et fasse tout ce qui est nécessaire pour rendre votre site unique, comme activer le thème par défaut, etc.).
 
 Il est important de comprendre qu'avec cette approche, vous mettez en fait un identifiant incrémentiel dans le code. Votre vue filtre en réalité selon l'_identifiant du terme de taxonomie « blog » tel qu'il se trouve à exister sur le site utilisé pour créer la vue_. En créant la vue, nous n'avons aucune idée de cet identifiant, mais nous disons que pour que notre vue fonctionne, le terme de taxonomie « blog » doit être identique dans tous les environnements.
 
@@ -164,7 +164,7 @@ J'ai moi-même commis cette erreur avec le code de mon propre site web sans m'en
 Déployer une correction sur un site existant
 -----------------------------------
 
-Si vous appliquez ces pratiques dès le début d'un projet, c'est relativement simple. Mais qu'en est-il si un site est déjà en production avec plusieurs articles déjà étiquetés « blog » (comme c'est le cas du site web Dcycle lui-même)? Dans ce cas, nous devons déployer la correction de façon incrémentielle. Un [module de déploiement de site](http://blog.dcycle.com/blog/44) peut alors être utile : dans le fichier `.install` de votre module de déploiement de site, vous pouvez ajouter un nouveau hook de mise à jour pour mettre à jour tous vos articles existants étiquetés « blog », quelque chose comme :
+Si vous appliquez ces pratiques dès le début d'un projet, c'est relativement simple. Mais qu'en est-il si un site est déjà en production avec plusieurs articles déjà étiquetés « blog » (comme c'est le cas du site web Dcycle lui-même)? Dans ce cas, nous devons déployer la correction de façon incrémentielle. Un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) peut alors être utile : dans le fichier `.install` de votre module de déploiement de site, vous pouvez ajouter un nouveau hook de mise à jour pour mettre à jour tous vos articles existants étiquetés « blog », quelque chose comme :
 
     /**
      * Use a machine name rather than an incremental ID to display blog items.

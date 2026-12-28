@@ -19,7 +19,7 @@ Phabricator (no longer available) is a free open-source code review and workflow
 Step 1: install Phabricator
 ---------------------------
 
-If you are just evaluating Phabricator you can use [these instructions](http://blog.dcycle.com/blog/79/installing-evaluation-version-phabricator) to set up an evaluation version in less than an hour.
+If you are just evaluating Phabricator you can use [these instructions](/en/blog/79/installing-evaluation-version-phabricator/) to set up an evaluation version in less than an hour.
 
 Step 2: set up authentication
 -----------------------------
@@ -75,7 +75,7 @@ Note: when attempting to start the daemon, you may get "PHP missing extensions e
 Next step
 ----------
 
- * [Using Phabricator for code review](http://blog.dcycle.com/blog/81/setting-phabricator-review-code).
+ * [Using Phabricator for code review](/en/blog/81/setting-phabricator-review-code/).
 
 <!-- lang: fr -->
 
@@ -84,7 +84,7 @@ Phabricator (n'est plus disponible) est un système gratuit et à code source ou
 Étape 1 : installer Phabricator
 ---------------------------
 
-Si vous ne faites qu'évaluer Phabricator, vous pouvez utiliser [ces instructions](http://blog.dcycle.com/blog/79/installing-evaluation-version-phabricator) pour mettre en place une version d'évaluation en moins d'une heure.
+Si vous ne faites qu'évaluer Phabricator, vous pouvez utiliser [ces instructions](/fr/blogue/79/installing-evaluation-version-phabricator/) pour mettre en place une version d'évaluation en moins d'une heure.
 
 Étape 2 : configurer l'authentification
 -----------------------------
@@ -140,4 +140,4 @@ Note : en essayant de démarrer le démon, vous pourriez obtenir des erreurs d'e
 Prochaine étape
 ----------
 
- * [Utiliser Phabricator pour la révision de code](http://blog.dcycle.com/blog/81/setting-phabricator-review-code).
+ * [Utiliser Phabricator pour la révision de code](/fr/blogue/81/setting-phabricator-review-code/).

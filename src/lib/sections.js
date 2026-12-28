@@ -4,8 +4,8 @@
 //   export const id = 'my_section'
 //
 // Pages in ./src/content/pages can then use "- structure: my_section". Anything
-// else set there is passed to the section, along with "lang" and "current" (the
-// title of the page). A section can also export "args", a zod schema, to have
+// else set there is passed to the section, along with "lang", "current" (the
+// title of the page) and "page" (the page itself). A section can also export "args", a zod schema, to have
 // what the page sets checked; see IntroText.astro for an example.
 const files = import.meta.glob('../components/sections/*.astro', { eager: true })
 

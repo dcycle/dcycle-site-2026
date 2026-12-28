@@ -49,7 +49,7 @@ Now, locate the `.vmdk` image you're using, it should be something like:
 
     ~/.vagrant.d/boxes/coreos-alpha/752.1.0/virtualbox/coreos_production_vagrant_image.vmdk
 
-Changing its size is a painful process, and involves converting the box to another format, but the following commands should do it (taken from this [GitHub issue](https://github.com/mitchellh/vagrant/issues/2339)):
+Changing its size is a painful process, and involves converting the box to another format, but the following commands should do it (taken from this [GitHub issue](https://github.com/hashicorp/vagrant/issues/2339)):
 
     cd ~/.vagrant.d/boxes/coreos-alpha/752.1.0/virtualbox/
     VBoxManage clonehd coreos_production_vagrant_image.vmdk temp.vdi --format vdi
@@ -107,7 +107,7 @@ Maintenant, localisez l'image `.vmdk` que vous utilisez; ce devrait être quelqu
 
     ~/.vagrant.d/boxes/coreos-alpha/752.1.0/virtualbox/coreos_production_vagrant_image.vmdk
 
-Changer sa taille est un processus pénible, qui exige de convertir la machine dans un autre format, mais les commandes suivantes devraient faire l'affaire (tirées de ce [billet GitHub](https://github.com/mitchellh/vagrant/issues/2339)) :
+Changer sa taille est un processus pénible, qui exige de convertir la machine dans un autre format, mais les commandes suivantes devraient faire l'affaire (tirées de ce [billet GitHub](https://github.com/hashicorp/vagrant/issues/2339)) :
 
     cd ~/.vagrant.d/boxes/coreos-alpha/752.1.0/virtualbox/
     VBoxManage clonehd coreos_production_vagrant_image.vmdk temp.vdi --format vdi

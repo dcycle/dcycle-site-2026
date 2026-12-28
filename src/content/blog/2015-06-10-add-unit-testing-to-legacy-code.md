@@ -15,7 +15,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-**Edit, this blog post is deprecated, see [blog.dcycle.com/unit](https://blog.dcycle.com/unit) instead!**
+**Edit, this blog post is deprecated, see [blog.dcycle.com/unit](/en/blog/2019-10-16/unit-testing/) instead!**
 
 To me, modern code must be tracked by a continuous integration server, and must have automated tests. Anything else is legacy code, even if it was rolled out this morning.
 
@@ -26,7 +26,7 @@ This article will focus on a simple technique I use to bring legacy Drupal code 
 Unit vs. functional testing
 -----
 
-If you have already written automated tests for Drupal, you know about Simpletest and the concept of functional web-request tests with a temporary database: the vast majority of tests written for Drupal 7 code are based on the `DrupalWebTestCase`, which builds a Drupal site from scratch, often installing something like a [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module), using a temporary database, and then allows your test to make web requests to that interface. It's all automatic and temporary environments are destroyed when tests are done.
+If you have already written automated tests for Drupal, you know about Simpletest and the concept of functional web-request tests with a temporary database: the vast majority of tests written for Drupal 7 code are based on the `DrupalWebTestCase`, which builds a Drupal site from scratch, often installing something like a [site deployment module](/en/blog/44/what-site-deployment-module/), using a temporary database, and then allows your test to make web requests to that interface. It's all automatic and temporary environments are destroyed when tests are done.
 
 It's great, it really simulates how your site is used, but it has some drawbacks: first, it's a bit of a pain to set up: your continuous integration server needs to have a LAMP stack or spin up Vagrant boxes or Docker containers, you need to set up virtual hosts for your code, and most importantly, it's very time-consuming, because each test case in each test class creates a brand new Drupal site, installs your modules, and destroys the environment.
 
@@ -166,7 +166,7 @@ Notice that our return values are not meant to be complete: they only contain th
 Write a test
 -----
 
-It is now possible to write a unit test for our logic without requiring the database. You can copy the contents of [this sample unit test](http://blog.dcycle.com/blog/basic-unit-test) to your module folder as mymodule.test, add `files[] = mymodule.test` to your `mymodule.info`, enable the `simpletest` modules and clear your cache.
+It is now possible to write a unit test for our logic without requiring the database. You can copy the contents of [this sample unit test](/en/blog/37/basic-unit-test/) to your module folder as mymodule.test, add `files[] = mymodule.test` to your `mymodule.info`, enable the `simpletest` modules and clear your cache.
 
 There remains the task of actually writing the test: in your `testModule()` function, the following lines will do:
 
@@ -207,7 +207,7 @@ I do not recommend doing away entirely with functional, database, and web tests,
 
 <!-- lang: fr -->
 
-**Mise à jour : cet article est désuet, voir plutôt [blog.dcycle.com/unit](https://blog.dcycle.com/unit)!**
+**Mise à jour : cet article est désuet, voir plutôt [blog.dcycle.com/unit](/fr/blogue/2019-10-16/unit-testing/)!**
 
 Pour moi, le code moderne doit être suivi par un serveur d'intégration continue et avoir des tests automatisés. Tout le reste est du code patrimonial (legacy), même s'il a été livré ce matin.
 
@@ -218,7 +218,7 @@ Cet article porte sur une technique simple que j'utilise pour placer du code Dru
 Tests unitaires et tests fonctionnels
 -----
 
-Si vous avez déjà écrit des tests automatisés pour Drupal, vous connaissez Simpletest et le concept de tests fonctionnels par requêtes web avec une base de données temporaire : la grande majorité des tests écrits pour du code Drupal 7 sont basés sur `DrupalWebTestCase`, qui construit un site Drupal à partir de zéro, installe souvent quelque chose comme un [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module), avec une base de données temporaire, puis permet à votre test de faire des requêtes web à cette interface. Tout est automatique, et les environnements temporaires sont détruits une fois les tests terminés.
+Si vous avez déjà écrit des tests automatisés pour Drupal, vous connaissez Simpletest et le concept de tests fonctionnels par requêtes web avec une base de données temporaire : la grande majorité des tests écrits pour du code Drupal 7 sont basés sur `DrupalWebTestCase`, qui construit un site Drupal à partir de zéro, installe souvent quelque chose comme un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/), avec une base de données temporaire, puis permet à votre test de faire des requêtes web à cette interface. Tout est automatique, et les environnements temporaires sont détruits une fois les tests terminés.
 
 C'est formidable, cela simule vraiment la façon dont votre site est utilisé, mais il y a des inconvénients : d'abord, c'est un peu pénible à mettre en place; votre serveur d'intégration continue doit avoir une pile LAMP ou démarrer des machines Vagrant ou des conteneurs Docker, vous devez configurer des hôtes virtuels pour votre code et, surtout, cela prend beaucoup de temps, parce que chaque cas de test de chaque classe de test crée un tout nouveau site Drupal, installe vos modules, et détruit l'environnement.
 
@@ -358,7 +358,7 @@ Remarquez que nos valeurs de retour ne sont pas censées être complètes : elle
 Écrire un test
 -----
 
-Il est maintenant possible d'écrire un test unitaire pour notre logique sans avoir besoin de la base de données. Vous pouvez copier le contenu de [cet exemple de test unitaire](http://blog.dcycle.com/blog/basic-unit-test) dans le dossier de votre module sous le nom mymodule.test, ajouter `files[] = mymodule.test` à votre `mymodule.info`, activer le module `simpletest` et vider votre cache.
+Il est maintenant possible d'écrire un test unitaire pour notre logique sans avoir besoin de la base de données. Vous pouvez copier le contenu de [cet exemple de test unitaire](/fr/blogue/37/basic-unit-test/) dans le dossier de votre module sous le nom mymodule.test, ajouter `files[] = mymodule.test` à votre `mymodule.info`, activer le module `simpletest` et vider votre cache.
 
 Il reste à écrire le test lui-même : dans votre fonction `testModule()`, les lignes suivantes feront l'affaire :
 

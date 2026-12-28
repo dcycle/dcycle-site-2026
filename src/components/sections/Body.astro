@@ -1,0 +1,14 @@
+---
+// The markdown body of the page, for longer texts. It contains each language
+// after a marker such as <!-- lang: en -->, like blog posts.
+import LanguageContent from '../LanguageContent.astro'
+
+export const id = 'body'
+
+const { page, lang = 'en' } = Astro.props
+const { Content } = await page.render()
+---
+
+<div class="content blog-content">
+  <LanguageContent lang={lang}><Content /></LanguageContent>
+</div>

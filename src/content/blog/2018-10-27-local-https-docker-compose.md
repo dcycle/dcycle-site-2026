@@ -39,7 +39,7 @@ I often see questions related to setting up Let's Encrypt for local development.
 
 For local development, the Let's Encrypt folks suggest using [trusted, self-signed certificates instead](https://letsencrypt.org/docs/certificates-for-localhost/), which is what we are doing in our script.
 
-(If you are interested in setting up Let's Encrypt for a publicly-available domain, this article is not for you. You might be interested, instead, in [Letsencrypt HTTPS for Drupal on Docker](https://blog.dcycle.com/blog/170a6078/letsencrypt-drupal-docker/) and [Deploying Letsencrypt with Docker-Compose](http://blog.dcycle.com/blog/7f3ea9e1/letsencrypt-docker-compose/).)
+(If you are interested in setting up Let's Encrypt for a publicly-available domain, this article is not for you. You might be interested, instead, in [Letsencrypt HTTPS for Drupal on Docker](/en/blog/170a6078/letsencrypt-drupal-docker/) and [Deploying Letsencrypt with Docker-Compose](/en/blog/7f3ea9e1/letsencrypt-docker-compose/).)
 
 Make sure your project works _without_ https first
 -----
@@ -165,7 +165,7 @@ Je vois souvent des questions sur la mise en place de Let's Encrypt pour le dév
 
 Pour le développement local, les gens de Let's Encrypt suggèrent d'utiliser plutôt [des certificats autosignés de confiance](https://letsencrypt.org/docs/certificates-for-localhost/), ce que nous faisons dans notre script.
 
-(Si vous voulez mettre en place Let's Encrypt pour un domaine accessible au public, cet article n'est pas pour vous. Vous pourriez plutôt être intéressé par [HTTPS avec Letsencrypt pour Drupal sur Docker](https://blog.dcycle.com/blog/170a6078/letsencrypt-drupal-docker/) et [Déployer Letsencrypt avec Docker-Compose](http://blog.dcycle.com/blog/7f3ea9e1/letsencrypt-docker-compose/).)
+(Si vous voulez mettre en place Let's Encrypt pour un domaine accessible au public, cet article n'est pas pour vous. Vous pourriez plutôt être intéressé par [HTTPS avec Letsencrypt pour Drupal sur Docker](/fr/blogue/170a6078/letsencrypt-drupal-docker/) et [Déployer Letsencrypt avec Docker-Compose](/fr/blogue/7f3ea9e1/letsencrypt-docker-compose/).)
 
 Assurez-vous d'abord que votre projet fonctionne _sans_ https
 -----

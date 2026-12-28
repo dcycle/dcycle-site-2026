@@ -5,6 +5,10 @@ export const siteName = 'Dcycle'
 // age in years.
 export const blog_posts_fresh_time_months = 30
 
+// The contact form is displayed once this is set to the id of a form created at
+// https://formspree.io: the last part of its address, https://formspree.io/f/(id).
+export const formspree_form_id = ''
+
 // Prefixes a root-relative path (e.g. '/img/logo.svg') with the site's
 // deployed base path, so links and assets resolve correctly when the site
 // is served from a subpath (e.g. GitHub Pages project sites).

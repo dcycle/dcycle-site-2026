@@ -1,0 +1,54 @@
+---
+// A page of a tutorial, see ./src/lib/tutorials.js.
+import { withBase } from '../site.config.js'
+import { postPath, postTitle } from '../lib/blog.js'
+import { t } from '../lib/translate.js'
+import { tutorialPath, tutorialTitle } from '../lib/tutorials.js'
+import Layout from '../layouts/Default.astro'
+import Navbar from './Navbar.astro'
+import NavbarClone from './NavbarClone.astro'
+import Breadcrumb from './sections/Breadcrumb.astro'
+import LanguageContent from './LanguageContent.astro'
+import OutOfDateWarning from './OutOfDateWarning.astro'
+import PostDate from './PostDate.astro'
+
+const { page, post, previous, next, lang = 'en' } = Astro.props
+const title = tutorialTitle(page, lang)
+const { Content } = await page.render()
+const otherLang = lang === 'en' ? 'fr' : 'en'
+const other = [{ lang: otherLang, path: await tutorialPath(page, post, otherLang) }]
+const parent = { title: postTitle(post, lang), path: await postPath(post, lang) }
+const previousPath = previous && (await tutorialPath(previous, post, lang))
+const nextPath = next && (await tutorialPath(next, post, lang))
+---
+
+<Layout title={title} lang={lang} other={other}>
+  <div class="media-wrapper">
+    <section class="hero">
+      <div class="hero-head">
+        <NavbarClone lang={lang} other={other} pageId="blog" />
+        <Navbar lang={lang} other={other} pageId="blog" />
+      </div>
+      <div class="hero-body">
+        <div class="container">
+          <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title}</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="post-body">
+          <Breadcrumb ids={['home', 'blog']} parent={parent} current={title} lang={lang} />
+          <OutOfDateWarning post={post} lang={lang} />
+          <p><PostDate post={post} lang={lang} /></p>
+          <div class="content blog-content">
+            <LanguageContent lang={lang}><Content /></LanguageContent>
+          </div>
+          {previous && <p><a href={withBase(previousPath)} rel="prev">{t('previousPage', lang)} {tutorialTitle(previous, lang)}</a></p>}
+          {next && <p><a href={withBase(nextPath)} rel="next">{t('nextPage', lang)} {tutorialTitle(next, lang)}</a></p>}
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>

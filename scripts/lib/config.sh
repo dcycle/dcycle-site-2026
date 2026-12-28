@@ -12,5 +12,6 @@ CONTAINER=dcycle-site-2026
 # Where it is served.
 PORT=8082
 ORIGIN="http://127.0.0.1:$PORT"
-# The path the site is published at, for example "/dcycle-site-2026".
+# The path the site is published at: empty for the root of the domain, or for
+# example "/subfolder".
 BASE="$(sed -n "s/^const base = '\(.*\)';.*/\1/p" astro.config.mjs)"

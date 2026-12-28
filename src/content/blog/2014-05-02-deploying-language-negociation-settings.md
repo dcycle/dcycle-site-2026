@@ -13,7 +13,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-If you need to deploy language negociation settings, you can add something like this to your [site deployment module](http://blog.dcycle.com/blog/44).
+If you need to deploy language negociation settings, you can add something like this to your [site deployment module](/en/blog/44/what-site-deployment-module/).
 
     /**
      * Set URL language negociation
@@ -32,7 +32,7 @@ If you need to deploy language negociation settings, you can add something like 
 
 <!-- lang: fr -->
 
-Si vous devez déployer des paramètres de négociation de langue, vous pouvez ajouter quelque chose comme ceci à votre [module de déploiement de site](http://blog.dcycle.com/blog/44).
+Si vous devez déployer des paramètres de négociation de langue, vous pouvez ajouter quelque chose comme ceci à votre [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/).
 
     /**
      * Set URL language negociation

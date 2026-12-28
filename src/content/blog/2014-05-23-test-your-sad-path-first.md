@@ -18,7 +18,7 @@ One of the techniques I use to make sure I write tests is to write them before I
 
 I have found, though, that when writing tests, our team tends to think only about the happy path: what happens if everything goes according to plan.
 
-Let me give an quick example: let's say you are developing a donation system for anonymous users to make donations on your site. The user story calls for a form where a donation amount can be entered before redirecting the user to the payment form. Using test-driven development and Drupal's Simpletest framework, we might start by writing something like this in our [site deployment module](http://blog.dcycle.com/node/44)'s `.test` file:
+Let me give an quick example: let's say you are developing a donation system for anonymous users to make donations on your site. The user story calls for a form where a donation amount can be entered before redirecting the user to the payment form. Using test-driven development and Drupal's Simpletest framework, we might start by writing something like this in our [site deployment module](/en/blog/44/what-site-deployment-module/)'s `.test` file:
 
     // @file mysite_deploy.test
 
@@ -53,7 +53,7 @@ Often, the client will not have thought of that, and will answer something like:
 
 Once the sprint planning session is over, I will start by writing the test based on business considerations above, and also integrating other sad paths I can think of, into my test.
 
-Here is what our test might look like now, assuming we have a `setUp()` function which enables our [site deployment module](http://blog.dcycle.com/node/44) and dependent features (including roles); and we are using the `loginAsRole()` method, [documented here](http://blog.dcycle.com/blog/45):
+Here is what our test might look like now, assuming we have a `setUp()` function which enables our [site deployment module](/en/blog/44/what-site-deployment-module/) and dependent features (including roles); and we are using the `loginAsRole()` method, [documented here](/en/blog/45/test-class-method-create-user-given-role/):
 
     // @file mysite_deploy.test
 
@@ -124,7 +124,7 @@ Une des techniques que j'utilise pour m'assurer d'écrire des tests est de les �
 
 J'ai toutefois constaté que, lorsqu'elle écrit des tests, notre équipe a tendance à ne penser qu'au chemin heureux : ce qui se passe si tout va comme prévu.
 
-Voici un exemple rapide : disons que vous développez un système de dons permettant à des utilisateurs anonymes de faire des dons sur votre site. Le récit utilisateur demande un formulaire où l'on peut saisir le montant du don avant d'être redirigé vers le formulaire de paiement. Avec le développement piloté par les tests et le cadre Simpletest de Drupal, nous pourrions commencer par écrire quelque chose comme ceci dans le fichier `.test` de notre [module de déploiement de site](http://blog.dcycle.com/node/44) :
+Voici un exemple rapide : disons que vous développez un système de dons permettant à des utilisateurs anonymes de faire des dons sur votre site. Le récit utilisateur demande un formulaire où l'on peut saisir le montant du don avant d'être redirigé vers le formulaire de paiement. Avec le développement piloté par les tests et le cadre Simpletest de Drupal, nous pourrions commencer par écrire quelque chose comme ceci dans le fichier `.test` de notre [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) :
 
     // @file mysite_deploy.test
 
@@ -159,7 +159,7 @@ Souvent, le client n'y aura pas pensé, et répondra quelque chose comme : bien 
 
 Une fois la séance de planification terminée, je commence par écrire le test à partir des considérations d'affaires ci-dessus, en y intégrant aussi les autres chemins malheureux auxquels je peux penser.
 
-Voici à quoi pourrait maintenant ressembler notre test, en supposant que nous avons une fonction `setUp()` qui active notre [module de déploiement de site](http://blog.dcycle.com/node/44) et les features dont il dépend (y compris les rôles), et que nous utilisons la méthode `loginAsRole()`, [documentée ici](http://blog.dcycle.com/blog/45) :
+Voici à quoi pourrait maintenant ressembler notre test, en supposant que nous avons une fonction `setUp()` qui active notre [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) et les features dont il dépend (y compris les rôles), et que nous utilisons la méthode `loginAsRole()`, [documentée ici](/fr/blogue/45/test-class-method-create-user-given-role/) :
 
     // @file mysite_deploy.test
 

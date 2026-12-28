@@ -14,9 +14,9 @@ redirect_from:
 
 <!-- lang: en -->
 
-My development team is using a [site deployment module](http://blog.dcycle.com/blog/44) which, when enabled, deploys our entire website (with translations, views, content types, the default theme, etc.).
+My development team is using a [site deployment module](/en/blog/44/what-site-deployment-module/) which, when enabled, deploys our entire website (with translations, views, content types, the default theme, etc.).
 
-We defined about 30 tests (and counting) which are linked to Agile user stories and confirm that the site is doing what it's supposed to do. These tests are defined in Drupal's own Simpletest framework, and works as follows: for every test, our site deployment module is enabled on a new database ([the database is never cloned](http://blog.dcycle.com/blog/48/do-not-clone-database)), which can take about two minutes; the test is run, and then the temporary database is destroyed.
+We defined about 30 tests (and counting) which are linked to Agile user stories and confirm that the site is doing what it's supposed to do. These tests are defined in Drupal's own Simpletest framework, and works as follows: for every test, our site deployment module is enabled on a new database ([the database is never cloned](/en/blog/48/do-not-clone-database/)), which can take about two minutes; the test is run, and then the temporary database is destroyed.
 
 This created the following problem: because we were deploying our site 30 times during our test run, a single test run was taking over 90 minutes. Furthermore, we are halfway into the project, and we anticipate doubling, perhaps tripling our test coverage, which would mean our tests would take over four hours to run.
 
@@ -40,9 +40,9 @@ Furthermore, fairly little time is spent deploying the site: this is done once, 
 
 <!-- lang: fr -->
 
-Mon équipe de développement utilise un [module de déploiement de site](http://blog.dcycle.com/blog/44) qui, lorsqu'il est activé, déploie tout notre site web (avec les traductions, les vues, les types de contenu, le thème par défaut, etc.).
+Mon équipe de développement utilise un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) qui, lorsqu'il est activé, déploie tout notre site web (avec les traductions, les vues, les types de contenu, le thème par défaut, etc.).
 
-Nous avons défini une trentaine de tests (et ce n'est pas fini) qui sont liés à des récits utilisateurs Agile et confirment que le site fait ce qu'il est censé faire. Ces tests sont définis dans le cadre Simpletest de Drupal, et fonctionnent ainsi : pour chaque test, notre module de déploiement de site est activé sur une nouvelle base de données ([la base de données n'est jamais clonée](http://blog.dcycle.com/blog/48/do-not-clone-database)), ce qui peut prendre environ deux minutes; le test est exécuté, puis la base de données temporaire est détruite.
+Nous avons défini une trentaine de tests (et ce n'est pas fini) qui sont liés à des récits utilisateurs Agile et confirment que le site fait ce qu'il est censé faire. Ces tests sont définis dans le cadre Simpletest de Drupal, et fonctionnent ainsi : pour chaque test, notre module de déploiement de site est activé sur une nouvelle base de données ([la base de données n'est jamais clonée](/fr/blogue/48/do-not-clone-database/)), ce qui peut prendre environ deux minutes; le test est exécuté, puis la base de données temporaire est détruite.
 
 Cela a créé le problème suivant : comme nous déployions notre site 30 fois pendant l'exécution de nos tests, une seule exécution prenait plus de 90 minutes. De plus, nous sommes à mi-chemin du projet, et nous prévoyons doubler, peut-être tripler notre couverture de tests, ce qui signifierait que nos tests prendraient plus de quatre heures à s'exécuter.
 

@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-So you've created a feature, and made it a dependency of your [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module), and it contains a field you don't want.
+So you've created a feature, and made it a dependency of your [site deployment module](/en/blog/44/what-site-deployment-module/), and it contains a field you don't want.
 
 The problem is: your colleagues have the field installed on their local development machines, and the field is on your dev and prod environment.
 
@@ -52,7 +52,7 @@ What to do?
 
 <!-- lang: fr -->
 
-Vous avez donc créé une feature, vous en avez fait une dépendance de votre [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module), et elle contient un champ que vous ne voulez pas.
+Vous avez donc créé une feature, vous en avez fait une dépendance de votre [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/), et elle contient un champ que vous ne voulez pas.
 
 Le problème : le champ est installé sur les machines de développement locales de vos collègues, et il est dans vos environnements de développement et de production.
 

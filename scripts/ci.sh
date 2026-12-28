@@ -1,7 +1,7 @@
 #!/bin/bash
 #
 # Continuous integration: lint the shell scripts, build the static site and check
-# its internal links.
+# its internal links, then run the end-to-end tests.
 #
 set -euo pipefail
 
@@ -15,3 +15,4 @@ trap ./scripts/destroy-static-site.sh EXIT
 ./scripts/build-static-site.sh
 ./scripts/serve-static-site.sh
 ./scripts/check-broken-links-internal.sh
+./scripts/end-to-end.sh

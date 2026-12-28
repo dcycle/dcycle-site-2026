@@ -13,7 +13,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-I've already written about why I hate the "weighted average" accounting method for foreign funds in [Producing an expense report in foreign funds using the weighted average method (May 12, 2020)](https://blog.dcycle.com/blog/2020-05-12/weighted/).
+I've already written about why I hate the "weighted average" accounting method for foreign funds in [Producing an expense report in foreign funds using the weighted average method (May 12, 2020)](/en/blog/2020-05-12/weighted/).
 
 In this post I'll take a hypothetical example of having two different funding partners, each requiring the weighted average method.
 
@@ -75,7 +75,7 @@ An even better way to address them would be to do away with weighted averages en
 
 <!-- lang: fr -->
 
-J'ai déjà expliqué pourquoi je déteste la méthode comptable de la « moyenne pondérée » pour les fonds en devises étrangères dans [Produire un rapport de dépenses en devises étrangères avec la méthode de la moyenne pondérée (12 mai 2020)](https://blog.dcycle.com/blog/2020-05-12/weighted/).
+J'ai déjà expliqué pourquoi je déteste la méthode comptable de la « moyenne pondérée » pour les fonds en devises étrangères dans [Produire un rapport de dépenses en devises étrangères avec la méthode de la moyenne pondérée (12 mai 2020)](/fr/blogue/2020-05-12/weighted/).
 
 Dans cet article, je prendrai l'exemple hypothétique de deux partenaires financiers différents, qui exigent chacun la méthode de la moyenne pondérée.
 

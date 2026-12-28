@@ -15,7 +15,7 @@ redirect_from:
 
 Working with a new M1-powered MacBook has had a big effect on my Docker workflows.
 
-On the one hand, containers properly configured for the ARM achitecture, used by M1, are very fast, as discussed in [Docker PHP on the M1 chip, example with Static Analysis on Drupal: 9 times faster, on November 17, 2021](https://blog.dcycle.com/blog/2021-11-17/m1-docker-php-speed-test/).
+On the one hand, containers properly configured for the ARM achitecture, used by M1, are very fast, as discussed in [Docker PHP on the M1 chip, example with Static Analysis on Drupal: 9 times faster, on November 17, 2021](/en/blog/2021-11-17/m1-docker-php-speed-test/).
 
 On the other hand, I've often gotten very ugly errors when using Docker buildx to try to make multi-platform images, both using PHP and Node. One such error is described in [Warning: 'ldconfig' not found in PATH or not executable](https://github.com/dcycle/docker-drupal/issues/21) -- like I said, very, very ugly and not fun to debug.
 
@@ -32,7 +32,7 @@ However, perhaps by habit from my pre-Docker days, I've always kept the webserve
 
 Upon first toying with Alpine, however, I was puzzled that images didn't provide "alpine-apache" tags. But on further inspection, this makes a lot of sense, since Apache and PHP are really two seprate things: it makes sense to split them into separate containers; this also has the added benefit of making it possible to easily switch out Apache for Nginx if such is your desire.
 
-I touch more on this subject in the article [PHP and Apache (or Nginx) in separate Docker containers using Docker Compose, March 25, 2022](https://blog.dcycle.com/blog/2022-03-25/php-apache-different-containers/).
+I touch more on this subject in the article [PHP and Apache (or Nginx) in separate Docker containers using Docker Compose, March 25, 2022](/en/blog/2022-03-25/php-apache-different-containers/).
 
 When I moved one of my projects, the [Dcycle Drupal Starterkit](https://github.com/dcycle/starterkit-drupalsite), to Alpine, I applied this separation into distinct containers with good results. [Here is docker-compose.yml files which demonstrates that](https://github.com/dcycle/starterkit-drupalsite/blob/master/docker-compose.yml).
 
@@ -54,7 +54,7 @@ The Alpine tag is just one third the size of the Debian tag. This has a signific
 
 Travailler avec un nouveau MacBook à puce M1 a eu un grand effet sur mes flux de travail Docker.
 
-D'une part, les conteneurs bien configurés pour l'architecture ARM, utilisée par la puce M1, sont très rapides, comme nous l'avons vu dans [PHP sur Docker avec la puce M1, exemple d'analyse statique sur Drupal : 9 fois plus rapide, 17 novembre 2021](https://blog.dcycle.com/blog/2021-11-17/m1-docker-php-speed-test/).
+D'une part, les conteneurs bien configurés pour l'architecture ARM, utilisée par la puce M1, sont très rapides, comme nous l'avons vu dans [PHP sur Docker avec la puce M1, exemple d'analyse statique sur Drupal : 9 fois plus rapide, 17 novembre 2021](/fr/blogue/2021-11-17/m1-docker-php-speed-test/).
 
 D'autre part, j'ai souvent eu de très vilaines erreurs en utilisant Docker buildx pour essayer de créer des images multiplateformes, autant avec PHP qu'avec Node. Une de ces erreurs est décrite dans [Warning: 'ldconfig' not found in PATH or not executable](https://github.com/dcycle/docker-drupal/issues/21) -- comme je l'ai dit, c'est très, très laid et pas amusant à déboguer.
 
@@ -71,7 +71,7 @@ Cependant, peut-être par habitude de l'époque où je n'utilisais pas Docker, j
 
 En commençant à jouer avec Alpine, toutefois, j'ai été surpris que les images n'offrent pas d'étiquettes « alpine-apache ». Mais à bien y penser, c'est très logique, car Apache et PHP sont vraiment deux choses distinctes : il est sensé de les répartir dans des conteneurs séparés; cela a aussi l'avantage de permettre de remplacer facilement Apache par Nginx, si tel est votre désir.
 
-J'aborde davantage ce sujet dans l'article [PHP et Apache (ou Nginx) dans des conteneurs Docker séparés avec Docker Compose, 25 mars 2022](https://blog.dcycle.com/blog/2022-03-25/php-apache-different-containers/).
+J'aborde davantage ce sujet dans l'article [PHP et Apache (ou Nginx) dans des conteneurs Docker séparés avec Docker Compose, 25 mars 2022](/fr/blogue/2022-03-25/php-apache-different-containers/).
 
 Lorsque j'ai fait passer un de mes projets, le [Dcycle Drupal Starterkit](https://github.com/dcycle/starterkit-drupalsite), à Alpine, j'ai appliqué cette séparation en conteneurs distincts avec de bons résultats. [Voici un fichier docker-compose.yml qui le démontre](https://github.com/dcycle/starterkit-drupalsite/blob/master/docker-compose.yml).
 

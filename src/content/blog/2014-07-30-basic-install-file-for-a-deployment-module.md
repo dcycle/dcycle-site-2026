@@ -13,7 +13,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-Here is a typical .install file for [site deployment modules](http://blog.dcycle.com/blog/44/what-site-deployment-module):
+Here is a typical .install file for [site deployment modules](/en/blog/44/what-site-deployment-module/):
 
     /**
      * @file
@@ -51,7 +51,7 @@ Here is a typical .install file for [site deployment modules](http://blog.dcycle
 
 <!-- lang: fr -->
 
-Voici un fichier .install typique pour les [modules de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module) :
+Voici un fichier .install typique pour les [modules de déploiement de site](/fr/blogue/44/what-site-deployment-module/) :
 
     /**
      * @file

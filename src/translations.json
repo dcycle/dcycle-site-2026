@@ -26,5 +26,33 @@
   "outOfDate": {
     "en": "This post is more than {age} old and may be out of date.",
     "fr": "Cet article est vieux de plus de {age} et pourrait ne pas être à jour."
+  },
+  "previousPage": {
+    "en": "Previous page:",
+    "fr": "Page précédente :"
+  },
+  "nextPage": {
+    "en": "Next page:",
+    "fr": "Page suivante :"
+  },
+  "contactIntro": {
+    "en": "Use this form if you'd like some freelance consulting.",
+    "fr": "Utilisez ce formulaire si vous souhaitez obtenir des services de consultation."
+  },
+  "contactName": {
+    "en": "Name",
+    "fr": "Nom"
+  },
+  "contactEmail": {
+    "en": "Email address",
+    "fr": "Adresse courriel"
+  },
+  "contactMessage": {
+    "en": "Message",
+    "fr": "Message"
+  },
+  "contactSend": {
+    "en": "Send",
+    "fr": "Envoyer"
   }
 }

@@ -1,12 +1,18 @@
 import { defineConfig } from 'astro/config';
 
-// Served as a GitHub Pages project site: https://dcycle.github.io/dcycle-site-2026/
-const base = '/dcycle-site-2026';
+// Empty because the site is at the root of its domain. To serve it from a
+// subfolder, set this to its path, for example '/subfolder'.
+const base = '';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://dcycle.github.io',
+  site: 'https://www.dcycle.com',
   base,
+  server: {
+    // The development server is still at http://localhost:4321, but by default it
+    // can be out of reach of Docker, which ./scripts/end-to-end.sh uses.
+    host: '127.0.0.1',
+  },
   vite: {
     css: {
       preprocessorOptions: {

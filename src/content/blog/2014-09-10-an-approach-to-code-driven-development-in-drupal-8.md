@@ -24,17 +24,17 @@ In Drupal, what makes your site unique is often configuration which resides in t
 
 For the purpose of this article, our goal will be for all _configuration_ (the current theme, the content types, module-specific config, the active module list...) to be in _code_, and only _content_ to be in the database. There are several advantages to this approach:
 
- * Because all our configuration is in code, we can package all of it into a single module, which we'll call a [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module). When enabled, this module should provide a fully workable site without any content.
- * When a site deployment module is combined with generated content, it becomes possible to create new instances of a website [without cloning the database](http://blog.dcycle.com/blog/48/do-not-clone-database). [Devel](https://www.drupal.org/project/devel)'s `devel_generate` module, and [Realistic Dummy Content](https://www.drupal.org/project/realistic_dummy_content) can be used to create realistic dummy content. This makes on-ramping new developers easy and consistent.
+ * Because all our configuration is in code, we can package all of it into a single module, which we'll call a [site deployment module](/en/blog/44/what-site-deployment-module/). When enabled, this module should provide a fully workable site without any content.
+ * When a site deployment module is combined with generated content, it becomes possible to create new instances of a website [without cloning the database](/en/blog/48/do-not-clone-database/). [Devel](https://www.drupal.org/project/devel)'s `devel_generate` module, and [Realistic Dummy Content](https://www.drupal.org/project/realistic_dummy_content) can be used to create realistic dummy content. This makes on-ramping new developers easy and consistent.
  * Because unversioned databases are not required to be cloned to set up new environments, your continuous integration server can set up new instances of your site based on a known good starting point, making tests more robust.
 
 Code-driven development for Drupal 7
 ------------------------------------
 
-Before moving on to D8, let's look at a typical D7 workflow: The technique I use for developing in Drupal 7 is making sure I have one or more [features](http://drupal.org/project/features) with my content types, views, [contexts](http://drupal.org/project/context), and so on; as well as a [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module) which contains, in its `.install` file, [update hooks](https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_update_N/7) which revert my features when needed, enable new modules, and programmatically set configuration which can't be exported via features. That way,
+Before moving on to D8, let's look at a typical D7 workflow: The technique I use for developing in Drupal 7 is making sure I have one or more [features](http://drupal.org/project/features) with my content types, views, [contexts](http://drupal.org/project/context), and so on; as well as a [site deployment module](/en/blog/44/what-site-deployment-module/) which contains, in its `.install` file, [update hooks](https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_update_N/7) which revert my features when needed, enable new modules, and programmatically set configuration which can't be exported via features. That way,
 
  * incrementally deploying sites is as simple as calling `drush updb -y` (to run new update hooks).
- * deploying a site for the first time (or redeploying it from scratch) requires creating the database, enabling our site deployment module (which [runs all or update hooks](http://blog.dcycle.com/blog/43/run-all-update-hooks-install-hook)), and optionally generating dummy content if required. For example: `drush si -y && drush en mysite_deploy -y && drush en devel_generate && drush generate-content 50`.
+ * deploying a site for the first time (or redeploying it from scratch) requires creating the database, enabling our site deployment module (which [runs all or update hooks](/en/blog/43/run-all-update-hooks-install-hook/)), and optionally generating dummy content if required. For example: `drush si -y && drush en mysite_deploy -y && drush en devel_generate && drush generate-content 50`.
 
 I have been using this technique for a few years on all my D7 projects and, in this article, I will explore how something similar can be done in D8.
 
@@ -187,7 +187,7 @@ Now let's install our first instance of the site:
     echo 'create database mysite'|mysql -uroot -proot
     drush si --db-url=mysql://root:root@localhost/mysite -y
 
-Now create a site deployment module: [here is the code that works for me](http://blog.dcycle.com/blog/69/drupal-8-site-deployment-module). We'll set the correct site UUID in `mysite_deploy.install` later. Add this to git:
+Now create a site deployment module: [here is the code that works for me](/en/blog/69/drupal-8-site-deployment-module/). We'll set the correct site UUID in `mysite_deploy.install` later. Add this to git:
 
     git add drupal_root/modules/custom
     git commit -am 'added site deployment module'
@@ -302,17 +302,17 @@ Dans Drupal, ce qui rend votre site unique est souvent de la configuration qui s
 
 Pour les besoins de cet article, notre objectif sera que toute la _configuration_ (le thème actuel, les types de contenu, la configuration propre aux modules, la liste des modules actifs...) soit dans le _code_, et que seul le _contenu_ soit dans la base de données. Cette approche a plusieurs avantages :
 
- * Comme toute notre configuration est dans le code, nous pouvons l'empaqueter dans un seul module, que nous appellerons un [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module). Une fois activé, ce module devrait fournir un site entièrement fonctionnel, sans aucun contenu.
- * Lorsqu'un module de déploiement de site est combiné à du contenu généré, il devient possible de créer de nouvelles instances d'un site web [sans cloner la base de données](http://blog.dcycle.com/blog/48/do-not-clone-database). Le module `devel_generate` de [Devel](https://www.drupal.org/project/devel) et [Realistic Dummy Content](https://www.drupal.org/project/realistic_dummy_content) peuvent servir à créer du contenu factice réaliste. L'intégration de nouveaux développeurs devient ainsi facile et uniforme.
+ * Comme toute notre configuration est dans le code, nous pouvons l'empaqueter dans un seul module, que nous appellerons un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/). Une fois activé, ce module devrait fournir un site entièrement fonctionnel, sans aucun contenu.
+ * Lorsqu'un module de déploiement de site est combiné à du contenu généré, il devient possible de créer de nouvelles instances d'un site web [sans cloner la base de données](/fr/blogue/48/do-not-clone-database/). Le module `devel_generate` de [Devel](https://www.drupal.org/project/devel) et [Realistic Dummy Content](https://www.drupal.org/project/realistic_dummy_content) peuvent servir à créer du contenu factice réaliste. L'intégration de nouveaux développeurs devient ainsi facile et uniforme.
  * Comme il n'est pas nécessaire de cloner des bases de données non versionnées pour mettre en place de nouveaux environnements, votre serveur d'intégration continue peut créer de nouvelles instances de votre site à partir d'un point de départ connu et fiable, ce qui rend les tests plus robustes.
 
 Le développement piloté par le code pour Drupal 7
 ------------------------------------
 
-Avant de passer à D8, voyons un flux de travail D7 typique. La technique que j'utilise pour développer dans Drupal 7 est de m'assurer d'avoir une ou plusieurs [features](http://drupal.org/project/features) avec mes types de contenu, mes vues, mes [contextes](http://drupal.org/project/context), et ainsi de suite, ainsi qu'un [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module) qui contient, dans son fichier `.install`, des [hooks de mise à jour](https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_update_N/7) qui rétablissent mes features au besoin, activent de nouveaux modules, et définissent par programmation la configuration qui ne peut pas être exportée par features. Ainsi,
+Avant de passer à D8, voyons un flux de travail D7 typique. La technique que j'utilise pour développer dans Drupal 7 est de m'assurer d'avoir une ou plusieurs [features](http://drupal.org/project/features) avec mes types de contenu, mes vues, mes [contextes](http://drupal.org/project/context), et ainsi de suite, ainsi qu'un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) qui contient, dans son fichier `.install`, des [hooks de mise à jour](https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_update_N/7) qui rétablissent mes features au besoin, activent de nouveaux modules, et définissent par programmation la configuration qui ne peut pas être exportée par features. Ainsi,
 
  * déployer des sites de façon incrémentielle est aussi simple que d'appeler `drush updb -y` (pour exécuter les nouveaux hooks de mise à jour).
- * déployer un site pour la première fois (ou le redéployer à partir de zéro) exige de créer la base de données, d'activer notre module de déploiement de site (qui [exécute tous nos hooks de mise à jour](http://blog.dcycle.com/blog/43/run-all-update-hooks-install-hook)), et de générer au besoin du contenu factice. Par exemple : `drush si -y && drush en mysite_deploy -y && drush en devel_generate && drush generate-content 50`.
+ * déployer un site pour la première fois (ou le redéployer à partir de zéro) exige de créer la base de données, d'activer notre module de déploiement de site (qui [exécute tous nos hooks de mise à jour](/fr/blogue/43/run-all-update-hooks-install-hook/)), et de générer au besoin du contenu factice. Par exemple : `drush si -y && drush en mysite_deploy -y && drush en devel_generate && drush generate-content 50`.
 
 J'utilise cette technique depuis quelques années dans tous mes projets D7 et, dans cet article, j'explorerai comment faire quelque chose de semblable dans D8.
 
@@ -465,7 +465,7 @@ Installons maintenant notre première instance du site :
     echo 'create database mysite'|mysql -uroot -proot
     drush si --db-url=mysql://root:root@localhost/mysite -y
 
-Créez maintenant un module de déploiement de site : [voici le code qui fonctionne pour moi](http://blog.dcycle.com/blog/69/drupal-8-site-deployment-module). Nous définirons plus tard le bon UUID de site dans `mysite_deploy.install`. Ajoutez ceci à git :
+Créez maintenant un module de déploiement de site : [voici le code qui fonctionne pour moi](/fr/blogue/69/drupal-8-site-deployment-module/). Nous définirons plus tard le bon UUID de site dans `mysite_deploy.install`. Ajoutez ceci à git :
 
     git add drupal_root/modules/custom
     git commit -am 'added site deployment module'

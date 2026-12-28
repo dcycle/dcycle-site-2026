@@ -20,7 +20,8 @@ const path = z.string().startsWith('/');
 const section = z.object({ structure: z.string() }).passthrough();
 
 // Each markdown file in ./src/content/pages is a page, published in each
-// language at the given path. Only the front matter is used.
+// language at the given path. The markdown body is only used by the section
+// "body".
 const pages = defineCollection({
   type: 'content',
   schema: z.object({
@@ -28,6 +29,8 @@ const pages = defineCollection({
     id: z.string(),
     title: translated,
     path: z.object({ fr: path, en: path }),
+    // Addresses on the old blog, which redirect to the page in English.
+    redirect_from: z.array(path).default([]),
     sections: z.array(section).default([]),
     // True if the page has its own file in ./src/pages, like the homepage.
     custom_route: z.boolean().default(false),
@@ -75,4 +78,20 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { projects, pages, studies, blog };
+// Each markdown file in ./src/content/tutorials is a page of the tutorial
+// introduced by a blog post. The body contains both languages, like a post.
+const tutorials = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: translated,
+    // The id of the blog post.
+    post: id,
+    // Order of the page, for the links to the previous and next pages. Pages
+    // such as a glossary have none.
+    step: z.number().optional(),
+    // Address on the old blog, which redirects to the page.
+    permalink: path,
+  }),
+});
+
+export const collections = { projects, pages, studies, blog, tutorials };

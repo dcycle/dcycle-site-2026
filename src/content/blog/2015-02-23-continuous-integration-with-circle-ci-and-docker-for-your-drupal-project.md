@@ -46,7 +46,7 @@ Step 1: get a local CoreOS+Docker environment
 
 Let's start by setting up a local development environment on which we can run Docker. Docker is a system which uses Linux containers to run your software and all its dependencies in an isolated environment.
 
-If you need a primer on Docker, check out [Getting Started with Docker on Servers for Hackers (March 20, 2014)](https://serversforhackers.com/getting-started-with-docker/), and [A quick intro to Docker for a Drupal project](http://blog.dcycle.com/blog/91/quick-intro-docker-drupal-project).
+If you need a primer on Docker, check out [Getting Started with Docker on Servers for Hackers (March 20, 2014)](https://serversforhackers.com/getting-started-with-docker/), and [A quick intro to Docker for a Drupal project](/en/blog/91/quick-intro-docker-drupal-project/).
 
 Docker works best on CoreOS, which you can install quite easily on any computer using Vagrant and VirtualBox, as explained at Running CoreOS on Vagrant (link no longer available).
 
@@ -142,7 +142,7 @@ Pour les besoins de cet article, disons que nous voulons utiliser SQLite avec ph
 
 Commençons par mettre en place un environnement de développement local où nous pouvons exécuter Docker. Docker est un système qui utilise des conteneurs Linux pour exécuter votre logiciel et toutes ses dépendances dans un environnement isolé.
 
-Si vous avez besoin d'une introduction à Docker, consultez [Getting Started with Docker sur Servers for Hackers (20 mars 2014)](https://serversforhackers.com/getting-started-with-docker/) et [Une brève introduction à Docker pour un projet Drupal](http://blog.dcycle.com/blog/91/quick-intro-docker-drupal-project).
+Si vous avez besoin d'une introduction à Docker, consultez [Getting Started with Docker sur Servers for Hackers (20 mars 2014)](https://serversforhackers.com/getting-started-with-docker/) et [Une brève introduction à Docker pour un projet Drupal](/fr/blogue/91/quick-intro-docker-drupal-project/).
 
 Docker fonctionne mieux sur CoreOS, que vous pouvez installer assez facilement sur n'importe quel ordinateur avec Vagrant et VirtualBox, comme expliqué dans Running CoreOS on Vagrant (le lien n'est plus disponible).
 

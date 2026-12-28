@@ -37,7 +37,7 @@ Eventually, you will want to add value to your continuous integration job by run
 
 Basically, any testing and analysis you can do on the command line should be done within your continuous integration job.
 
-If done right, and if you have high confidence in your test suite, you can eventually use your CI server to [deploy continuously](http://blog.dcycle.com/blog/46) to preproduction, but let's not get ahead of ourselves.
+If done right, and if you have high confidence in your test suite, you can eventually use your CI server to [deploy continuously](/en/blog/46/continuous-deployment-drupal-style/) to preproduction, but let's not get ahead of ourselves.
 
 Tip #2: Test your code, not the database
 ----------------------------------------
@@ -46,7 +46,7 @@ Most Drupal developers I've talked to create their local development environment
 
 They also tend to clone the production or preproduction database back to Jenkins in their continuous integration.
 
-For me, this is the wrong approach, as I've [documented in this blog post](http://blog.dcycle.com/blog/48).
+For me, this is the wrong approach, as I've [documented in this blog post](/en/blog/48/do-not-clone-database/).
 
 Basically, any tests you write should reside in your git repo and be limited to testing what's in the git repo. If you try to test the production database, here is a typical scenario:
 
@@ -60,7 +60,7 @@ You will now see a history of failures which will indicate problems outside of y
 
 Keep in mind that the tests you write should depend on a _known good starting point_: you should be able to consistently reproduce an environment leading to a success or a failure. Drupal's Simpletests completely ignore the current host database and create a new database from scratch just for testing, then destroy that database.
 
-How to do this? First, I always use a [site deployment module](http://blog.dcycle.com/blog/44) whose job it is to populate the database with everything that makes your site unique: enabling the site deployment module should enable all modules used by your site, and, using [Features](http://drupal.org/project/features) and related modules, deploy all views, content types, and the like, set all variables and set the default theme. The site deployment module can then be used by new developers on your team who need a development environment, and also by the CI server, _all without cloning the database_. If you need dummy content for development, you can use [Devel](https://drupal.org/project/devel)'s `devel_generate` utility, along with [this trick](https://drupal.org/node/1748302) to make your generated content more realistic.
+How to do this? First, I always use a [site deployment module](/en/blog/44/what-site-deployment-module/) whose job it is to populate the database with everything that makes your site unique: enabling the site deployment module should enable all modules used by your site, and, using [Features](http://drupal.org/project/features) and related modules, deploy all views, content types, and the like, set all variables and set the default theme. The site deployment module can then be used by new developers on your team who need a development environment, and also by the CI server, _all without cloning the database_. If you need dummy content for development, you can use [Devel](https://drupal.org/project/devel)'s `devel_generate` utility, along with [this trick](https://drupal.org/node/1748302) to make your generated content more realistic.
 
 When a bug is reported on your production site, you should reproduce it consistently in your dummy content, and then run your test against the simulation, not the real data. An example of this is the use of Wysiwyg: often, `lorem ipsum` works fine, but once the client starts copy-pasting from Word, all kinds of problems arise. Simulated word-generated markup is the kind of thing your test should set up, and then test against.
 
@@ -82,7 +82,7 @@ Don't try to test everything at once. If your team is called upon to "implement 
 
 When working with legacy sites, or even new sites for which there is pressure to deliver fast, I have seen many teams never deliver a single test, instead delivering excuses such as "it's really simple, we don't need to test it", or "we absolutely had to deliver it this week". In reality, we tend to see "automated testing" as insurmountable and try to weasel our way of it.
 
-To overcome this, I often start a project with a single test: find a function in your code which you can run against a unit test (no database required), and write your first test. In Drupal, you can use a Simpletest Unit test (as in [this example](http://blog.dcycle.com/blog/basic-unit-test)) and then run it straight from the browser.
+To overcome this, I often start a project with a single test: find a function in your code which you can run against a unit test (no database required), and write your first test. In Drupal, you can use a Simpletest Unit test (as in [this example](/en/blog/37/basic-unit-test/)) and then run it straight from the browser.
 
 Once you're satisfied, add this line to your CI job so the test is run on every push:
 
@@ -123,9 +123,9 @@ Based on this concept, we quickly realize that:
  * Several steps are redundant among the GUI use cases.
  * The exact same underlying functionality is tested several times over.
 
-Thinking of this from a different angle, we can start by testing our pure functions using unit tests. This will make for lightning-fast tests, and will get the team into the habit of not mixing UI functions, database functions and pure functions (for an example of what _not to do_, see Drupal's own [block_admin_display_form_submit](http://blog.dcycle.com/blog/27)).
+Thinking of this from a different angle, we can start by testing our pure functions using unit tests. This will make for lightning-fast tests, and will get the team into the habit of not mixing UI functions, database functions and pure functions (for an example of what _not to do_, see Drupal's own [block_admin_display_form_submit](/en/blog/27/dont-perform-logic-your-hookformsubmit-use-api/)).
 
-Once you have built up a suite of unit tests which actually has value, move on to the next step: tests which require the database. This requires some variation of a [site deployment module](http://blog.dcycle.com/blog/44) or another technique to bring the database to a known-good starting point before you run the test; it is harder to grasp and setting up a CI job for these types of tests is difficult too. However, your team will more likely be willing to work hard to overcome these obstacles because of the success they achieved with unit tests.
+Once you have built up a suite of unit tests which actually has value, move on to the next step: tests which require the database. This requires some variation of a [site deployment module](/en/blog/44/what-site-deployment-module/) or another technique to bring the database to a known-good starting point before you run the test; it is harder to grasp and setting up a CI job for these types of tests is difficult too. However, your team will more likely be willing to work hard to overcome these obstacles because of the success they achieved with unit tests.
 
 All of the above can be done with Drupal's core `simpletest`.
 
@@ -164,7 +164,7 @@ Tip #8: Don't subvert your process
 
 When it becomes challenging to write tests, you might figure that, just this once, you'll not test something. A typical example I've seen of this, in project after project, is communication with outside systems and outside APIs. Because we're not controlling the outside system, it's hard to test it, right? True, but not impossible. If you've set aside enough time in your estimates to do things right, you will be able to implement [mock objects](http://en.wikipedia.org/wiki/Mock_object), making sure you test everything.
 
-For example, in [this blog post](http://blog.dcycle.com/blog/38), I demonstrate how I used the [Mockable](https://drupal.org/project/mockable) module to define mock objects to test integration between Drupal and a content deployment system.
+For example, in [this blog post](/en/blog/38/case-study-installing-mock-objects-testing-drupal-nuxeo-synchronisation/), I demonstrate how I used the [Mockable](https://drupal.org/project/mockable) module to define mock objects to test integration between Drupal and a content deployment system.
 
 You will come across situations where implementing testing seems very hard, but however much effort I put into implementing automated testing for something, I have never regretted it.
 
@@ -209,7 +209,7 @@ Un jour, vous voudrez ajouter de la valeur à votre tâche d'intégration contin
 
 Essentiellement, tous les tests et analyses que vous pouvez faire en ligne de commande devraient être faits dans votre tâche d'intégration continue.
 
-Si c'est bien fait, et si vous avez une grande confiance en votre suite de tests, vous pourrez un jour utiliser votre serveur de CI pour [déployer en continu](http://blog.dcycle.com/blog/46) en préproduction, mais ne brûlons pas les étapes.
+Si c'est bien fait, et si vous avez une grande confiance en votre suite de tests, vous pourrez un jour utiliser votre serveur de CI pour [déployer en continu](/fr/blogue/46/continuous-deployment-drupal-style/) en préproduction, mais ne brûlons pas les étapes.
 
 Conseil no 2 : testez votre code, pas la base de données
 ----------------------------------------
@@ -218,7 +218,7 @@ La plupart des développeurs Drupal à qui j'ai parlé créent leur environnemen
 
 Ils ont aussi tendance à cloner la base de données de production ou de préproduction vers Jenkins dans leur intégration continue.
 
-Pour moi, c'est la mauvaise approche, comme je l'ai [documenté dans cet article de blogue](http://blog.dcycle.com/blog/48).
+Pour moi, c'est la mauvaise approche, comme je l'ai [documenté dans cet article de blogue](/fr/blogue/48/do-not-clone-database/).
 
 Essentiellement, tous les tests que vous écrivez devraient se trouver dans votre dépôt git et se limiter à tester ce qui est dans le dépôt git. Si vous essayez de tester la base de données de production, voici un scénario typique :
 
@@ -232,7 +232,7 @@ Vous verrez alors un historique d'échecs qui indiquera des problèmes extérieu
 
 Gardez à l'esprit que les tests que vous écrivez devraient dépendre d'un _point de départ connu et fiable_ : vous devriez pouvoir reproduire de façon constante un environnement menant à une réussite ou à un échec. Les Simpletests de Drupal ignorent complètement la base de données hôte actuelle et créent une nouvelle base de données à partir de zéro juste pour les tests, puis la détruisent.
 
-Comment faire? D'abord, j'utilise toujours un [module de déploiement de site](http://blog.dcycle.com/blog/44), dont le travail est de remplir la base de données avec tout ce qui rend votre site unique : activer le module de déploiement de site devrait activer tous les modules utilisés par votre site et, avec [Features](http://drupal.org/project/features) et les modules connexes, déployer toutes les vues, tous les types de contenu, etc., définir toutes les variables et définir le thème par défaut. Le module de déploiement de site peut ensuite être utilisé par les nouveaux développeurs de votre équipe qui ont besoin d'un environnement de développement, et aussi par le serveur de CI, _le tout sans cloner la base de données_. Si vous avez besoin de contenu factice pour le développement, vous pouvez utiliser l'utilitaire `devel_generate` de [Devel](https://drupal.org/project/devel), avec [cette astuce](https://drupal.org/node/1748302) pour rendre votre contenu généré plus réaliste.
+Comment faire? D'abord, j'utilise toujours un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/), dont le travail est de remplir la base de données avec tout ce qui rend votre site unique : activer le module de déploiement de site devrait activer tous les modules utilisés par votre site et, avec [Features](http://drupal.org/project/features) et les modules connexes, déployer toutes les vues, tous les types de contenu, etc., définir toutes les variables et définir le thème par défaut. Le module de déploiement de site peut ensuite être utilisé par les nouveaux développeurs de votre équipe qui ont besoin d'un environnement de développement, et aussi par le serveur de CI, _le tout sans cloner la base de données_. Si vous avez besoin de contenu factice pour le développement, vous pouvez utiliser l'utilitaire `devel_generate` de [Devel](https://drupal.org/project/devel), avec [cette astuce](https://drupal.org/node/1748302) pour rendre votre contenu généré plus réaliste.
 
 Lorsqu'un bogue est signalé sur votre site de production, vous devriez le reproduire de façon constante dans votre contenu factice, puis exécuter votre test sur la simulation, et non sur les vraies données. L'utilisation de Wysiwyg en est un exemple : souvent, `lorem ipsum` fonctionne bien, mais dès que le client commence à faire des copier-coller à partir de Word, toutes sortes de problèmes surgissent. Du balisage simulé, semblable à celui généré par Word, est le genre de chose que votre test devrait mettre en place, puis vérifier.
 
@@ -254,7 +254,7 @@ N'essayez pas de tout tester en même temps. Si votre équipe est appelée à «
 
 En travaillant avec des sites patrimoniaux, ou même avec de nouveaux sites qu'il faut livrer rapidement, j'ai vu bien des équipes ne jamais livrer un seul test, et livrer plutôt des excuses comme « c'est vraiment simple, nous n'avons pas besoin de le tester » ou « il fallait absolument le livrer cette semaine ». En réalité, nous avons tendance à voir les « tests automatisés » comme insurmontables et à essayer de nous défiler.
 
-Pour surmonter cela, je commence souvent un projet avec un seul test : trouvez dans votre code une fonction que vous pouvez soumettre à un test unitaire (aucune base de données requise), et écrivez votre premier test. Dans Drupal, vous pouvez utiliser un test unitaire Simpletest (comme dans [cet exemple](http://blog.dcycle.com/blog/basic-unit-test)) puis l'exécuter directement dans le navigateur.
+Pour surmonter cela, je commence souvent un projet avec un seul test : trouvez dans votre code une fonction que vous pouvez soumettre à un test unitaire (aucune base de données requise), et écrivez votre premier test. Dans Drupal, vous pouvez utiliser un test unitaire Simpletest (comme dans [cet exemple](/fr/blogue/37/basic-unit-test/)) puis l'exécuter directement dans le navigateur.
 
 Une fois satisfait, ajoutez cette ligne à votre tâche de CI pour que le test soit exécuté à chaque push :
 
@@ -295,9 +295,9 @@ Dans son livre _[Succeeding with Agile](http://www.amazon.com/gp/product/0321579
  * Plusieurs étapes sont redondantes entre les cas d'utilisation de l'interface graphique.
  * Exactement la même fonctionnalité sous-jacente est testée plusieurs fois.
 
-En voyant les choses sous un autre angle, nous pouvons commencer par tester nos fonctions pures avec des tests unitaires. Cela donnera des tests rapides comme l'éclair, et habituera l'équipe à ne pas mélanger les fonctions d'interface, les fonctions de base de données et les fonctions pures (pour un exemple de ce qu'il _ne faut pas faire_, voir [block_admin_display_form_submit](http://blog.dcycle.com/blog/27) de Drupal).
+En voyant les choses sous un autre angle, nous pouvons commencer par tester nos fonctions pures avec des tests unitaires. Cela donnera des tests rapides comme l'éclair, et habituera l'équipe à ne pas mélanger les fonctions d'interface, les fonctions de base de données et les fonctions pures (pour un exemple de ce qu'il _ne faut pas faire_, voir [block_admin_display_form_submit](/fr/blogue/27/dont-perform-logic-your-hookformsubmit-use-api/) de Drupal).
 
-Une fois que vous avez bâti une suite de tests unitaires qui a réellement de la valeur, passez à l'étape suivante : les tests qui exigent la base de données. Il faut pour cela une variante d'un [module de déploiement de site](http://blog.dcycle.com/blog/44) ou une autre technique pour amener la base de données à un point de départ connu et fiable avant d'exécuter le test; c'est plus difficile à saisir, et mettre en place une tâche de CI pour ce type de tests est aussi difficile. Cependant, votre équipe sera probablement plus disposée à travailler fort pour surmonter ces obstacles en raison du succès obtenu avec les tests unitaires.
+Une fois que vous avez bâti une suite de tests unitaires qui a réellement de la valeur, passez à l'étape suivante : les tests qui exigent la base de données. Il faut pour cela une variante d'un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) ou une autre technique pour amener la base de données à un point de départ connu et fiable avant d'exécuter le test; c'est plus difficile à saisir, et mettre en place une tâche de CI pour ce type de tests est aussi difficile. Cependant, votre équipe sera probablement plus disposée à travailler fort pour surmonter ces obstacles en raison du succès obtenu avec les tests unitaires.
 
 Tout ce qui précède peut être fait avec le `simpletest` du cœur de Drupal.
 
@@ -336,7 +336,7 @@ Conseil no 8 : ne contournez pas votre processus
 
 Lorsqu'il devient difficile d'écrire des tests, vous pourriez vous dire que, juste cette fois, vous ne testerez pas quelque chose. Un exemple typique, que j'ai vu projet après projet, est la communication avec des systèmes externes et des API externes. Comme nous ne contrôlons pas le système externe, il est difficile de le tester, n'est-ce pas? C'est vrai, mais pas impossible. Si vous avez prévu assez de temps dans vos estimations pour bien faire les choses, vous pourrez mettre en œuvre des [objets fictifs (mock objects)](http://en.wikipedia.org/wiki/Mock_object), en vous assurant de tout tester.
 
-Par exemple, dans [cet article de blogue](http://blog.dcycle.com/blog/38), je montre comment j'ai utilisé le module [Mockable](https://drupal.org/project/mockable) pour définir des objets fictifs afin de tester l'intégration entre Drupal et un système de déploiement de contenu.
+Par exemple, dans [cet article de blogue](/fr/blogue/38/case-study-installing-mock-objects-testing-drupal-nuxeo-synchronisation/), je montre comment j'ai utilisé le module [Mockable](https://drupal.org/project/mockable) pour définir des objets fictifs afin de tester l'intégration entre Drupal et un système de déploiement de contenu.
 
 Vous rencontrerez des situations où la mise en œuvre de tests semble très difficile mais, quel que soit l'effort que j'ai consacré à mettre en place des tests automatisés pour quelque chose, je ne l'ai jamais regretté.
 

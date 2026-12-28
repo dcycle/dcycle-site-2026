@@ -82,7 +82,7 @@ The approach is called JAMstack, and top brands around the world are using it.
 
 You can hire a development team to move your properties to JAMstack, but at Dcycle we have found that most businesses prefer a **subscription-based model** with **predictable monthly costs**.
 
-If your monthly public facing website management budget is $500 or above, [contact us](http://blog.dcycle.com/contact/) if you'd like to schedule a one-hour call to discuss how we can move your web properties to a fully customizable, zero-vendor-lock-in enterprise subscription model.
+If your monthly public facing website management budget is $500 or above, [contact us](/en/contact/) if you'd like to schedule a one-hour call to discuss how we can move your web properties to a fully customizable, zero-vendor-lock-in enterprise subscription model.
 
 If you're more of a DIY type, do a web search for migrating from Drupal or Wordpress or Node.js to JAMstack. Before you decide to go the DIY route, though, do yourself a favour and read [Common Small Business Mistake: The Do-It-Yourself Attitude (April 30, 2020) by Ana Fejzagic Livancic, on LinkedIn](https://www.linkedin.com/pulse/common-small-business-mistake-do-it-yourself-attitude-ena/).
 
@@ -158,7 +158,7 @@ Cette approche s'appelle JAMstack, et de grandes marques du monde entier l'utili
 
 Vous pouvez embaucher une équipe de développement pour faire passer vos sites à JAMstack, mais chez Dcycle, nous avons constaté que la plupart des entreprises préfèrent un **modèle par abonnement** avec des **coûts mensuels prévisibles**.
 
-Si votre budget mensuel de gestion de sites web publics est de 500 $ ou plus, [contactez-nous](http://blog.dcycle.com/contact/) si vous voulez planifier un appel d'une heure pour discuter de la façon dont nous pouvons faire passer vos sites web à un modèle d'abonnement d'entreprise entièrement personnalisable, sans aucune dépendance envers un fournisseur.
+Si votre budget mensuel de gestion de sites web publics est de 500 $ ou plus, [contactez-nous](/fr/contact/) si vous voulez planifier un appel d'une heure pour discuter de la façon dont nous pouvons faire passer vos sites web à un modèle d'abonnement d'entreprise entièrement personnalisable, sans aucune dépendance envers un fournisseur.
 
 Si vous êtes plutôt du genre bricoleur, faites une recherche sur la migration de Drupal, Wordpress ou Node.js vers JAMstack. Avant de vous lancer vous-même, toutefois, faites-vous une faveur et lisez [Common Small Business Mistake: The Do-It-Yourself Attitude (30 avril 2020) par Ana Fejzagic Livancic, sur LinkedIn](https://www.linkedin.com/pulse/common-small-business-mistake-do-it-yourself-attitude-ena/).
 

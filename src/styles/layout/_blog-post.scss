@@ -26,6 +26,14 @@
     opacity: 1;
 }
 
+.contact-form {
+    color: $white;
+
+    .input, .textarea {
+        margin: .25rem 0 1rem;
+    }
+}
+
 .blog-content {
     color: rgba($white, 0.8);
 

@@ -13,7 +13,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-Last week I [wrote about setting up a reverse-proxy](http://blog.dcycle.com/blog/170a6078/letsencrypt-drupal-docker/) to serve a number any number of Docker containers via https.
+Last week I [wrote about setting up a reverse-proxy](/en/blog/170a6078/letsencrypt-drupal-docker/) to serve a number any number of Docker containers via https.
 
 In order for this technique to work with Docker-Compose, we need to add a network to the Docker-Compose container.
 
@@ -22,7 +22,7 @@ Premise
 
 Let's say you have a server, such a stage.example.com, where you are running a number of Docker-Compose based projects, and you want each of them to be available on HTTPS.
 
-You might have previously set up projects on that server using the technique described in [my last post](http://blog.dcycle.com/blog/170a6078/letsencrypt-drupal-docker/), and now you want to deploy a docker-compose based project to the same server using a new domain, my-new-domain.example.com.
+You might have previously set up projects on that server using the technique described in [my last post](/en/blog/170a6078/letsencrypt-drupal-docker/), and now you want to deploy a docker-compose based project to the same server using a new domain, my-new-domain.example.com.
 
 Here's how to do it:
 
@@ -57,7 +57,7 @@ Now that you know the network id (directory_name_default), you need to add it to
 
 <!-- lang: fr -->
 
-La semaine dernière, j'ai [écrit sur la mise en place d'un proxy inverse](http://blog.dcycle.com/blog/170a6078/letsencrypt-drupal-docker/) pour servir un nombre quelconque de conteneurs Docker par https.
+La semaine dernière, j'ai [écrit sur la mise en place d'un proxy inverse](/fr/blogue/170a6078/letsencrypt-drupal-docker/) pour servir un nombre quelconque de conteneurs Docker par https.
 
 Pour que cette technique fonctionne avec Docker-Compose, nous devons ajouter un réseau au conteneur Docker-Compose.
 
@@ -66,7 +66,7 @@ Prémisse
 
 Disons que vous avez un serveur, comme stage.example.com, où vous exécutez plusieurs projets basés sur Docker-Compose, et que vous voulez que chacun soit disponible en HTTPS.
 
-Vous avez peut-être déjà mis en place des projets sur ce serveur avec la technique décrite dans [mon dernier article](http://blog.dcycle.com/blog/170a6078/letsencrypt-drupal-docker/), et vous voulez maintenant déployer un projet basé sur docker-compose sur le même serveur avec un nouveau domaine, my-new-domain.example.com.
+Vous avez peut-être déjà mis en place des projets sur ce serveur avec la technique décrite dans [mon dernier article](/fr/blogue/170a6078/letsencrypt-drupal-docker/), et vous voulez maintenant déployer un projet basé sur docker-compose sur le même serveur avec un nouveau domaine, my-new-domain.example.com.
 
 Voici comment faire :
 

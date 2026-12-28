@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-Here is what you might have in a [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module) for Drupal 8.
+Here is what you might have in a [site deployment module](/en/blog/44/what-site-deployment-module/) for Drupal 8.
 
 In `mysite_deploy.info.yml`:
 
@@ -107,7 +107,7 @@ The only real difference between a site deployment module for D7 and D8, thus, i
 
 <!-- lang: fr -->
 
-Voici ce que vous pourriez avoir dans un [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module) pour Drupal 8.
+Voici ce que vous pourriez avoir dans un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) pour Drupal 8.
 
 Dans `mysite_deploy.info.yml` :
 

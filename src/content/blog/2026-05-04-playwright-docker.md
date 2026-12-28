@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-In the article [Ddev, Drupal and Playwright (April 23, 2026)](https://blog.dcycle.com/blog/2026-04-23/ddev-drupal-playwright/), we looked at how to integrate Drupal, Ddev and Playwright using the [Lullabot/ddev-playwright extension](https://github.com/Lullabot/ddev-playwright).
+In the article [Ddev, Drupal and Playwright (April 23, 2026)](/en/blog/2026-04-23/ddev-drupal-playwright/), we looked at how to integrate Drupal, Ddev and Playwright using the [Lullabot/ddev-playwright extension](https://github.com/Lullabot/ddev-playwright).
 
 Although it works great, this raises the question of strong coupling between these technologies. In other words, if Ddev falls out of favour (as Kalabox or Lando did); or if Playwright falls out of favour (as Selenium or Puppeteer did), will we need a new "glue" layer to replace the Lullabot/ddev-playwright extension?
 
@@ -65,7 +65,7 @@ Let's start by grabbing the https://github.com/dcycle/starterkit-drupal-ddev and
 
 Your website should now be up and running.
 
-Before continuing, remember how we ran our Playwright tests (with Lullabot/ddev-playwright) in the article [Ddev, Drupal and Playwright (April 23, 2026)](https://blog.dcycle.com/blog/2026-04-23/ddev-drupal-playwright/):
+Before continuing, remember how we ran our Playwright tests (with Lullabot/ddev-playwright) in the article [Ddev, Drupal and Playwright (April 23, 2026)](/en/blog/2026-04-23/ddev-drupal-playwright/):
 
     ddev install-playwright
     ./scripts/playwright-test.sh
@@ -151,7 +151,7 @@ Regarding the use of different browsers, this is an interesting idea, although I
 
 <!-- lang: fr -->
 
-Dans l'article [Ddev, Drupal et Playwright (23 avril 2026)](https://blog.dcycle.com/blog/2026-04-23/ddev-drupal-playwright/), nous avons vu comment intégrer Drupal, Ddev et Playwright au moyen de [l'extension Lullabot/ddev-playwright](https://github.com/Lullabot/ddev-playwright).
+Dans l'article [Ddev, Drupal et Playwright (23 avril 2026)](/fr/blogue/2026-04-23/ddev-drupal-playwright/), nous avons vu comment intégrer Drupal, Ddev et Playwright au moyen de [l'extension Lullabot/ddev-playwright](https://github.com/Lullabot/ddev-playwright).
 
 Bien que cela fonctionne très bien, la question du couplage fort entre ces technologies se pose. Autrement dit, si Ddev tombe en désuétude (comme Kalabox ou Lando), ou si Playwright tombe en désuétude (comme Selenium ou Puppeteer), aurons-nous besoin d'une nouvelle couche de « colle » pour remplacer l'extension Lullabot/ddev-playwright?
 
@@ -202,7 +202,7 @@ Commençons par récupérer https://github.com/dcycle/starterkit-drupal-ddev et 
 
 Votre site web devrait maintenant fonctionner.
 
-Avant de continuer, rappelez-vous comment nous exécutions nos tests Playwright (avec Lullabot/ddev-playwright) dans l'article [Ddev, Drupal et Playwright (23 avril 2026)](https://blog.dcycle.com/blog/2026-04-23/ddev-drupal-playwright/) :
+Avant de continuer, rappelez-vous comment nous exécutions nos tests Playwright (avec Lullabot/ddev-playwright) dans l'article [Ddev, Drupal et Playwright (23 avril 2026)](/fr/blogue/2026-04-23/ddev-drupal-playwright/) :
 
     ddev install-playwright
     ./scripts/playwright-test.sh

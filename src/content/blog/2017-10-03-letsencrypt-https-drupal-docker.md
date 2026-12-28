@@ -16,7 +16,7 @@ redirect_from:
 
 This article is about serving your Drupal Docker container, and/or any other container, via https with a valid [Let's encrypt](https://letsencrypt.org) SSL certificate.
 
-Edit: if you're having trouble with Docker-Compose, read [this follow-up post](http://blog.dcycle.com/blog/7f3ea9e1/letsencrypt-docker-compose/).
+Edit: if you're having trouble with Docker-Compose, read [this follow-up post](/en/blog/7f3ea9e1/letsencrypt-docker-compose/).
 
 Step one: make sure you have a public VM
 -----
@@ -156,7 +156,7 @@ You can now bask in the knowledge that your cooking blog will not be man-in-the-
 
 Cet article explique comment servir votre conteneur Docker Drupal, ou tout autre conteneur, par https avec un certificat SSL valide de [Let's encrypt](https://letsencrypt.org).
 
-Mise à jour : si vous avez des problèmes avec Docker-Compose, lisez [cet article de suivi](http://blog.dcycle.com/blog/7f3ea9e1/letsencrypt-docker-compose/).
+Mise à jour : si vous avez des problèmes avec Docker-Compose, lisez [cet article de suivi](/fr/blogue/7f3ea9e1/letsencrypt-docker-compose/).
 
 Étape un : assurez-vous d'avoir une machine virtuelle publique
 -----

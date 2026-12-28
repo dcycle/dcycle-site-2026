@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-Say you have created a user role and deployed it with a feature dependent on your [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module). Now you want to delete it:
+Say you have created a user role and deployed it with a feature dependent on your [site deployment module](/en/blog/44/what-site-deployment-module/). Now you want to delete it:
 
 First, remove it from your feature.
 
@@ -29,7 +29,7 @@ You will still need to remove it by adding this code to an update hook in your s
 
 <!-- lang: fr -->
 
-Disons que vous avez créé un rôle d'utilisateur et l'avez déployé avec une feature dont dépend votre [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module). Vous voulez maintenant le supprimer :
+Disons que vous avez créé un rôle d'utilisateur et l'avez déployé avec une feature dont dépend votre [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/). Vous voulez maintenant le supprimer :
 
 D'abord, retirez-le de votre feature.
 
