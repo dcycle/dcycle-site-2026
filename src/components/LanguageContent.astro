@@ -1,0 +1,11 @@
+---
+import { withBase } from '../site.config.js'
+import { filterLanguage } from '../lib/language.js'
+
+const { lang = 'en' } = Astro.props
+// Links and images starting with "/" need the site's base path.
+const html = filterLanguage(await Astro.slots.render('default'), lang)
+  .replace(/(<[^>]*\s(?:src|href)=")(\/(?!\/)[^"]*)/g, (_, before, path) => before + withBase(path))
+---
+
+<Fragment set:html={html} />

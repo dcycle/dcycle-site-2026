@@ -1,0 +1,12 @@
+---
+import { z } from 'astro/zod'
+import { translated } from '../../lib/schema.js'
+import { paragraphs } from '../../lib/text.js'
+
+export const id = 'intro_text'
+export const args = z.object({ text: translated })
+
+const { text, lang = 'en' } = Astro.props
+---
+
+{paragraphs(text[lang]).map((paragraph) => <p>{paragraph}</p>)}

@@ -1,0 +1,46 @@
+---
+import { t } from '../site.config.js'
+import { otherLanguages } from '../lib/projects.js'
+import { paragraphs } from '../lib/text.js'
+import Layout from '../layouts/Default.astro'
+import Navbar from './Navbar.astro'
+import NavbarClone from './NavbarClone.astro'
+import Breadcrumb from './sections/Breadcrumb.astro'
+
+const { project, lang = 'en' } = Astro.props
+const { title, url, tags, description } = project.data
+const other = otherLanguages(lang, project.slug)
+---
+
+<Layout title={title} lang={lang} other={other}>
+  <div class="media-wrapper">
+    <section class="hero">
+      <div class="hero-head">
+        <NavbarClone lang={lang} other={other} pageId="projects" />
+        <Navbar lang={lang} other={other} pageId="projects" />
+      </div>
+      <div class="hero-body">
+        <div class="container">
+          <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title}</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="post-body">
+          <Breadcrumb ids={['home', 'projects']} current={title} lang={lang} />
+          <div class="content">
+            {tags.length > 0 && (
+              <div class="tags">
+                {tags.map((tag) => <span class="tag">{tag}</span>)}
+              </div>
+            )}
+            {paragraphs(description[lang]).map((paragraph) => <p>{paragraph}</p>)}
+            {url && <a href={url}>{t.viewProject[lang]}</a>}
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>

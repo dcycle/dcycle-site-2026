@@ -3,6 +3,7 @@ import NavbarCommon from './NavbarCommon.astro'
 const {
   lang = 'en',
   other = [],
+  pageId,
 } = Astro.props;
 ---
 
@@ -14,9 +15,9 @@ const {
   <NavbarCommon
     lang={lang}
     other={other}
+    pageId={pageId}
     menuId="cloneNavbarMenu"
     menuClass="navbar-menu"
-    telegramTarget="_blank"
     signupClass="navbar-item is-nav-link"
   />
 </nav>

@@ -1,0 +1,15 @@
+---
+import { withBase } from '../../site.config.js'
+import { getProjects, projectsPath } from '../../lib/projects.js'
+
+export const id = 'project_list'
+
+const { lang = 'en' } = Astro.props
+const projects = await getProjects()
+---
+
+<ul>
+  {projects.map((project) => (
+    <li><a href={withBase(`${projectsPath[lang]}/${project.slug}`)}>{project.data.title}</a></li>
+  ))}
+</ul>

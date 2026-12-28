@@ -1,0 +1,51 @@
+/*! _blog-post.scss */
+
+.blog-list {
+    li {
+        padding: 6px 0;
+    }
+
+    time {
+        display: inline-block;
+        min-width: 11rem;
+        font-size: .85rem;
+        color: $white;
+        opacity: 0.7;
+    }
+}
+
+.blog-content {
+    color: rgba($white, 0.8);
+
+    h1, h2, h3, h4, h5, h6, strong, th, td {
+        color: $white;
+    }
+
+    //Bulma's own rule for table headers is more specific than the one above
+    table thead th, table thead td, table tfoot th, table tfoot td {
+        color: $white;
+    }
+
+    //The headings' ids are targets for links, so leave space for the navbar
+    h1, h2, h3, h4, h5, h6 {
+        font-family: $font-heading;
+        scroll-margin-top: 5rem;
+    }
+
+    //Undo the paragraph padding inside lists and quotes
+    li p, blockquote p {
+        padding-bottom: 0;
+    }
+
+    blockquote {
+        background: transparent;
+    }
+
+    p, li {
+        overflow-wrap: anywhere;
+    }
+
+    iframe, img {
+        max-width: 100%;
+    }
+}
