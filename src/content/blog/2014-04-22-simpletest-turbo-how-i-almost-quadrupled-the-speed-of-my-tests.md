@@ -28,11 +28,11 @@ When we look at what is taking so long, we notice that a majority of the process
 
 Enter [Simpletest Turbo](https://drupal.org/project/simpletest_turbo), which provides very simple code to _cache_ your database once the setUp() function is run, so the next test can simply reuse the same database starting point rather than recreate everything from scratch.
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/screen_shot_2014-04-22_at_3.13.55_pm.png" />
+<img src="/assets/img/2014-04-22-simpletest-turbo-how-i-almost-quadrupled-the-speed-of-my-tests/screen_shot_2014-04-22_at_3.13.55_pm.png" />
 
 Although Simpletest Turbo is in early stages of development, I have used it to almost _quadruple the speed of my tests_, as you can see from this Jenkins trend chart:
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/screen_shot_2014-04-22_at_3.14.08_pm.png" />
+<img src="/assets/img/2014-04-22-simpletest-turbo-how-i-almost-quadrupled-the-speed-of-my-tests/screen_shot_2014-04-22_at_3.14.08_pm.png" />
 
 I know: my tests are failing more than I would like them to, but now I'm getting feedback every 25 minutes instead of every 95 minutes, so failures are easier to pinpoint and fix.
 
@@ -54,11 +54,11 @@ Lorsque nous regardons ce qui prend tant de temps, nous remarquons que la majori
 
 C'est ici qu'intervient [Simpletest Turbo](https://drupal.org/project/simpletest_turbo), qui fournit du code très simple pour _mettre en cache_ votre base de données une fois la fonction setUp() exécutée, de sorte que le test suivant puisse simplement réutiliser le même point de départ plutôt que de tout recréer à partir de zéro.
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/screen_shot_2014-04-22_at_3.13.55_pm.png" />
+<img src="/assets/img/2014-04-22-simpletest-turbo-how-i-almost-quadrupled-the-speed-of-my-tests/screen_shot_2014-04-22_at_3.13.55_pm.png" />
 
 Bien que Simpletest Turbo en soit aux premiers stades de son développement, je l'ai utilisé pour presque _quadrupler la vitesse de mes tests_, comme vous pouvez le voir dans ce graphique de tendance de Jenkins :
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/screen_shot_2014-04-22_at_3.14.08_pm.png" />
+<img src="/assets/img/2014-04-22-simpletest-turbo-how-i-almost-quadrupled-the-speed-of-my-tests/screen_shot_2014-04-22_at_3.14.08_pm.png" />
 
 Je sais : mes tests échouent plus que je le voudrais, mais j'obtiens maintenant une rétroaction toutes les 25 minutes au lieu de toutes les 95 minutes; les échecs sont donc plus faciles à cerner et à corriger.
 

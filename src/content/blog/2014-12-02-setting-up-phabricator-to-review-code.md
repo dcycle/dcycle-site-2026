@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-[Phabricator](http://phabricator.org) is a free open-source code review and workflow management system. Here is how it can be integrated into a code-review workflow.
+Phabricator (no longer available) is a free open-source code review and workflow management system. Here is how it can be integrated into a code-review workflow.
 
 Step 1: install Phabricator and make it track a git repo
 ---------------------------
@@ -76,7 +76,7 @@ At this point any user can comment on the review change.
 
 <!-- lang: fr -->
 
-[Phabricator](http://phabricator.org) est un système gratuit et à code source ouvert de révision de code et de gestion de flux de travail. Voici comment il peut être intégré à un flux de travail de révision de code.
+Phabricator (n'est plus disponible) est un système gratuit et à code source ouvert de révision de code et de gestion de flux de travail. Voici comment il peut être intégré à un flux de travail de révision de code.
 
 Étape 1 : installer Phabricator et lui faire suivre un dépôt git
 ---------------------------

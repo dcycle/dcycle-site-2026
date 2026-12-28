@@ -13,6 +13,8 @@ maxrequestspersecond=1000
 ignore=
   # Drupal.org always answers 403 forbidden to link checkers.
   [./]drupal\.org(/|$)
+  # These sites also refuse link checkers, although their pages work in a browser.
+  ^https?://([^/]+\.)?(stackoverflow|stackexchange|superuser|medium|amazon|nytimes)\.com(:|/|$)
   # Sample addresses in blog posts, which do not exist.
   ^https?://([^/]+\.)?example\.(com|org|net)(:|/|$)
   ^https?://(localhost|0\.0\.0\.0)(:|/|$)

@@ -72,7 +72,7 @@ In this case, we are using taxonomy terms for the wrong purpose. Taxonomy terms,
 
 A potential solution in this case would be to create a new field for articles, perhaps a multiple selection field, with "blog" as one of the possible values. Now, when we create a view filtered by the value "blog" in our new field, we are no longer referencing an incremental ID in our code.
 
-I myself made this very mistake with my own website code without realizing it. The code for this website (the one you are reading) is available on Github and the issue for this problem is [documented here](https://github.com/alberto56/dcyclesite/issues/3) (I'll try to get around to fixing it soon!).
+I myself made this very mistake with my own website code without realizing it. The code for this website (the one you are reading) is available on Github and the issue for this problem is documented here (no longer available) (I'll try to get around to fixing it soon!).
 
 Deploying a fix to an existing site
 -----------------------------------
@@ -159,7 +159,7 @@ Dans ce cas, nous utilisons les termes de taxonomie à mauvais escient. Les term
 
 Une solution possible serait de créer un nouveau champ pour les articles, peut-être un champ à sélection multiple, avec « blog » comme une des valeurs possibles. Maintenant, lorsque nous créons une vue filtrée par la valeur « blog » de notre nouveau champ, nous ne faisons plus référence à un identifiant incrémentiel dans notre code.
 
-J'ai moi-même commis cette erreur avec le code de mon propre site web sans m'en rendre compte. Le code de ce site web (celui que vous lisez) est disponible sur Github, et le billet concernant ce problème est [documenté ici](https://github.com/alberto56/dcyclesite/issues/3) (j'essaierai de le corriger bientôt!).
+J'ai moi-même commis cette erreur avec le code de mon propre site web sans m'en rendre compte. Le code de ce site web (celui que vous lisez) est disponible sur Github, et le billet concernant ce problème est documenté ici (n'est plus disponible) (j'essaierai de le corriger bientôt!).
 
 Déployer une correction sur un site existant
 -----------------------------------

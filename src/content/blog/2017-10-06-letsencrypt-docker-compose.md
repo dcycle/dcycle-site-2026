@@ -5,6 +5,7 @@ id: 7f3ea9e1
 tags:
   - blog
 permalink: /blog/7f3ea9e1/letsencrypt-docker-compose/
+updated: 2026-12-28
 redirect_from:
   - /blog/7f3ea9e1/
   - /node/7f3ea9e1/

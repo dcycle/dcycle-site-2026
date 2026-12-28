@@ -65,6 +65,8 @@ const blog = defineCollection({
     // The title in the other language.
     translated_title: z.string().optional(),
     date: z.date().optional(),
+    // When the post was last brought up to date.
+    updated: z.date().optional(),
     tags: z.array(z.string()).default([]),
     // Address on the old blog; its last part is used in the new address.
     permalink: path,

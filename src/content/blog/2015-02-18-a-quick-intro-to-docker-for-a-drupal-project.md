@@ -15,7 +15,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-I recently [added Docker support to Realistic Dummy Content](https://www.drupal.org/node/2428203), a project I maintain on Drupal.org. It is now possible (with Docker installed, preferably on a [CoreOS VM](https://coreos.com/docs/running-coreos/platforms/vagrant/)) to run `./scripts/dev.sh` directly from the project directory (use the latest dev version if you try this), and have a development environment, _sans_ MAMP.
+I recently [added Docker support to Realistic Dummy Content](https://www.drupal.org/node/2428203), a project I maintain on Drupal.org. It is now possible (with Docker installed, preferably on a CoreOS VM (link no longer available)) to run `./scripts/dev.sh` directly from the project directory (use the latest dev version if you try this), and have a development environment, _sans_ MAMP.
 
 I don't consider myself an expert in Docker, virtualization, DevOps and config management, but here, nonetheless, is my experience. If I'm wrong about something, please leave a comment!
 
@@ -27,7 +27,7 @@ The DevOps movement, popularized starting in about 2010, promises to include env
 DevOps: the Config management approach
 -----
 
-The family of tools which has been around for awhile now includes [Puppet](http://puppetlabs.com), [Chef](https://www.chef.io), and [Ansible](http://www.ansible.com/home). These tools are configuration management tools: they define environment information (PHP version should be 5.3, Apache mod_rewrite should be on, etc.) and make sure a given environment conforms to that information.
+The family of tools which has been around for awhile now includes Puppet (link no longer available), [Chef](https://www.chef.io), and [Ansible](http://www.ansible.com/home). These tools are configuration management tools: they define environment information (PHP version should be 5.3, Apache mod_rewrite should be on, etc.) and make sure a given environment conforms to that information.
 
 I have used Puppet, along with [Vagrant](https://www.vagrantup.com), to deliver applications, including my [Jenkins server hosted on GitHub](https://github.com/alberto56/vagrant-jenkins).
 
@@ -61,7 +61,7 @@ The CoreOS project
 
 The [CoreOS](https://coreos.com) project has seen the promise of Docker and containers. It is an OS which ships with Docker, Git, and a few other tools, but is designed so that everything you do happens within containers (using the included Docker, and eventually [Rocket](https://coreos.com/blog/rocket/), a tool they are building). The result is that CoreOS is tiny: it takes 10 seconds to build a CoreOS instance on [DigitalOcean](https://www.digitalocean.com), for example, but almost a minute to set up a CentOS instance.
 
-Because Docker does not work on Mac OS [without going through hoops](https://docs.docker.com/installation/mac/), I decided to use [Vagrant to set up a CoreOS VM on my Mac](https://coreos.com/docs/running-coreos/platforms/vagrant/), which is speedy and works great.
+Because Docker does not work on Mac OS without going through hoops (link no longer available), I decided to use Vagrant to set up a CoreOS VM on my Mac (link no longer available), which is speedy and works great.
 
 Docker for deploying to production
 -----
@@ -74,7 +74,7 @@ I am looking forward to your comments explaining why I am wrong about not liking
 
 <!-- lang: fr -->
 
-J'ai récemment [ajouté la prise en charge de Docker à Realistic Dummy Content](https://www.drupal.org/node/2428203), un projet que je maintiens sur Drupal.org. Il est maintenant possible (avec Docker installé, de préférence sur une [machine virtuelle CoreOS](https://coreos.com/docs/running-coreos/platforms/vagrant/)) d'exécuter `./scripts/dev.sh` directement à partir du répertoire du projet (utilisez la dernière version de développement si vous essayez), et d'avoir un environnement de développement, _sans_ MAMP.
+J'ai récemment [ajouté la prise en charge de Docker à Realistic Dummy Content](https://www.drupal.org/node/2428203), un projet que je maintiens sur Drupal.org. Il est maintenant possible (avec Docker installé, de préférence sur une machine virtuelle CoreOS (le lien n'est plus disponible)) d'exécuter `./scripts/dev.sh` directement à partir du répertoire du projet (utilisez la dernière version de développement si vous essayez), et d'avoir un environnement de développement, _sans_ MAMP.
 
 Je ne me considère pas comme un expert de Docker, de la virtualisation, de DevOps et de la gestion de configuration, mais voici néanmoins mon expérience. Si je me trompe, veuillez laisser un commentaire!
 
@@ -86,7 +86,7 @@ Le mouvement DevOps, popularisé à partir de 2010 environ, promet d'inclure les
 DevOps : l'approche par gestion de configuration
 -----
 
-La famille d'outils qui existe depuis un certain temps comprend [Puppet](http://puppetlabs.com), [Chef](https://www.chef.io) et [Ansible](http://www.ansible.com/home). Ce sont des outils de gestion de configuration : ils définissent les renseignements sur l'environnement (la version de PHP devrait être 5.3, mod_rewrite d'Apache devrait être activé, etc.) et s'assurent qu'un environnement donné s'y conforme.
+La famille d'outils qui existe depuis un certain temps comprend Puppet (le lien n'est plus disponible), [Chef](https://www.chef.io) et [Ansible](http://www.ansible.com/home). Ce sont des outils de gestion de configuration : ils définissent les renseignements sur l'environnement (la version de PHP devrait être 5.3, mod_rewrite d'Apache devrait être activé, etc.) et s'assurent qu'un environnement donné s'y conforme.
 
 J'ai utilisé Puppet, avec [Vagrant](https://www.vagrantup.com), pour livrer des applications, dont mon [serveur Jenkins hébergé sur GitHub](https://github.com/alberto56/vagrant-jenkins).
 
@@ -120,7 +120,7 @@ Le projet CoreOS
 
 Le projet [CoreOS](https://coreos.com) a vu la promesse de Docker et des conteneurs. C'est un système d'exploitation livré avec Docker, Git et quelques autres outils, mais conçu pour que tout ce que vous faites se passe dans des conteneurs (avec le Docker inclus et, un jour, [Rocket](https://coreos.com/blog/rocket/), un outil qu'ils construisent). Le résultat est que CoreOS est minuscule : il faut 10 secondes pour construire une instance CoreOS sur [DigitalOcean](https://www.digitalocean.com), par exemple, mais presque une minute pour mettre en place une instance CentOS.
 
-Comme Docker ne fonctionne pas sur Mac OS [sans quelques acrobaties](https://docs.docker.com/installation/mac/), j'ai décidé d'utiliser [Vagrant pour mettre en place une machine virtuelle CoreOS sur mon Mac](https://coreos.com/docs/running-coreos/platforms/vagrant/), ce qui est rapide et fonctionne très bien.
+Comme Docker ne fonctionne pas sur Mac OS sans quelques acrobaties (le lien n'est plus disponible), j'ai décidé d'utiliser Vagrant pour mettre en place une machine virtuelle CoreOS sur mon Mac (le lien n'est plus disponible), ce qui est rapide et fonctionne très bien.
 
 Docker pour déployer en production
 -----

@@ -25,7 +25,7 @@ Questions to ask of a client at the project launch
  * Do you need SSL support?
  * What is your hosting arrangement?
  * Do you have a contact form?
- * What is your anti-spam method? Note that [CAPTCHA is no longer useful](http://www.popsci.com/article/technology/rip-captcha?src=SOC&dom=fb); I like [Mollom](https://mollom.com), but it's giving me more and more false positives with time. [Honeypot](https://www.drupal.org/project/honeypot) has given me good results as well.
+ * What is your anti-spam method? Note that [CAPTCHA is no longer useful](http://www.popsci.com/article/technology/rip-captcha?src=SOC&dom=fb); I like Mollom (no longer available), but it's giving me more and more false positives with time. [Honeypot](https://www.drupal.org/project/honeypot) has given me good results as well.
  * Is WYSIWYG required? I strongly suggest [using Markdown instead](http://readwrite.com/2012/04/17/why-you-need-to-learn-markdown).
  * Confirm that all emails are sent in plain text, not HTML. If you're sending out HTML mail, [do it right](http://www.aweber.com/blog/email-marketing/plain-text-vs-html-email-2014.htm).
  * Do you need an on-site search utility? If so, some thought, and resources, need to go into it or it will be frustrating.
@@ -114,7 +114,7 @@ Launch checklist
  * Views should be cached.
  * System messages are properly themed.
  * Prevent very simple passwords.
- * [Using syslog instead of dblog](http://linuxdev.dk/blog/sending-drupal-log-enteries-syslog) on prod
+ * Using syslog instead of dblog (link no longer available) on prod
 
 In conclusion
 -------------
@@ -134,7 +134,7 @@ Questions à poser à un client au lancement du projet
  * Avez-vous besoin de la prise en charge de SSL?
  * Quelle est votre solution d'hébergement?
  * Avez-vous un formulaire de contact?
- * Quelle est votre méthode antipourriel? Notez que [CAPTCHA n'est plus utile](http://www.popsci.com/article/technology/rip-captcha?src=SOC&dom=fb); j'aime [Mollom](https://mollom.com), mais il me donne de plus en plus de faux positifs avec le temps. [Honeypot](https://www.drupal.org/project/honeypot) m'a aussi donné de bons résultats.
+ * Quelle est votre méthode antipourriel? Notez que [CAPTCHA n'est plus utile](http://www.popsci.com/article/technology/rip-captcha?src=SOC&dom=fb); j'aime Mollom (n'est plus disponible), mais il me donne de plus en plus de faux positifs avec le temps. [Honeypot](https://www.drupal.org/project/honeypot) m'a aussi donné de bons résultats.
  * Un éditeur WYSIWYG est-il requis? Je suggère fortement d'[utiliser plutôt Markdown](http://readwrite.com/2012/04/17/why-you-need-to-learn-markdown).
  * Confirmez que tous les courriels sont envoyés en texte brut, pas en HTML. Si vous envoyez des courriels HTML, [faites-le bien](http://www.aweber.com/blog/email-marketing/plain-text-vs-html-email-2014.htm).
  * Avez-vous besoin d'un outil de recherche sur le site? Si oui, il faut y consacrer de la réflexion et des ressources, sinon ce sera frustrant.
@@ -223,7 +223,7 @@ Liste de vérification pour le lancement
  * Les vues devraient être mises en cache.
  * Les messages du système sont bien stylisés.
  * Empêcher les mots de passe très simples.
- * [Utiliser syslog au lieu de dblog](http://linuxdev.dk/blog/sending-drupal-log-enteries-syslog) en production
+ * Utiliser syslog au lieu de dblog (le lien n'est plus disponible) en production
 
 En conclusion
 -------------

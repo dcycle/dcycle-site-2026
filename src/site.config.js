@@ -1,5 +1,10 @@
 export const siteName = 'Dcycle'
 
+// Blog posts not written or updated for more than this number of months display
+// a warning that they may be out of date. At least 12, as the warning gives the
+// age in years.
+export const blog_posts_fresh_time_months = 30
+
 // Prefixes a root-relative path (e.g. '/img/logo.svg') with the site's
 // deployed base path, so links and assets resolve correctly when the site
 // is served from a subpath (e.g. GitHub Pages project sites).
@@ -43,22 +48,3 @@ export const smallMenu = [
     },
   },
 ];
-
-export const t = {
-  tagline: {
-    fr: 'Consultant numérique',
-    en: 'Digital Consultant',
-  },
-  subtitle: {
-    fr: 'Drupal, sites statiques, automatisation, assurance qualité, gestion de projet.',
-    en: 'Drupal, static site generation, automation, QA, project management.',
-  },
-  viewProject: {
-    fr: 'Voir le projet',
-    en: 'View project',
-  },
-  notTranslated: {
-    fr: "Cet article n'est pas encore traduit en français.",
-    en: 'This post has not been translated into English yet.',
-  },
-};

@@ -35,7 +35,7 @@ The result has been that I now tend to use Drupal for what it's good at, data-he
 
 [My blog](http://blog.dcycle.com) has looked like this for quite some time:
 
-<img alt="Very ugly design." src="http://blog.dcycle.com/assets/img/ugh.png" />
+<img alt="Very ugly design." src="/assets/img/ugh.png" />
 
 It seemed to be time to refresh it. My goals were:
 
@@ -116,7 +116,7 @@ Le résultat est que j'ai maintenant tendance à utiliser Drupal pour ce qu'il f
 
 [Mon blogue](http://blog.dcycle.com) a eu cette apparence pendant un bon moment :
 
-<img alt="Design très laid." src="http://blog.dcycle.com/assets/img/ugh.png" />
+<img alt="Design très laid." src="/assets/img/ugh.png" />
 
 Il semblait temps de le rafraîchir. Mes objectifs étaient :
 

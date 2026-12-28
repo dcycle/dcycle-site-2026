@@ -22,7 +22,7 @@ In this article I am referring to deployment of site configuration (not content)
 
 Taking best practices to the extreme, it is possible to deploy _continually_, dozens of times a day, automatically. The following procedure is a proof of concept, and you will probably want to adapt it to your needs, introducing a manual step perhaps, if only to make sure your deployments happen on fixed schedule.
 
-Still, I have started using the exact procedure discussed herein to deploy the website you are currently reading, [blog.dcycle.com](http://blog.dcycle.com). Furthermore, [the code is on Github](https://github.com/alberto56/dcyclesite), so anyone can reproduce the dcycle project site, without the content (I'll detail how later on).
+Still, I have started using the exact procedure discussed herein to deploy the website you are currently reading, [blog.dcycle.com](http://blog.dcycle.com). Furthermore, the code is on Github (no longer available), so anyone can reproduce the dcycle project site, without the content (I'll detail how later on).
 
 Initial goal
 ============
@@ -53,7 +53,7 @@ Tools
 Before getting started, make sure you have the following.
 
  * A continuous integration server, which can be on your laptop if you wish. [Jenkins](http://jenkins-ci.org) is easy to set up, and took me five minutes to install on Mac OS, and another five minutes on CentOS. Just follow the instructions.
- * A central git repo. You can fork [the code for the blog.dcycle.com website](https://github.com/alberto56/dcyclesite) if you like.
+ * A central git repo. You can fork the code for the blog.dcycle.com website (no longer available) if you like.
  * A webserver on your laptop. I am using [MAMP](http://www.mamp.info/en/index.html).
  * Access to your production website on the command line via SSH.
  * SSH public-private key access to the production server, to avoid being asked for passwords. This is important for Jenkins to modify the production server automatically.
@@ -322,7 +322,7 @@ Jenkins is one of the easiest pieces of software I have ever installed. You can 
 Once that is done, set up Jenkins:
 
  * Make sure the `jenkins` user on your Jenkins server has an SSH key pair, and has public-private SSH key access to both the git repo and the production server. Note that this will allow anyone with access to your Jenkins server to access your production server and your git repo, so apply security best practices to your Jenkins server!
- * In Jenkins's plugin manager page, install [the Git plugin](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin) and the [post-build task plugin](http://wiki.hudson-ci.org/display/HUDSON/Post+build+task), which allows you to add a second script if the first script succeeds.
+ * In Jenkins's plugin manager page, install [the Git plugin](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin) and the post-build task plugin (link no longer available), which allows you to add a second script if the first script succeeds.
 
 Now create a single job with the following attributes:
 
@@ -387,7 +387,7 @@ Dans cet article, je parle du déploiement de la configuration d'un site (et non
 
 En poussant les pratiques exemplaires à l'extrême, il est possible de déployer _en continu_, des dizaines de fois par jour, automatiquement. La procédure suivante est une preuve de concept, et vous voudrez probablement l'adapter à vos besoins, peut-être en y ajoutant une étape manuelle, ne serait-ce que pour vous assurer que vos déploiements se font selon un horaire fixe.
 
-J'ai néanmoins commencé à utiliser exactement la procédure présentée ici pour déployer le site web que vous lisez en ce moment, [blog.dcycle.com](http://blog.dcycle.com). De plus, [le code est sur Github](https://github.com/alberto56/dcyclesite), de sorte que n'importe qui peut reproduire le site du projet dcycle, sans le contenu (j'expliquerai comment plus loin).
+J'ai néanmoins commencé à utiliser exactement la procédure présentée ici pour déployer le site web que vous lisez en ce moment, [blog.dcycle.com](http://blog.dcycle.com). De plus, le code est sur Github (n'est plus disponible), de sorte que n'importe qui peut reproduire le site du projet dcycle, sans le contenu (j'expliquerai comment plus loin).
 
 Objectif initial
 ============
@@ -418,7 +418,7 @@ Outils
 Avant de commencer, assurez-vous d'avoir ce qui suit.
 
  * Un serveur d'intégration continue, qui peut être sur votre portable si vous le voulez. [Jenkins](http://jenkins-ci.org) est facile à mettre en place : il m'a fallu cinq minutes pour l'installer sous Mac OS, et cinq autres sous CentOS. Suivez simplement les instructions.
- * Un dépôt git central. Vous pouvez faire un fork du [code du site web blog.dcycle.com](https://github.com/alberto56/dcyclesite) si vous le voulez.
+ * Un dépôt git central. Vous pouvez faire un fork du code du site web blog.dcycle.com (n'est plus disponible) si vous le voulez.
  * Un serveur web sur votre portable. J'utilise [MAMP](http://www.mamp.info/en/index.html).
  * Un accès à votre site web de production en ligne de commande par SSH.
  * Un accès par clés SSH publique et privée au serveur de production, pour éviter de se faire demander des mots de passe. C'est important pour que Jenkins puisse modifier le serveur de production automatiquement.
@@ -687,7 +687,7 @@ Jenkins est un des logiciels les plus faciles que j'aie jamais installés. Vous 
 Une fois cela fait, configurez Jenkins :
 
  * Assurez-vous que l'utilisateur `jenkins` de votre serveur Jenkins a une paire de clés SSH, et qu'il a un accès par clés SSH publique et privée au dépôt git et au serveur de production. Notez que cela permettra à quiconque a accès à votre serveur Jenkins d'accéder à votre serveur de production et à votre dépôt git; appliquez donc les pratiques exemplaires de sécurité à votre serveur Jenkins!
- * Dans la page de gestion des plugiciels de Jenkins, installez [le plugiciel Git](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin) et le [plugiciel post-build task](http://wiki.hudson-ci.org/display/HUDSON/Post+build+task), qui permet d'ajouter un deuxième script si le premier réussit.
+ * Dans la page de gestion des plugiciels de Jenkins, installez [le plugiciel Git](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin) et le plugiciel post-build task (le lien n'est plus disponible), qui permet d'ajouter un deuxième script si le premier réussit.
 
 Créez maintenant une seule tâche avec les attributs suivants :
 

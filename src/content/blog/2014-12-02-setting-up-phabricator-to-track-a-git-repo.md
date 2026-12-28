@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-[Phabricator](http://phabricator.org) is a free open-source code review and workflow management system. Here is how it can be used to track a git repo.
+Phabricator (no longer available) is a free open-source code review and workflow management system. Here is how it can be used to track a git repo.
 
 Step 1: install Phabricator
 ---------------------------
@@ -79,7 +79,7 @@ Next step
 
 <!-- lang: fr -->
 
-[Phabricator](http://phabricator.org) est un système gratuit et à code source ouvert de révision de code et de gestion de flux de travail. Voici comment l'utiliser pour suivre un dépôt git.
+Phabricator (n'est plus disponible) est un système gratuit et à code source ouvert de révision de code et de gestion de flux de travail. Voici comment l'utiliser pour suivre un dépôt git.
 
 Étape 1 : installer Phabricator
 ---------------------------

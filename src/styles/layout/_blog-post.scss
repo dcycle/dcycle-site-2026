@@ -5,13 +5,25 @@
         padding: 6px 0;
     }
 
-    time {
+    .post-date {
         display: inline-block;
         min-width: 11rem;
+        margin-right: .5rem;
         font-size: .85rem;
         color: $white;
         opacity: 0.7;
     }
+}
+
+//Displayed by ./public/js/out-of-date.js. More specific than the general style
+//of paragraphs, which are partly transparent
+.post-body p.out-of-date {
+    margin-bottom: 1.5rem;
+    padding: 1rem 1.25rem;
+    border-radius: 4px;
+    background: #c00;
+    color: $white;
+    opacity: 1;
 }
 
 .blog-content {

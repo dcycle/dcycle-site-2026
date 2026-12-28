@@ -238,7 +238,7 @@ Resources and further reading
 * [Drupal.org issue: Generating cacheable responses results in Logic Exception](https://www.drupal.org/project/drupal/issues/2745475)
 * [Drupal.org Issue: Exception in EarlyRenderingControllerWrapperSubscriber is a DX nightmare, remove it](https://www.drupal.org/project/drupal/issues/2638686)
 * [Cache tags explained](https://www.drupal.org/docs/8/api/cache-api/cache-tags)
-* [Using normalizers to alter REST JSON structure in Drupal 8,, Edward Chan, March 22, 2017, Mediacurrent](http://www.mediacurrent.com/blog/using-normalizers-alter-rest-json-structure-drupal-8)
+* Using normalizers to alter REST JSON structure in Drupal 8,, Edward Chan, March 22, 2017, Mediacurrent (no longer available)
 * [ModifiedResourceResponse](https://api.drupal.org/api/drupal/core!modules!rest!src!ModifiedResourceResponse.php/8.2.x), to return responses which are never cached.
 
 <!-- lang: fr -->
@@ -468,5 +468,5 @@ Ressources et lectures complémentaires
 * [Billet Drupal.org : Generating cacheable responses results in Logic Exception](https://www.drupal.org/project/drupal/issues/2745475)
 * [Billet Drupal.org : Exception in EarlyRenderingControllerWrapperSubscriber is a DX nightmare, remove it](https://www.drupal.org/project/drupal/issues/2638686)
 * [Les étiquettes de cache expliquées](https://www.drupal.org/docs/8/api/cache-api/cache-tags)
-* [Using normalizers to alter REST JSON structure in Drupal 8, Edward Chan, 22 mars 2017, Mediacurrent](http://www.mediacurrent.com/blog/using-normalizers-alter-rest-json-structure-drupal-8)
+* Using normalizers to alter REST JSON structure in Drupal 8, Edward Chan, 22 mars 2017, Mediacurrent (n'est plus disponible)
 * [ModifiedResourceResponse](https://api.drupal.org/api/drupal/core!modules!rest!src!ModifiedResourceResponse.php/8.2.x), pour retourner des réponses qui ne sont jamais mises en cache.

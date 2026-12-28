@@ -215,7 +215,7 @@ I have found that most clients will send unversioned Excel files or (ugh!) Word 
 
 After a 30-minute traning on how to translate strings, with hyperlinks to the string-translation pages on a wiki perhaps, clients are empowered to do their own translation, and developers are not distracted.
 
-An added bonus of string overrides is that you can write your end-to-end tests based on unchanging strings, [for example here we are asserting that the string "Log In" is on the /user page](https://github.com/dcycle/starterkit-drupal8site/blob/9/tests/browser-tests/testLogInAndEdit.js), regardless of whether your site-editors decide to change, say, "Log In" to "Log in" (with a lower-case i) or whatever else.
+An added bonus of string overrides is that you can write your end-to-end tests based on unchanging strings, for example here we are asserting that the string "Log In" is on the /user page (link no longer available), regardless of whether your site-editors decide to change, say, "Log In" to "Log in" (with a lower-case i) or whatever else.
 
 Happy coding!
 
@@ -422,6 +422,6 @@ J'ai constaté que la plupart des clients envoient des fichiers Excel non versio
 
 Après une formation de 30 minutes sur la traduction de chaînes, avec peut-être des hyperliens vers les pages de traduction sur un wiki, les clients peuvent faire leurs propres traductions, et les développeurs ne sont pas distraits.
 
-Un autre avantage de la redéfinition de chaînes est que vous pouvez écrire vos tests de bout en bout en fonction de chaînes qui ne changent pas, [par exemple, ici nous vérifions que la chaîne « Log In » est sur la page /user](https://github.com/dcycle/starterkit-drupal8site/blob/9/tests/browser-tests/testLogInAndEdit.js), que les éditeurs de votre site décident ou non de changer, disons, « Log In » pour « Log in » (avec un i minuscule) ou quoi que ce soit d'autre.
+Un autre avantage de la redéfinition de chaînes est que vous pouvez écrire vos tests de bout en bout en fonction de chaînes qui ne changent pas, par exemple, ici nous vérifions que la chaîne « Log In » est sur la page /user (le lien n'est plus disponible), que les éditeurs de votre site décident ou non de changer, disons, « Log In » pour « Log in » (avec un i minuscule) ou quoi que ce soit d'autre.
 
 Bonne programmation!

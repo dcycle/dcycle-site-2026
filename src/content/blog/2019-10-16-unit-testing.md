@@ -601,7 +601,7 @@ In fact, it is possible to tweak our code a bit to allow it to run on the Drupal
 
 To make sure this works, I created a project (it has to be a full project, as far as I can tell, can't be a sandbox project, or at least I didn't figure out to do this with a sandbox project) at [Unit Test Tutorial](https://www.drupal.org/project/unit_test_tutorial). I then activated automated testing under the [Automated testing tab](https://www.drupal.org/node/3088433/qa).
 
-The results can be seen on [the Drupal testbot](https://dispatcher.drupalci.org/job/drupal_contrib/60976/console). Look for these lines specifically:
+The results can be seen on the Drupal testbot (no longer available). Look for these lines specifically:
 
     20:32:38 Drupal\Tests\auto_entitylabel\Unit\AutoEntityLabelSingletonT   2 passes
     20:32:38 Drupal\Tests\auto_entitylabel\Unit\AutoEntityLabelManagerTes   4 passes
@@ -1221,7 +1221,7 @@ En fait, il est possible de modifier un peu notre code pour lui permettre de fon
 
 Pour m'assurer que cela fonctionne, j'ai créé un projet (il doit s'agir d'un projet complet, pour autant que je sache, et non d'un projet bac à sable, ou du moins je n'ai pas trouvé comment le faire avec un projet bac à sable) à [Unit Test Tutorial](https://www.drupal.org/project/unit_test_tutorial). J'ai ensuite activé les tests automatisés dans l'[onglet Automated testing](https://www.drupal.org/node/3088433/qa).
 
-Les résultats peuvent être vus sur [le testbot de Drupal](https://dispatcher.drupalci.org/job/drupal_contrib/60976/console). Cherchez précisément ces lignes :
+Les résultats peuvent être vus sur le testbot de Drupal (n'est plus disponible). Cherchez précisément ces lignes :
 
     20:32:38 Drupal\Tests\auto_entitylabel\Unit\AutoEntityLabelSingletonT   2 passes
     20:32:38 Drupal\Tests\auto_entitylabel\Unit\AutoEntityLabelManagerTes   4 passes

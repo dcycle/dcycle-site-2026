@@ -2,6 +2,7 @@
 import { z } from 'astro/zod'
 import { withBase } from '../../site.config.js'
 import { getPage } from '../../lib/pages.js'
+import { t } from '../../lib/translate.js'
 
 export const id = 'breadcrumb'
 export const args = z.object({ ids: z.array(z.string()) })
@@ -12,7 +13,7 @@ const { ids, current, lang = 'en' } = Astro.props
 const parents = await Promise.all(ids.map((id) => getPage(id)))
 ---
 
-<nav class="breadcrumb" aria-label={lang === 'fr' ? "Fil d'Ariane" : 'Breadcrumb'}>
+<nav class="breadcrumb" aria-label={t('breadcrumb', lang)}>
   <ul>
     {parents.map(({ data }) => (
       <li><a href={withBase(data.path[lang])}>{data.title[lang]}</a></li>

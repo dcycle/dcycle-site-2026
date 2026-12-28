@@ -1,0 +1,21 @@
+---
+// A warning at the top of old blog posts, hidden until
+// ./public/js/out-of-date.js finds that the post is too old.
+import { blog_posts_fresh_time_months, withBase } from '../site.config.js'
+import { lastUpdate } from '../lib/blog.js'
+import { t } from '../lib/translate.js'
+
+const { post, lang = 'en' } = Astro.props
+---
+
+<p
+  class="out-of-date"
+  lang={lang}
+  data-date={lastUpdate(post).toISOString().slice(0, 10)}
+  data-fresh-months={blog_posts_fresh_time_months}
+  data-text={t('outOfDate', lang)}
+  hidden
+></p>
+
+{/* Inline, because Astro would otherwise add the script to other pages too. */}
+<script is:inline type="module" src={withBase('/js/out-of-date.js')}></script>

@@ -12,12 +12,12 @@ redirect_from:
 
 <!-- lang: en -->
 
-I recently ran into [this issue](https://stackoverflow.com/questions/52618632/drupal-8-how-to-prevent-drupal-httpclient-from-caching-invalid-results-such-as); to fix it I needed to simulate an infinite redirect. To do so edit the .htaccess file and, right after `RewriteEngine on`, put:
+I recently ran into this issue (link no longer available); to fix it I needed to simulate an infinite redirect. To do so edit the .htaccess file and, right after `RewriteEngine on`, put:
 
     RewriteRule ^(.*)$ /$1 [R=301,L]
 
 <!-- lang: fr -->
 
-J'ai récemment rencontré [ce problème](https://stackoverflow.com/questions/52618632/drupal-8-how-to-prevent-drupal-httpclient-from-caching-invalid-results-such-as); pour le corriger, j'ai eu besoin de simuler une redirection infinie. Pour ce faire, modifiez le fichier .htaccess et, juste après `RewriteEngine on`, mettez :
+J'ai récemment rencontré ce problème (le lien n'est plus disponible); pour le corriger, j'ai eu besoin de simuler une redirection infinie. Pour ce faire, modifiez le fichier .htaccess et, juste après `RewriteEngine on`, mettez :
 
     RewriteRule ^(.*)$ /$1 [R=301,L]

@@ -15,7 +15,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-[Docker](https://www.docker.com) is now available [natively on Mac OS](https://docs.docker.com/docker-for-mac/) in addition to Linux. Docker is also included with [CoreOS](https://coreos.com) which you can run on remote Virtual Machines, or locally through [Vagrant](https://coreos.com/os/docs/latest/booting-on-vagrant.html).
+[Docker](https://www.docker.com) is now available [natively on Mac OS](https://docs.docker.com/docker-for-mac/) in addition to Linux. Docker is also included with [CoreOS](https://coreos.com) which you can run on remote Virtual Machines, or locally through Vagrant (link no longer available).
 
 Once you have installed Docker and Git, locally or remotely, you don't need to install anything else.
 
@@ -141,7 +141,7 @@ Again, when you are finished you can destroy your containers, noting that all da
 
 <!-- lang: fr -->
 
-[Docker](https://www.docker.com) est maintenant disponible [nativement sur Mac OS](https://docs.docker.com/docker-for-mac/) en plus de Linux. Docker est aussi inclus dans [CoreOS](https://coreos.com), que vous pouvez exécuter sur des machines virtuelles distantes, ou localement avec [Vagrant](https://coreos.com/os/docs/latest/booting-on-vagrant.html).
+[Docker](https://www.docker.com) est maintenant disponible [nativement sur Mac OS](https://docs.docker.com/docker-for-mac/) en plus de Linux. Docker est aussi inclus dans [CoreOS](https://coreos.com), que vous pouvez exécuter sur des machines virtuelles distantes, ou localement avec Vagrant (le lien n'est plus disponible).
 
 Une fois Docker et Git installés, localement ou à distance, vous n'avez rien d'autre à installer.
 

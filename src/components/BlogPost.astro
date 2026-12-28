@@ -1,17 +1,17 @@
 ---
-import { t } from '../site.config.js'
-import { postDate, postPath, postTitle } from '../lib/blog.js'
+import { postPath, postTitle } from '../lib/blog.js'
 import { hasLanguage } from '../lib/language.js'
-import { formatDate } from '../lib/text.js'
+import { t } from '../lib/translate.js'
 import Layout from '../layouts/Default.astro'
 import Navbar from './Navbar.astro'
 import NavbarClone from './NavbarClone.astro'
 import Breadcrumb from './sections/Breadcrumb.astro'
 import LanguageContent from './LanguageContent.astro'
+import OutOfDateWarning from './OutOfDateWarning.astro'
+import PostDate from './PostDate.astro'
 
 const { post, lang = 'en' } = Astro.props
 const title = postTitle(post, lang)
-const date = postDate(post)
 const { Content } = await post.render()
 const otherLang = lang === 'en' ? 'fr' : 'en'
 const other = [{ lang: otherLang, path: await postPath(post, otherLang) }]
@@ -38,8 +38,9 @@ const contentLang = translated ? lang : post.data.lang
       <div class="container">
         <div class="post-body">
           <Breadcrumb ids={['home', 'blog']} current={title} lang={lang} />
-          <p><time datetime={date.toISOString().slice(0, 10)}>{formatDate(date, lang)}</time></p>
-          {contentLang !== lang && <p class="intro">{t.notTranslated[lang]}</p>}
+          <OutOfDateWarning post={post} lang={lang} />
+          <p><PostDate post={post} lang={lang} /></p>
+          {contentLang !== lang && <p class="intro">{t('notTranslated', lang)}</p>}
           <div class="content blog-content" lang={contentLang}>
             <LanguageContent lang={contentLang}><Content /></LanguageContent>
           </div>

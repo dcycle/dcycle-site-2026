@@ -1,0 +1,30 @@
+{
+  "tagline": {
+    "en": "Digital Consultant",
+    "fr": "Consultant numérique"
+  },
+  "subtitle": {
+    "en": "Drupal, static site generation, automation, QA, project management.",
+    "fr": "Drupal, sites statiques, automatisation, assurance qualité, gestion de projet."
+  },
+  "breadcrumb": {
+    "en": "Breadcrumb",
+    "fr": "Fil d'Ariane"
+  },
+  "viewProject": {
+    "en": "View project",
+    "fr": "Voir le projet"
+  },
+  "notTranslated": {
+    "en": "This post has not been translated into English yet.",
+    "fr": "Cet article n'est pas encore traduit en français."
+  },
+  "updated": {
+    "en": "updated",
+    "fr": "mis à jour le"
+  },
+  "outOfDate": {
+    "en": "This post is more than {age} old and may be out of date.",
+    "fr": "Cet article est vieux de plus de {age} et pourrait ne pas être à jour."
+  }
+}

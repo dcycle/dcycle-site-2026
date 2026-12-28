@@ -6,6 +6,7 @@ tags:
   - planet
   - blog
 permalink: /blog/170a6078/letsencrypt-drupal-docker/
+updated: 2026-12-28
 redirect_from:
   - /blog/170a6078/
   - /node/170a6078/

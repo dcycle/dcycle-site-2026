@@ -1,7 +1,7 @@
 ---
-import { t } from '../site.config.js'
 import { otherLanguages } from '../lib/projects.js'
 import { paragraphs } from '../lib/text.js'
+import { t } from '../lib/translate.js'
 import Layout from '../layouts/Default.astro'
 import Navbar from './Navbar.astro'
 import NavbarClone from './NavbarClone.astro'
@@ -37,7 +37,7 @@ const other = otherLanguages(lang, project.slug)
               </div>
             )}
             {paragraphs(description[lang]).map((paragraph) => <p>{paragraph}</p>)}
-            {url && <a href={url}>{t.viewProject[lang]}</a>}
+            {url && <a href={url}>{t('viewProject', lang)}</a>}
           </div>
         </div>
       </div>

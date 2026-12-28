@@ -16,7 +16,7 @@ redirect_from:
 
 [Gerrit](https://code.google.com/p/gerrit/) is a free open-source code review platform created by Google. Here is how to set up a quick, insecure version of Gerrit for evaluation.
 
-You might also be interested in [Phabricator](http://phabricator.org) ([installing](http://blog.dcycle.com/blog/79), [linking with git](http://blog.dcycle.com/blog/80), and [reviewing code](http://blog.dcycle.com/blog/81)), another product which I am also evaluating for code review.
+You might also be interested in Phabricator (no longer available) ([installing](http://blog.dcycle.com/blog/79), [linking with git](http://blog.dcycle.com/blog/80), and [reviewing code](http://blog.dcycle.com/blog/81)), another product which I am also evaluating for code review.
 
 Step 1: get a new server
 ------------------------
@@ -70,13 +70,13 @@ Next step
 Resources
 ---------
 
- * [Notes on setting up Gerrit on CentOS](http://readystate4.com/2011/06/23/notes-on-setting-up-gerrit-code-review-on-centos/)
+ * Notes on setting up Gerrit on CentOS (no longer available)
 
 <!-- lang: fr -->
 
 [Gerrit](https://code.google.com/p/gerrit/) est une plateforme de révision de code gratuite et à code source ouvert, créée par Google. Voici comment mettre en place rapidement une version non sécurisée de Gerrit pour l'évaluer.
 
-Vous pourriez aussi être intéressé par [Phabricator](http://phabricator.org) ([l'installer](http://blog.dcycle.com/blog/79), [le lier à git](http://blog.dcycle.com/blog/80) et [réviser du code](http://blog.dcycle.com/blog/81)), un autre produit que j'évalue également pour la révision de code.
+Vous pourriez aussi être intéressé par Phabricator (n'est plus disponible) ([l'installer](http://blog.dcycle.com/blog/79), [le lier à git](http://blog.dcycle.com/blog/80) et [réviser du code](http://blog.dcycle.com/blog/81)), un autre produit que j'évalue également pour la révision de code.
 
 Étape 1 : obtenir un nouveau serveur
 ------------------------
@@ -130,4 +130,4 @@ Prochaine étape
 Ressources
 ---------
 
- * [Notes on setting up Gerrit on CentOS](http://readystate4.com/2011/06/23/notes-on-setting-up-gerrit-code-review-on-centos/)
+ * Notes on setting up Gerrit on CentOS (n'est plus disponible)

@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-[Phabricator](http://phabricator.org) is a free open-source code review and workflow management system. Here is how to quickly install Phabricator in a manner which should be considered non-secure, so you can determine if it is right for you. You might also be interested in [Gerrit](http://blog.dcycle.com/blog/82/setting-gerrit-centos-evaluation) or [Gitlab](https://about.gitlab.com), similar products.
+Phabricator (no longer available) is a free open-source code review and workflow management system. Here is how to quickly install Phabricator in a manner which should be considered non-secure, so you can determine if it is right for you. You might also be interested in [Gerrit](http://blog.dcycle.com/blog/82/setting-gerrit-centos-evaluation) or [Gitlab](https://about.gitlab.com), similar products.
 
 (Fans of Docker can skip this entire procedure and [use this Docker image](https://github.com/yesnault/docker-phabricator) instead.)
 
@@ -130,7 +130,7 @@ Next step
 
 <!-- lang: fr -->
 
-[Phabricator](http://phabricator.org) est un système gratuit et à code source ouvert de révision de code et de gestion de flux de travail. Voici comment installer rapidement Phabricator, d'une façon qui doit être considérée comme non sécuritaire, pour déterminer s'il vous convient. Vous pourriez aussi être intéressé par [Gerrit](http://blog.dcycle.com/blog/82/setting-gerrit-centos-evaluation) ou [Gitlab](https://about.gitlab.com), des produits semblables.
+Phabricator (n'est plus disponible) est un système gratuit et à code source ouvert de révision de code et de gestion de flux de travail. Voici comment installer rapidement Phabricator, d'une façon qui doit être considérée comme non sécuritaire, pour déterminer s'il vous convient. Vous pourriez aussi être intéressé par [Gerrit](http://blog.dcycle.com/blog/82/setting-gerrit-centos-evaluation) ou [Gitlab](https://about.gitlab.com), des produits semblables.
 
 (Les amateurs de Docker peuvent sauter toute cette procédure et [utiliser cette image Docker](https://github.com/yesnault/docker-phabricator) à la place.)
 

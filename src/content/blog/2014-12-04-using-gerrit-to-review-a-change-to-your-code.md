@@ -36,7 +36,7 @@ Each developer needs to instal `git-review` on his or her laptop in order to wor
 Step 3: clone the repo
 --------------
 
-Navigate to your project at http://gerrit.example.com:8080, and you will see the git clone command for that repository. It is important to use the ssh protocol (you will have the options for HTTP or SSH). If you do not see SSH, make sure you have a username set up on your Gerrit account, and an public ssh key associated with it. If it still does not work you can [read these instructions](http://gerrit.blog.dcycle.com:8080/Documentation/access-control.html).
+Navigate to your project at http://gerrit.example.com:8080, and you will see the git clone command for that repository. It is important to use the ssh protocol (you will have the options for HTTP or SSH). If you do not see SSH, make sure you have a username set up on your Gerrit account, and an public ssh key associated with it. If it still does not work you can read these instructions (link no longer available).
 
 Copy that command and paste it on your local machine, it will look like this:
 
@@ -119,7 +119,7 @@ Chaque développeur doit installer `git-review` sur son portable pour travailler
 Étape 3 : cloner le dépôt
 --------------
 
-Allez à votre projet à http://gerrit.example.com:8080, et vous verrez la commande git clone pour ce dépôt. Il est important d'utiliser le protocole ssh (vous aurez le choix entre HTTP et SSH). Si vous ne voyez pas SSH, assurez-vous qu'un nom d'utilisateur est défini dans votre compte Gerrit, et qu'une clé ssh publique y est associée. Si cela ne fonctionne toujours pas, vous pouvez [lire ces instructions](http://gerrit.blog.dcycle.com:8080/Documentation/access-control.html).
+Allez à votre projet à http://gerrit.example.com:8080, et vous verrez la commande git clone pour ce dépôt. Il est important d'utiliser le protocole ssh (vous aurez le choix entre HTTP et SSH). Si vous ne voyez pas SSH, assurez-vous qu'un nom d'utilisateur est défini dans votre compte Gerrit, et qu'une clé ssh publique y est associée. Si cela ne fonctionne toujours pas, vous pouvez lire ces instructions (le lien n'est plus disponible).
 
 Copiez cette commande et collez-la sur votre machine locale; elle ressemblera à ceci :
 

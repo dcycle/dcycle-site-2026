@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-I recently inherited a Drupal project which periodically imported content from a [Nuxeo](http://www.nuxeo.com/en) server, synchronizing it with Drupal nodes, thus creating, updating and deleting nodes as need be. Nuxeo content was in no case modified by Drupal.
+I recently inherited a Drupal project which periodically imported content from a [Nuxeo](https://www.nuxeo.com/en) server, synchronizing it with Drupal nodes, thus creating, updating and deleting nodes as need be. Nuxeo content was in no case modified by Drupal.
 
 The Nuxeo server was set up by a third-party provider with whom I had no contact.
 
@@ -220,7 +220,7 @@ Only once all of this is done, can we be confident to show our fix to the client
 
 <!-- lang: fr -->
 
-J'ai récemment hérité d'un projet Drupal qui importait périodiquement du contenu d'un serveur [Nuxeo](http://www.nuxeo.com/en), en le synchronisant avec des nœuds Drupal, donc en créant, en mettant à jour et en supprimant des nœuds au besoin. Le contenu Nuxeo n'était en aucun cas modifié par Drupal.
+J'ai récemment hérité d'un projet Drupal qui importait périodiquement du contenu d'un serveur [Nuxeo](https://www.nuxeo.com/en), en le synchronisant avec des nœuds Drupal, donc en créant, en mettant à jour et en supprimant des nœuds au besoin. Le contenu Nuxeo n'était en aucun cas modifié par Drupal.
 
 Le serveur Nuxeo était mis en place par un fournisseur tiers avec qui je n'avais aucun contact.
 

@@ -71,7 +71,7 @@ Tip #3: Understand the effort involved
 
 Testing is time-consuming. If your client or employer asks for it, that desire needs to come with the appropriate resources. Near the beginning of a project, you can easily double all time estimates, and the payoff will come later on.
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/pyramid2.png" />
+<img src="/assets/img/2014-02-26-eight-tips-to-remember-on-your-path-to-automated-testing/pyramid2.png" />
 
 Stakeholders cannot expect the same velocity for a project with and without automated testing: if you are implementing testing correctly, your end-of-sprint demos will contain less features. On the other hand, once you have reached your sweet spot (see chart, above), the more manageable number of bugs will mean you can continue working on features.
 
@@ -116,7 +116,7 @@ In my experience, if your entire test suite takes more than two hours to run, de
 
 In his book _[Succeeding with Agile](http://www.amazon.com/gp/product/0321579364/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0321579364&linkCode=as2&tag=dcycle-20)_, Mike Cohn came up with the idea of a test pyramid, as shown in the diagram below (you can learn more about the concept [in this blog post](http://martinfowler.com/bliki/TestPyramid.html)).
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/pyramid.png" />
+<img src="/assets/img/2014-02-26-eight-tips-to-remember-on-your-path-to-automated-testing/pyramid.png" />
 
 Based on this concept, we quickly realize that:
 
@@ -147,7 +147,7 @@ The above will happen to you. And keep in mind, you're actually very interested 
 
 These are some techniques to get people to write tests:
 
-The first is used by the Drupal project itself and is based on peer review of patches. If you submit a patch to core and it does not contain tests, it will not make it in. This requires that all code be reviewed before making it into your git repo's stable branch. There are tools for this, like [Phabricator](http://phabricator.org), but I've never successfully implemented this approach (if you have, let me know!).
+The first is used by the Drupal project itself and is based on peer review of patches. If you submit a patch to core and it does not contain tests, it will not make it in. This requires that all code be reviewed before making it into your git repo's stable branch. There are tools for this, like Phabricator (no longer available), but I've never successfully implemented this approach (if you have, let me know!).
 
 The second approach is to write your tests before writing a new feature or fixing a bug. This is known as *test-driven development (TDD)* and it generally requires people to see things from a different angle. Here is a typical scenario of TDD:
 
@@ -243,7 +243,7 @@ Conseil no 3 : comprenez l'effort requis
 
 Les tests prennent du temps. Si votre client ou votre employeur les demande, ce désir doit s'accompagner des ressources appropriées. Vers le début d'un projet, vous pouvez facilement doubler toutes les estimations de temps, et les bénéfices viendront plus tard.
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/pyramid2.png" />
+<img src="/assets/img/2014-02-26-eight-tips-to-remember-on-your-path-to-automated-testing/pyramid2.png" />
 
 Les parties prenantes ne peuvent pas s'attendre à la même vélocité pour un projet avec et sans tests automatisés : si vous mettez les tests en œuvre correctement, vos démonstrations de fin de sprint contiendront moins de fonctionnalités. En revanche, une fois que vous aurez atteint votre point d'équilibre (voir le graphique ci-dessus), le nombre plus gérable de bogues vous permettra de continuer à travailler sur des fonctionnalités.
 
@@ -288,7 +288,7 @@ D'après mon expérience, si votre suite de tests complète prend plus de deux h
 
 Dans son livre _[Succeeding with Agile](http://www.amazon.com/gp/product/0321579364/ref=as_li_tf_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0321579364&linkCode=as2&tag=dcycle-20)_, Mike Cohn a proposé l'idée d'une pyramide de tests, illustrée dans le diagramme ci-dessous (vous pouvez en apprendre plus sur ce concept [dans cet article de blogue](http://martinfowler.com/bliki/TestPyramid.html)).
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/pyramid.png" />
+<img src="/assets/img/2014-02-26-eight-tips-to-remember-on-your-path-to-automated-testing/pyramid.png" />
 
 À partir de ce concept, nous réalisons vite que :
 
@@ -319,7 +319,7 @@ C'est ce qui vous arrivera. Et gardez à l'esprit que vous vous intéressez vrai
 
 Voici quelques techniques pour amener les gens à écrire des tests :
 
-La première est utilisée par le projet Drupal lui-même et repose sur la révision des correctifs par les pairs. Si vous soumettez un correctif au cœur et qu'il ne contient pas de tests, il ne sera pas accepté. Cela exige que tout le code soit révisé avant d'entrer dans la branche stable de votre dépôt git. Il existe des outils pour cela, comme [Phabricator](http://phabricator.org), mais je n'ai jamais réussi à mettre cette approche en œuvre (si vous l'avez fait, dites-le-moi!).
+La première est utilisée par le projet Drupal lui-même et repose sur la révision des correctifs par les pairs. Si vous soumettez un correctif au cœur et qu'il ne contient pas de tests, il ne sera pas accepté. Cela exige que tout le code soit révisé avant d'entrer dans la branche stable de votre dépôt git. Il existe des outils pour cela, comme Phabricator (n'est plus disponible), mais je n'ai jamais réussi à mettre cette approche en œuvre (si vous l'avez fait, dites-le-moi!).
 
 La deuxième approche est d'écrire vos tests avant d'écrire une nouvelle fonctionnalité ou de corriger un bogue. C'est ce qu'on appelle le *développement piloté par les tests (TDD)*, et cela exige généralement de voir les choses sous un autre angle. Voici un scénario typique de TDD :
 

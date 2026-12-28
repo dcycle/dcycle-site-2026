@@ -74,7 +74,7 @@ That is why your individual projects should not directly use ports 80 and/or 443
 Adding an Nginx proxy container in front of your project's container
 -----
 
-An oft-seen approach to making your project available locally via HTTPS is to fiddle with [your Dockerfile](https://github.com/dcycle/starterkit-drupal8site/blob/master/Dockerfile), installing openssl, setting up the certificate there; and rebuilding your container. This can work, but I would argue that it has significant drawbacks:
+An oft-seen approach to making your project available locally via HTTPS is to fiddle with your Dockerfile (link no longer available), installing openssl, setting up the certificate there; and rebuilding your container. This can work, but I would argue that it has significant drawbacks:
 
 * If you have several projects running on https port 443 locally, you could only develop one at a time because you only have one 443 port on your host machine.
 * You would need to maintain the SSL portion of your code for each of your projects.
@@ -200,7 +200,7 @@ C'est pourquoi vos projets individuels ne devraient pas utiliser directement les
 Ajouter un conteneur de proxy Nginx devant le conteneur de votre projet
 -----
 
-Une approche fréquente pour rendre votre projet disponible localement par HTTPS est de jouer dans [votre Dockerfile](https://github.com/dcycle/starterkit-drupal8site/blob/master/Dockerfile), d'y installer openssl et d'y configurer le certificat, puis de reconstruire votre conteneur. Cela peut fonctionner, mais j'estime que cette approche a des inconvénients importants :
+Une approche fréquente pour rendre votre projet disponible localement par HTTPS est de jouer dans votre Dockerfile (le lien n'est plus disponible), d'y installer openssl et d'y configurer le certificat, puis de reconstruire votre conteneur. Cela peut fonctionner, mais j'estime que cette approche a des inconvénients importants :
 
 * Si vous avez plusieurs projets qui utilisent localement https sur le port 443, vous ne pourriez en développer qu'un seul à la fois, parce que vous n'avez qu'un seul port 443 sur votre machine hôte.
 * Vous devriez maintenir la partie SSL de votre code pour chacun de vos projets.

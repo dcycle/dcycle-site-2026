@@ -31,13 +31,13 @@ Every time I try to post with exactly one attachment, I get the error:
 
 I removed the attachment and figured I'd post the attachment to an image-sharing site. Then, upon saving a post, I get:
 
-<img src="https://blog.dcycle.com/assets/img/2019-04-10-quickbooks/community-err1.png" />
+<img src="/assets/img/2019-04-10-quickbooks/community-err1.png" />
 
 > There was an error while attempting to post your message. Try again in a few minutes.
 
 I'll let you, the reader, imagine what happened after "a few minutes".
 
-<img src="https://blog.dcycle.com/assets/img/2019-04-10-quickbooks/community-err2.png" />
+<img src="/assets/img/2019-04-10-quickbooks/community-err2.png" />
 
 So here is my question, Quickbooks, is anybody out there?
 -----
@@ -60,7 +60,7 @@ My balance sheet completely ignores the "7900 amortissement equipements" account
 
 How can I get 33390 HTG to show in my 7900 amortissement equipements account and in my balance sheet?
 
-<img src="https://blog.dcycle.com/assets/img/2019-04-10-quickbooks/screenshot.png" />
+<img src="/assets/img/2019-04-10-quickbooks/screenshot.png" />
 
 <!-- lang: fr -->
 
@@ -83,13 +83,13 @@ Chaque fois que j'essaie de publier avec exactement une pièce jointe, j'obtiens
 
 J'ai retiré la pièce jointe en me disant que je la publierais sur un site de partage d'images. Puis, en enregistrant une publication, j'obtiens :
 
-<img src="https://blog.dcycle.com/assets/img/2019-04-10-quickbooks/community-err1.png" />
+<img src="/assets/img/2019-04-10-quickbooks/community-err1.png" />
 
 > There was an error while attempting to post your message. Try again in a few minutes.
 
 Je vous laisse, cher lecteur, imaginer ce qui s'est passé après « quelques minutes ».
 
-<img src="https://blog.dcycle.com/assets/img/2019-04-10-quickbooks/community-err2.png" />
+<img src="/assets/img/2019-04-10-quickbooks/community-err2.png" />
 
 Voici donc ma question, Quickbooks; y a-t-il quelqu'un?
 -----
@@ -112,4 +112,4 @@ Mon bilan ignore aussi complètement le compte « 7900 amortissement equipements
 
 Comment faire apparaître 33390 HTG dans mon compte 7900 amortissement equipements et dans mon bilan?
 
-<img src="https://blog.dcycle.com/assets/img/2019-04-10-quickbooks/screenshot.png" />
+<img src="/assets/img/2019-04-10-quickbooks/screenshot.png" />

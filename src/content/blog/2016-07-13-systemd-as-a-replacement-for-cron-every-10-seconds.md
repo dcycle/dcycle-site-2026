@@ -16,7 +16,7 @@ redirect_from:
 
 I use [CoreOS](https://coreos.com) which does not support cron, and uses `systemd` instead. I sometimes need to run scripts every set time, for example every 10 seconds; here is how I go about it:
 
-First, [Scheduling tasks with systemd timers](https://coreos.com/os/docs/latest/scheduling-tasks-with-systemd-timers.html) on the CoreOS website contains the basics, but the task is set to run every 10 minutes:
+First, Scheduling tasks with systemd timers (no longer available) on the CoreOS website contains the basics, but the task is set to run every 10 minutes:
 
     OnCalendar=*:0/10
 
@@ -28,7 +28,7 @@ I have found very little information online about the `OnCalendar` syntax, but b
 
 J'utilise [CoreOS](https://coreos.com), qui ne prend pas en charge cron et utilise plutôt `systemd`. J'ai parfois besoin d'exécuter des scripts à intervalle fixe, par exemple toutes les 10 secondes; voici comment je m'y prends :
 
-D'abord, [Scheduling tasks with systemd timers](https://coreos.com/os/docs/latest/scheduling-tasks-with-systemd-timers.html), sur le site de CoreOS, contient les bases, mais la tâche est configurée pour s'exécuter toutes les 10 minutes :
+D'abord, Scheduling tasks with systemd timers (n'est plus disponible), sur le site de CoreOS, contient les bases, mais la tâche est configurée pour s'exécuter toutes les 10 minutes :
 
     OnCalendar=*:0/10
 

@@ -18,7 +18,7 @@ It is generally agreed that cloning the database downstream (that is, from devel
 
 However, in a dev-stage-production workflow, the database is often still periodically cloned back upstream:
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/environment_flow.png" style="width:100%"/>
+<img src="/assets/img/2014-01-07-do-not-clone-the-database/environment_flow.png" style="width:100%"/>
 
 In such an approach, anything not in [Features](http://drupal.org/project/features) or a [site deployment module](http://blog.dcycle.com/blog/44) exists solely in the database. For example: any content, your default theme, and other information (such as variables not exported with [Strongarm](http://drupal.org/project/strongarm) or block placement information not exported with [Context](http://drupal.org/project/context)) are defined only in your database and not in code. Therefore, to create a realistic development environment, it is tempting to clone your database.
 
@@ -183,7 +183,7 @@ Il est généralement admis que cloner la base de données vers l'aval (c'est-à
 
 Cependant, dans un flux de travail dev-stage-production, la base de données est souvent encore clonée périodiquement vers l'amont :
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/environment_flow.png" style="width:100%"/>
+<img src="/assets/img/2014-01-07-do-not-clone-the-database/environment_flow.png" style="width:100%"/>
 
 Dans une telle approche, tout ce qui n'est pas dans [Features](http://drupal.org/project/features) ou dans un [module de déploiement de site](http://blog.dcycle.com/blog/44) n'existe que dans la base de données. Par exemple : tout contenu, votre thème par défaut et d'autres renseignements (comme les variables non exportées avec [Strongarm](http://drupal.org/project/strongarm) ou l'emplacement des blocs non exporté avec [Context](http://drupal.org/project/context)) ne sont définis que dans votre base de données, et non dans le code. Pour créer un environnement de développement réaliste, il est donc tentant de cloner votre base de données.
 
