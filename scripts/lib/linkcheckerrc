@@ -1,4 +1,4 @@
-# Settings of the broken link checker, used by ./scripts/ci.sh. See
+# Settings of the broken link checker, used by ./check-broken-links.sh. See
 # https://linkchecker.github.io/linkchecker/man/linkcheckerrc.html
 
 [checking]
@@ -15,12 +15,13 @@ ignore=
   [./]drupal\.org(/|$)
   # Sample addresses in blog posts, which do not exist.
   ^https?://([^/]+\.)?example\.(com|org|net)(:|/|$)
-  ^https?://(localhost|127\.0\.0\.1|0\.0\.0\.0)(:|/|$)
+  ^https?://(localhost|0\.0\.0\.0)(:|/|$)
 
 [output]
 warnings=0
 status=0
 # Sample addresses such as http://0.0.0.0:PORT are errors even if ignored above,
-# because the port is not a number.
+# because the port is not a number. Keep this setting last in the file, because
+# ./check-broken-links.sh adds to it.
 ignoreerrors=
   ^https?://0\.0\.0\.0:[A-Za-z] has.invalid.port
