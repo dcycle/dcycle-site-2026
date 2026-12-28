@@ -1,17 +1,17 @@
 #!/bin/bash
 
-DIRECTORY=`dirname $0`
+DIRECTORY=$(dirname "$0")
 INPUT_PROJECT=$1
 INPUT_TAG=$2
 
-if [ -z $INPUT_PROJECT ] 
+if [ -z "$INPUT_PROJECT" ] 
 then
   echo "<project> missing"
   echo "Usage: ${0} <project> <tag>"
   exit 1
 fi
 
-if [ -z $INPUT_TAG ] 
+if [ -z "$INPUT_TAG" ] 
 then
   echo "<tag> missing"
   echo "Usage: ${0} <project> <tag>"
@@ -25,7 +25,7 @@ echo "::group::building ${ARCHIVE}"
 echo "::debug::${ARCHIVE}"
 
 # zip sources template-${PROJECT}-${TAG}.zip
-zip -r ${ARCHIVE} . \
+zip -r "${ARCHIVE}" . \
   -x "dist/*" \
   -x "node_modules/*" \
   -x ".git/*" \
@@ -37,11 +37,11 @@ echo "$PWD"
 echo "$DIRECTORY"
 echo "$GITHUB_WORKSPACE"
 
-ls -lh $ARCHIVE
+ls -lh "$ARCHIVE"
 
 echo "::endgroup::"
 
-echo "- ${INPUT_PROJECT^} ${INPUT_TAG} template built :rocket:" >> $GITHUB_STEP_SUMMARY
+echo "- ${INPUT_PROJECT^} ${INPUT_TAG} template built :rocket:" >> "$GITHUB_STEP_SUMMARY"
 
 # This step is important, it set the "filepath" output variable
 # Will be accessible in workflow

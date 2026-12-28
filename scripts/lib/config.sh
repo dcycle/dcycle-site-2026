@@ -1,4 +1,9 @@
+#!/bin/bash
+#
 # Settings shared by the scripts in ./scripts; not meant to be run by itself.
+#
+# The variables are used by the scripts which include this file.
+# shellcheck disable=SC2034
 
 # The static site, which is not committed.
 SITE_DIR=./do-not-commit/site
