@@ -29,14 +29,6 @@ export const withBase = (path) =>
 // Links used in several menus.
 const blog = {
   id: 'blog',
-  en: {
-    name: 'Blog',
-    path: 'https://blog.dcycle.com'
-  },
-  fr: {
-    name: 'Blogue',
-    path: 'https://blog.dcycle.com'
-  },
 };
 const contact = {
   id: 'contact',
