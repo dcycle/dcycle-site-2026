@@ -3,6 +3,7 @@ import { withBase } from '../site.config.js'
 import { t } from '../lib/translate.js'
 import Layout from '../layouts/Default.astro'
 import Navbar from '../components/Navbar.astro'
+import ClientList from './ClientList.astro'
 import NavbarClone from '../components/NavbarClone.astro'
 import Starfall from '../components/Starfall.astro'
 import { Image } from 'astro:assets';
@@ -68,20 +69,7 @@ const {
       <!-- Hero footer -->
       <div class="hero-foot">
         <div class="container">
-          <div class="tabs is-centered">
-            <!-- Client / partner list -->
-            <ul>
-              <li>
-                <a><img class="hero-logo" src={withBase('/img/clients/cryptomarket.svg')} alt="" /> </a>
-              </li>
-              <li>
-                <a><img class="hero-logo" src={withBase('/img/clients/bitit.svg')} alt="" /> </a>
-              </li>
-              <li>
-                <a><img class="hero-logo" src={withBase('/img/clients/coin.svg')} alt="" /> </a>
-              </li>
-            </ul>
-          </div>
+          <ClientList lang={lang} />
         </div>
       </div>
     </section>
@@ -1114,18 +1102,7 @@ const {
 
             <!-- Partner logos -->
             <div class="partners">
-              <!-- Partner -->
-              <div class="partner-item">
-                <img src={withBase('/img/clients/cryptomarket.svg')} alt="" />
-              </div>
-              <!-- Partner -->
-              <div class="partner-item">
-                <img src={withBase('/img/clients/bitit.svg')} alt="" />
-              </div>
-              <!-- Partner -->
-              <div class="partner-item">
-                <img src={withBase('/img/clients/coin.svg')} alt="" />
-              </div>
+              <ClientList lang={lang} />
             </div>
           </div>
           <!-- /Content wrapper -->
