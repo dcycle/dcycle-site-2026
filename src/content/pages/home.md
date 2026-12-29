@@ -1,13 +1,22 @@
 ---
-id: home
+id: home-beta
 title:
   en: Home
   fr: Accueil
 path:
-  fr: /fr/
-  en: /
+  fr: /no-robots/fr-beta/
+  en: /no-robots/en-beta/
 sections:
 - structure: hero
+  links:
+  - href: '#start'
+    title:
+      en: Get Started
+      fr: Commencer
+  - href: '#'
+    title:
+      en: Learn More
+      fr: En savoir plus
 - structure: client_list
 - structure: follow
 - structure: three_abreast 

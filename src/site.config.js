@@ -1,5 +1,11 @@
 export const siteName = 'Dcycle'
 
+// Displayed under the logo in the footer.
+export const slogan = {
+  fr: 'Consultant à échelle humaine',
+  en: 'Human-scale consulting',
+}
+
 // Blog posts not written or updated for more than this number of months display
 // a warning that they may be out of date. At least 12, as the warning gives the
 // age in years.
@@ -9,6 +15,10 @@ export const blog_posts_fresh_time_months = 30
 // https://formspree.io: the last part of its address, https://formspree.io/f/(id).
 export const formspree_form_id = ''
 
+// Set to true to display the newsletter subscription form in the footer. For now
+// the form is only an example: it sends nothing.
+export const display_newsletter = false
+
 // Prefixes a root-relative path (e.g. '/img/logo.svg') with the site's
 // deployed base path, so links and assets resolve correctly when the site
 // is served from a subpath (e.g. GitHub Pages project sites).
@@ -16,28 +26,44 @@ export const formspree_form_id = ''
 export const withBase = (path) =>
   path.startsWith('/') ? `${import.meta.env.BASE_URL.replace(/\/$/, '')}${path}` : path
 
+// Links used in several menus.
+const blog = {
+  id: 'blog',
+  en: {
+    name: 'Blog',
+    path: 'https://blog.dcycle.com'
+  },
+  fr: {
+    name: 'Blogue',
+    path: 'https://blog.dcycle.com'
+  },
+};
+const contact = {
+  id: 'contact',
+  en: {
+    name: 'Contact',
+    path: 'https://blog.dcycle.com/contact/'
+  },
+  fr: {
+    name: 'Contact',
+    path: 'https://blog.dcycle.com/contact/'
+  },
+};
+
 // The id is the one of a page in ./src/content/pages, and is used to highlight
 // the current page's menu item. The name and path come from that page, unless
 // they are set here (for example for external links).
 export const topMenu = [
-  {
-    id: 'services',
-  },
-  {
-    id: 'projects',
-  },
-  {
-    id: 'drupal',
-  },
-  {
-    id: 'static',
-  },
-  {
-    id: 'environment',
-  },
-  {
-    id: 'blog',
-  },
+  blog,
+];
+
+// The button at the end of the top menu.
+export const topMenuButton = contact;
+
+// The links in the footer. They work like the ones of topMenu.
+export const footerMenu = [
+  blog,
+  contact,
 ];
 
 export const smallMenu = [
