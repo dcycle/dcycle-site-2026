@@ -1,0 +1,36 @@
+---
+// The logos of our clients. To add one, put a white SVG file in
+// ./public/img/clients and add a line here.
+import { withBase } from '../site.config.js'
+
+const { lang = 'en' } = Astro.props
+
+const clients = [
+  { file: 'aphcq.svg', name: { en: 'Quebec History Professors Association', fr: "Association des professeurs d'histoire du Québec" } },
+  { file: 'bioenergie-haiti.svg', name: { en: 'Bioenergy Haiti', fr: 'Bioénergie Haïti' } },
+  { file: 'ignite.svg', name: { en: 'Ignite Veterinary Learning', fr: 'Ignite Veterinary Learning' } },
+  { file: 'lehub.svg', name: { en: 'The Hub', fr: 'Le Hub' } },
+  { file: 'steward.svg', name: { en: 'Steward Medical Group', fr: 'Groupe médical Steward' } },
+  { file: 'terre-des-jeunes.svg', name: { en: 'Terre des jeunes', fr: 'Terre des jeunes' } },
+  { file: 'vgp.svg', name: { en: 'Veterinary Growth Partners', fr: 'Veterinary Growth Partners' } },
+]
+---
+
+<ul class="client-list">
+  {clients.map(({ file, name }) => (
+    <li><img src={withBase(`/img/clients/${file}`)} alt={name[lang]} /></li>
+  ))}
+</ul>
+
+<style>
+  .client-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+  .client-list img {
+    display: block;
+    height: 80px;
+  }
+</style>
