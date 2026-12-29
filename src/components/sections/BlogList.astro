@@ -1,30 +1,18 @@
 ---
-import { withBase } from '../../site.config.js'
-import { getPosts, postPath, postTitle } from '../../lib/blog.js'
-import PostDate from '../PostDate.astro'
-import Card from '../viewsTemplates/Card.astro'
+import { getPosts } from '../../lib/blog.js'
+import InfiniteScroll from '../InfiniteScroll.astro'
+import Card from '../../views/Card.astro'
 
 export const id = 'blog_list'
 
 const { lang = 'en' } = Astro.props
-const posts = await Promise.all(
-  (await getPosts()).map(async (post) => ({
-    post,
-    title: postTitle(post, lang),
-    path: await postPath(post, lang),
-  }))
-)
+const posts = await getPosts()
 ---
 
-{posts.map(({ post, title, path }) => (
-  <Card />
-))}
-
-<ul class="blog-list">
-  {posts.map(({ post, title, path }) => (
-    <li>
-      <PostDate post={post} lang={lang} />
-      <a href={withBase(path)}>{title}</a>
-    </li>
-  ))}
-</ul>
+<InfiniteScroll batch={10} lang={lang}>
+  <div class="column is-10 is-offset-1">
+    {posts.map((post) => (
+      <Card content={post} lang={lang}/>
+    ))}
+  </div>
+</InfiniteScroll>

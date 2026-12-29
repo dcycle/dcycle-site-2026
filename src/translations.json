@@ -23,9 +23,17 @@
     "en": "updated",
     "fr": "mis à jour le"
   },
+  "originallyPublished": {
+    "en": "Originally published {date} -- ",
+    "fr": "Publié à l'origine le {date} -- "
+  },
   "outOfDate": {
     "en": "This post is more than {age} old and may be out of date.",
     "fr": "Cet article est vieux de plus de {age} et pourrait ne pas être à jour."
+  },
+  "showMore": {
+    "en": "Show more",
+    "fr": "Afficher plus"
   },
   "previousPage": {
     "en": "Previous page:",

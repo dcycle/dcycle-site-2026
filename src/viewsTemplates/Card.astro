@@ -1,24 +1,25 @@
 --- 
+const { title, date, desc, link } = Astro.props
 ---
 <div class="blog-post">
-  <a href="#">
+  <a href={link}>
     <!-- Featured image -->
     <div class="featured-image">
-      <img src="/img/media/post3.svg" alt="">
+      <img src="/img/media/post3.svg" alt="" loading="lazy">
     </div>
     <!-- Content -->
     <div class="content">
       <!--div class="rounded"></div-->
       <div class="post-title">
-        What is Crypto mining ?
-        <span class="blog-date">02.04.2021</span>
+        { title }
+        <span class="blog-date">{ date }</span>
       </div>
-      <p>Lorem Ipsum, dizgi ve baskı endüstrisinde kullanılan mıgır metinlerdir. Lorem Ipsum, adı bilinmeyen bir matbaacının bir hurufat numune kitabı...</p>
+      { desc && <p>{ desc }</p> }
       <!-- Meta -->
       <div class="post-meta">
         <div class="author-block">
           <div class="image is-32x32">
-            <img src="/img/team/sandra.jpg" alt="">
+            <img src="/img/team/sandra.jpg" alt="" loading="lazy">
           </div>
           <div class="author-name">by Sandra Bernard</div>
         </div>
