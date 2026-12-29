@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-Sometimes features are overridden the moment you enable them. Here is an automated test to fail when features are overridden. You can include it in your [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module)'s automated test.
+Sometimes features are overridden the moment you enable them. Here is an automated test to fail when features are overridden. You can include it in your [site deployment module](/en/blog/44/what-site-deployment-module/)'s automated test.
 
     /**
      * Information on Features override status. Can fail if some features are overridden.
@@ -64,7 +64,7 @@ Sometimes features are overridden the moment you enable them. Here is an automat
 
 <!-- lang: fr -->
 
-Parfois, des features sont dans l'état « overridden » dès que vous les activez. Voici un test automatisé qui échoue lorsque des features sont dans cet état. Vous pouvez l'inclure dans le test automatisé de votre [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module).
+Parfois, des features sont dans l'état « overridden » dès que vous les activez. Voici un test automatisé qui échoue lorsque des features sont dans cet état. Vous pouvez l'inclure dans le test automatisé de votre [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/).
 
     /**
      * Information on Features override status. Can fail if some features are overridden.

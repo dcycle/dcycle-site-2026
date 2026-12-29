@@ -143,7 +143,7 @@ If you are having issues with Docker Desktop for Windows, I suggest you do the f
 * Update to the latest version of Windows
 * Update to the latest version of Docker (I'll let you figure that out on your own!)
 * Reset to factory defaults of Docker (That's in the "bug" section of the Dashboard of Docker Desktop)
-* Check [the Docker troubleshooting page](https://docs.docker.com/desktop/windows/troubleshoot/) which might have further tips.
+* Check the Docker troubleshooting page (no longer available) which might have further tips.
 * Get more RAM or figure out how to add RAM limits in your .wslconfig file (no one said this would be a walk in the park)
 
 Resources
@@ -284,7 +284,7 @@ Si vous avez des problèmes avec Docker Desktop pour Windows, je vous suggère d
 * Mettez Windows à jour à la dernière version
 * Mettez Docker à jour à la dernière version (je vous laisse trouver comment par vous-même!)
 * Rétablissez les paramètres d'usine de Docker (c'est dans la section « bug » du tableau de bord de Docker Desktop)
-* Consultez [la page de dépannage de Docker](https://docs.docker.com/desktop/windows/troubleshoot/), qui peut contenir d'autres conseils.
+* Consultez la page de dépannage de Docker (n'est plus disponible), qui peut contenir d'autres conseils.
 * Ajoutez de la mémoire vive ou trouvez comment limiter la mémoire dans votre fichier .wslconfig (personne n'a dit que ce serait une promenade de santé)
 
 Ressources

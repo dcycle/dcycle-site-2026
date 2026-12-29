@@ -139,7 +139,7 @@ In our Drupal 8 Starterkit, we can test the entire process. Start by running the
 What does this look like?
 
 * [Here is our end-to-end testing script](https://github.com/dcycle/starterkit-drupal8site/blob/master/scripts/end-to-end-tests.sh);
-* [Here is our Puppeteer script](https://github.com/dcycle/starterkit-drupal8site/blob/master/tests/browser-tests/test01.js).
+* Here is our Puppeteer script (no longer available).
 
 Astute readers have realized that using Puppeteer to click through the site to create our dom captures has the added benefit of confirming that our site functionality works as expected, which is why I called the script `end-to-end-tests.sh`.
 
@@ -292,7 +292,7 @@ Dans notre Starterkit Drupal 8, nous pouvons tester tout le processus. Commencez
 À quoi cela ressemble-t-il?
 
 * [Voici notre script de test de bout en bout](https://github.com/dcycle/starterkit-drupal8site/blob/master/scripts/end-to-end-tests.sh);
-* [Voici notre script Puppeteer](https://github.com/dcycle/starterkit-drupal8site/blob/master/tests/browser-tests/test01.js).
+* Voici notre script Puppeteer (n'est plus disponible).
 
 Les lecteurs perspicaces auront compris que l'utilisation de Puppeteer pour cliquer dans le site et créer nos captures du dom a l'avantage supplémentaire de confirmer que les fonctionnalités de notre site fonctionnent comme prévu; c'est pourquoi j'ai nommé le script `end-to-end-tests.sh`.
 

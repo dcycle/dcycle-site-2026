@@ -19,7 +19,7 @@ redirect_from:
 Step 1: install Gerrit
 ----------------------
 
-See [this post](http://blog.dcycle.com/blog/82) for instructions on how to install Gerrit on CentOS. We will assume that your Gerrit instance is available at http://gerrit.example.com:8080.
+See [this post](/en/blog/82/setting-gerrit-centos-evaluation/) for instructions on how to install Gerrit on CentOS. We will assume that your Gerrit instance is available at http://gerrit.example.com:8080.
 
 Step 2: Set the canonical URL
 -----------------------------
@@ -46,7 +46,7 @@ Add your name and your public ssh key.
 Step 4: Understanding how Gerrit works.
 -----------------------------
 
-Gerrit seems to be designed to _manage_ git repos, rather than tack onto an existing workflow ([like Phabricator](http://blog.dcycle.com/blog/81/setting-phabricator-review-code)). I [looked this up](http://stackoverflow.com/questions/15384799/how-to-update-gerrit-repos-with-changes-submitted-directly-to-git/15393748#15393748) and it seems that Gerrit requires you to host your Git repo on the Gerrit server itself.
+Gerrit seems to be designed to _manage_ git repos, rather than tack onto an existing workflow ([like Phabricator](/en/blog/81/setting-phabricator-review-code/)). I [looked this up](http://stackoverflow.com/questions/15384799/how-to-update-gerrit-repos-with-changes-submitted-directly-to-git/15393748#15393748) and it seems that Gerrit requires you to host your Git repo on the Gerrit server itself.
 
 If you are already hosting your git repos on Stash, or Gitolite, or GitHub, you might want to experiment using mirroring or some other technique, but for this demo I will make Gerrit the canonical git provider for my repo.
 
@@ -57,7 +57,7 @@ Step 5: Move your canonical git repo to Gerrit
 
 Wherever your current git repo is now, the only way I could get Gerrit to work was to move the Git repo to Gerrit, although [there is a discussion about this (and maybe some workaround)](https://groups.google.com/forum/#!topic/repo-discuss/-QjX2aT-3v0).
 
-So: first thing to do is to log into Gerrit and move to Gerrit's git folder. If you followed [these instructions](http://blog.dcycle.com/blog/82) to install Gerrit, your git directory on Gerrit will be at `/root/git`. This is not an ideal location, and is probably not secure, but if you are just evaluating Gerrit with some dummy repositories, it will do.
+So: first thing to do is to log into Gerrit and move to Gerrit's git folder. If you followed [these instructions](/en/blog/82/setting-gerrit-centos-evaluation/) to install Gerrit, your git directory on Gerrit will be at `/root/git`. This is not an ideal location, and is probably not secure, but if you are just evaluating Gerrit with some dummy repositories, it will do.
 
 As described [here](https://groups.google.com/forum/#!topic/repo-discuss/UBxDXPmRMvc), you will need to create a local copy of your external git repo. Gerrit's local copy _will become the canonical git repo for your project_. Here is an example with [one of my projects on GitHub](https://github.com/alberto56/drupal7ci_stage2):
 
@@ -77,7 +77,7 @@ The above will work because I'm cloning an open source directory. You might need
 Étape 1 : installer Gerrit
 ----------------------
 
-Voir [cet article](http://blog.dcycle.com/blog/82) pour des instructions sur l'installation de Gerrit sur CentOS. Nous supposerons que votre instance de Gerrit est accessible à http://gerrit.example.com:8080.
+Voir [cet article](/fr/blogue/82/setting-gerrit-centos-evaluation/) pour des instructions sur l'installation de Gerrit sur CentOS. Nous supposerons que votre instance de Gerrit est accessible à http://gerrit.example.com:8080.
 
 Étape 2 : définir l'URL canonique
 -----------------------------
@@ -104,7 +104,7 @@ Ajoutez votre nom et votre clé ssh publique.
 Étape 4 : comprendre comment fonctionne Gerrit
 -----------------------------
 
-Gerrit semble être conçu pour _gérer_ des dépôts git, plutôt que pour se greffer à un flux de travail existant ([comme Phabricator](http://blog.dcycle.com/blog/81/setting-phabricator-review-code)). J'ai [cherché l'information](http://stackoverflow.com/questions/15384799/how-to-update-gerrit-repos-with-changes-submitted-directly-to-git/15393748#15393748), et il semble que Gerrit exige que vous hébergiez votre dépôt Git sur le serveur Gerrit lui-même.
+Gerrit semble être conçu pour _gérer_ des dépôts git, plutôt que pour se greffer à un flux de travail existant ([comme Phabricator](/fr/blogue/81/setting-phabricator-review-code/)). J'ai [cherché l'information](http://stackoverflow.com/questions/15384799/how-to-update-gerrit-repos-with-changes-submitted-directly-to-git/15393748#15393748), et il semble que Gerrit exige que vous hébergiez votre dépôt Git sur le serveur Gerrit lui-même.
 
 Si vous hébergez déjà vos dépôts git sur Stash, Gitolite ou GitHub, vous pourriez expérimenter avec un miroir ou une autre technique, mais pour cette démonstration, je ferai de Gerrit le fournisseur git canonique de mon dépôt.
 
@@ -115,7 +115,7 @@ Selon [Using Gerrit and Git (vidéo)](https://www.youtube.com/watch?v=Wxx8XndqZ7
 
 Où que soit votre dépôt git actuel, la seule façon dont j'ai pu faire fonctionner Gerrit a été de déplacer le dépôt Git vers Gerrit, bien qu'[il y ait une discussion à ce sujet (et peut-être une solution de contournement)](https://groups.google.com/forum/#!topic/repo-discuss/-QjX2aT-3v0).
 
-Donc : la première chose à faire est de se connecter à Gerrit et d'aller dans le dossier git de Gerrit. Si vous avez suivi [ces instructions](http://blog.dcycle.com/blog/82) pour installer Gerrit, votre répertoire git sur Gerrit sera à `/root/git`. Ce n'est pas un emplacement idéal, et ce n'est probablement pas sécuritaire, mais si vous ne faites qu'évaluer Gerrit avec des dépôts factices, cela fera l'affaire.
+Donc : la première chose à faire est de se connecter à Gerrit et d'aller dans le dossier git de Gerrit. Si vous avez suivi [ces instructions](/fr/blogue/82/setting-gerrit-centos-evaluation/) pour installer Gerrit, votre répertoire git sur Gerrit sera à `/root/git`. Ce n'est pas un emplacement idéal, et ce n'est probablement pas sécuritaire, mais si vous ne faites qu'évaluer Gerrit avec des dépôts factices, cela fera l'affaire.
 
 Comme décrit [ici](https://groups.google.com/forum/#!topic/repo-discuss/UBxDXPmRMvc), vous devrez créer une copie locale de votre dépôt git externe. La copie locale de Gerrit _deviendra le dépôt git canonique de votre projet_. Voici un exemple avec [un de mes projets sur GitHub](https://github.com/alberto56/drupal7ci_stage2) :
 

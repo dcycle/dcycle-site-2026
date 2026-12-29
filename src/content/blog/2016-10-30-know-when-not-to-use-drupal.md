@@ -33,13 +33,13 @@ I have built my entire career on Drupal, and I have been accused (with reason) s
 
 The result has been that I now tend to use Drupal for what it's good at, data-heavy web applications with user-supplied content. However, I have integrated other technologies to my toolbox: among them [node.js](https://nodejs.org/en/) for real-time websocket communication, and [Jekyll](http://jekyllrb.com) for sites that don't need to be dynamic on the server-side. In fact, these technologies can be used alongside Drupal to create a great ecosystem.
 
-[My blog](http://blog.dcycle.com) has looked like this for quite some time:
+[My blog](/en/blog/) has looked like this for quite some time:
 
-<img alt="Very ugly design." src="http://blog.dcycle.com/assets/img/ugh.png" />
+<img alt="Very ugly design." src="/assets/img/ugh.png" />
 
 It seemed to be time to refresh it. My goals were:
 
- * Keeping the same paths and path aliases to all posts, for example `blog/96/catching-watchdog-errors-your-simpletests` and `blog/96` and `node/96` should all [redirect to the same page](http://blog.dcycle.com/blog/96/catching-watchdog-errors-your-simpletests);
+ * Keeping the same paths and path aliases to all posts, for example `blog/96/catching-watchdog-errors-your-simpletests` and `blog/96` and `node/96` should all [redirect to the same page](/en/blog/96/catching-watchdog-errors-your-simpletests/);
  * Keep comment functionality;
  * Apply an open-source theme with minimal changes;
  * It should be easy for myself to add articles using the [markdown syntax](https://guides.github.com/features/mastering-markdown/);
@@ -69,7 +69,7 @@ In a nutshell, Jekyll works by regenerating an entirely new static website every
 Exporting content from Drupal to Jekyll
 -----
 
-Depending on the complexity of your content, this will likely be the longest part of your migration, and will necessitate some trial and error. For the technical details of my own migration, see my blog post [Migrating content from Drupal to Jekyll](http://blog.dcycle.com/blog/2016-09-30/migrating-drupal-jekyll/).
+Depending on the complexity of your content, this will likely be the longest part of your migration, and will necessitate some trial and error. For the technical details of my own migration, see my blog post [Migrating content from Drupal to Jekyll](/en/blog/2016-09-30/migrating-drupal-jekyll/).
 
 What I learned
 -----
@@ -114,13 +114,13 @@ J'ai bâti toute ma carrière sur Drupal, et on m'a accusé (avec raison) plusie
 
 Le résultat est que j'ai maintenant tendance à utiliser Drupal pour ce qu'il fait bien, soit des applications web riches en données avec du contenu fourni par les utilisateurs. J'ai toutefois intégré d'autres technologies à ma boîte à outils, dont [node.js](https://nodejs.org/en/) pour la communication websocket en temps réel, et [Jekyll](http://jekyllrb.com) pour les sites qui n'ont pas besoin d'être dynamiques côté serveur. En fait, ces technologies peuvent être utilisées avec Drupal pour créer un excellent écosystème.
 
-[Mon blogue](http://blog.dcycle.com) a eu cette apparence pendant un bon moment :
+[Mon blogue](/fr/blogue/) a eu cette apparence pendant un bon moment :
 
-<img alt="Design très laid." src="http://blog.dcycle.com/assets/img/ugh.png" />
+<img alt="Design très laid." src="/assets/img/ugh.png" />
 
 Il semblait temps de le rafraîchir. Mes objectifs étaient :
 
- * Garder les mêmes chemins et alias de chemin pour tous les articles; par exemple, `blog/96/catching-watchdog-errors-your-simpletests`, `blog/96` et `node/96` devraient tous [rediriger vers la même page](http://blog.dcycle.com/blog/96/catching-watchdog-errors-your-simpletests);
+ * Garder les mêmes chemins et alias de chemin pour tous les articles; par exemple, `blog/96/catching-watchdog-errors-your-simpletests`, `blog/96` et `node/96` devraient tous [rediriger vers la même page](/fr/blogue/96/catching-watchdog-errors-your-simpletests/);
  * Garder la fonctionnalité de commentaires;
  * Appliquer un thème à code source ouvert avec un minimum de changements;
  * Il devrait être facile pour moi d'ajouter des articles avec la [syntaxe markdown](https://guides.github.com/features/mastering-markdown/);
@@ -150,7 +150,7 @@ En résumé, Jekyll fonctionne en régénérant un site web statique entièremen
 Exporter le contenu de Drupal à Jekyll
 -----
 
-Selon la complexité de votre contenu, ce sera probablement la partie la plus longue de votre migration, et elle demandera des essais et erreurs. Pour les détails techniques de ma propre migration, voir mon article [Migrer du contenu de Drupal à Jekyll](http://blog.dcycle.com/blog/2016-09-30/migrating-drupal-jekyll/).
+Selon la complexité de votre contenu, ce sera probablement la partie la plus longue de votre migration, et elle demandera des essais et erreurs. Pour les détails techniques de ma propre migration, voir mon article [Migrer du contenu de Drupal à Jekyll](/fr/blogue/2016-09-30/migrating-drupal-jekyll/).
 
 Ce que j'ai appris
 -----

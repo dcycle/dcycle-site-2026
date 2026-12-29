@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-*Edit 2024-03-27: due to the issue [upgrade the image to the OCI Format or Docker Image manifest v2, schema 2 #2](https://github.com/antonienko/compass-watch-docker-container/issues/2), the technique presented in this post is no longer working; we recommend avoiding SASS and SCSS in favour of plain CSS. For more information on why, please see [SASS is dead? CSS vs SASS 2024, Eren AKTAŞ, Jan 17, 2024, Medium](https://medium.com/@erennaktas/sass-is-dead-css-vs-sass-2024-a78c65c47a4d)*
+*Edit 2024-03-27: due to the issue [upgrade the image to the OCI Format or Docker Image manifest v2, schema 2 #2](https://github.com/antoniohs/compass-watch-docker-container/issues/2), the technique presented in this post is no longer working; we recommend avoiding SASS and SCSS in favour of plain CSS. For more information on why, please see [SASS is dead? CSS vs SASS 2024, Eren AKTAŞ, Jan 17, 2024, Medium](https://medium.com/@erennaktas/sass-is-dead-css-vs-sass-2024-a78c65c47a4d)*
 
 I have seen many developers on a few teams cringe when they need to make a simple CSS change and are faced with this folder structure:
 
@@ -57,7 +57,7 @@ Note that the project page for [antonienko/compass-watch](https://hub.docker.com
 
 <!-- lang: fr -->
 
-*Mise à jour 2024-03-27 : en raison du billet [upgrade the image to the OCI Format or Docker Image manifest v2, schema 2 #2](https://github.com/antonienko/compass-watch-docker-container/issues/2), la technique présentée dans cet article ne fonctionne plus; nous recommandons d'éviter SASS et SCSS au profit de CSS pur. Pour savoir pourquoi, veuillez consulter [SASS is dead? CSS vs SASS 2024, Eren AKTAŞ, 17 janvier 2024, Medium](https://medium.com/@erennaktas/sass-is-dead-css-vs-sass-2024-a78c65c47a4d)*
+*Mise à jour 2024-03-27 : en raison du billet [upgrade the image to the OCI Format or Docker Image manifest v2, schema 2 #2](https://github.com/antoniohs/compass-watch-docker-container/issues/2), la technique présentée dans cet article ne fonctionne plus; nous recommandons d'éviter SASS et SCSS au profit de CSS pur. Pour savoir pourquoi, veuillez consulter [SASS is dead? CSS vs SASS 2024, Eren AKTAŞ, 17 janvier 2024, Medium](https://medium.com/@erennaktas/sass-is-dead-css-vs-sass-2024-a78c65c47a4d)*
 
 J'ai vu de nombreux développeurs, dans quelques équipes, grincer des dents lorsqu'ils doivent faire un simple changement CSS et se retrouvent devant cette structure de dossiers :
 

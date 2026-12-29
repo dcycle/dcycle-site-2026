@@ -22,7 +22,7 @@ When using multiple domains (one per language), I use [language_domains](https:/
     $conf['language_domains']['en'] = 'en.mysite.local';
     $conf['language_domains']['fr'] = 'fr.mysite.local';
 
-Normally, we deploy variables with a [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module), but in this case the variables must have different values for each environment.
+Normally, we deploy variables with a [site deployment module](/en/blog/44/what-site-deployment-module/), but in this case the variables must have different values for each environment.
 
 <!-- lang: fr -->
 
@@ -35,4 +35,4 @@ Lorsque j'utilise plusieurs domaines (un par langue), j'utilise [language_domain
     $conf['language_domains']['en'] = 'en.mysite.local';
     $conf['language_domains']['fr'] = 'fr.mysite.local';
 
-Normalement, nous déployons les variables avec un [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module), mais dans ce cas, les variables doivent avoir des valeurs différentes pour chaque environnement.
+Normalement, nous déployons les variables avec un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/), mais dans ce cas, les variables doivent avoir des valeurs différentes pour chaque environnement.

@@ -12,7 +12,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-This technical post will run through how I went about migrating this site (the Dcycle blog) from Drupal to Jekyll. For the reasons _why_ I migrated, please see [Know when not to use Drupal](http://blog.dcycle.com/blog/2016-10-02).
+This technical post will run through how I went about migrating this site (the Dcycle blog) from Drupal to Jekyll. For the reasons _why_ I migrated, please see [Know when not to use Drupal](/en/blog/2016-10-02/when-not-to-use-drupal/).
 
 Exporting very simple content from Drupal to Jekyll
 -----
@@ -118,11 +118,11 @@ Then, in your Jekyll post template, you will add the [Disqus embed code](https:/
 Easy forms with Formspree
 -----
 
-Finally, all forms, such as my own [contact form](http://blog.dcycle.com/contact/), can be built using [Formspree](https://formspree.io).
+Finally, all forms, such as my own [contact form](/en/contact/), can be built using [Formspree](https://formspree.io).
 
 <!-- lang: fr -->
 
-Cet article technique explique comment j'ai procédé pour migrer ce site (le blogue de Dcycle) de Drupal à Jekyll. Pour savoir _pourquoi_ j'ai migré, veuillez consulter [Savoir quand ne pas utiliser Drupal](http://blog.dcycle.com/blog/2016-10-02).
+Cet article technique explique comment j'ai procédé pour migrer ce site (le blogue de Dcycle) de Drupal à Jekyll. Pour savoir _pourquoi_ j'ai migré, veuillez consulter [Savoir quand ne pas utiliser Drupal](/fr/blogue/2016-10-02/when-not-to-use-drupal/).
 
 Exporter du contenu très simple de Drupal à Jekyll
 -----
@@ -228,4 +228,4 @@ Ensuite, dans votre gabarit d'article Jekyll, vous ajouterez le [code d'intégra
 Des formulaires faciles avec Formspree
 -----
 
-Enfin, tous les formulaires, comme mon propre [formulaire de contact](http://blog.dcycle.com/contact/), peuvent être construits avec [Formspree](https://formspree.io).
+Enfin, tous les formulaires, comme mon propre [formulaire de contact](/fr/contact/), peuvent être construits avec [Formspree](https://formspree.io).

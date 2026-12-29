@@ -13,7 +13,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-**Edit, this blog post is deprecated, see [blog.dcycle.com/unit](https://blog.dcycle.com/unit) instead!**
+**Edit, this blog post is deprecated, see [blog.dcycle.com/unit](/en/blog/2019-10-16/unit-testing/) instead!**
 
 Unit tests are faster than functional tests and don't require the database.
 
@@ -53,7 +53,7 @@ Unit tests are faster than functional tests and don't require the database.
 
 <!-- lang: fr -->
 
-**Mise à jour : cet article est obsolète, voir plutôt [blog.dcycle.com/unit](https://blog.dcycle.com/unit)!**
+**Mise à jour : cet article est obsolète, voir plutôt [blog.dcycle.com/unit](/fr/blogue/2019-10-16/unit-testing/)!**
 
 Les tests unitaires sont plus rapides que les tests fonctionnels et ne nécessitent pas de base de données.
 

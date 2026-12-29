@@ -19,7 +19,7 @@ Here is a situation that happens once in a while:
  * Other content types (pages, for example) can be translated the traditional way (where you have different `nid`s for different languages).
  * To do this, [entity translation](https://drupal.org/project/entity_translation) can be used to make fields translatable, so you create a new `translatable-body` field just for events.
 
-The above will result in there being two body fields for events, one translatable and one not. If you are using Features and a [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module) to deploy your site, you can use something like the following code in your site deployment module's [update hooks](https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_update_N/7) to remove the superfluous body field instance in the event content type:
+The above will result in there being two body fields for events, one translatable and one not. If you are using Features and a [site deployment module](/en/blog/44/what-site-deployment-module/) to deploy your site, you can use something like the following code in your site deployment module's [update hooks](https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_update_N/7) to remove the superfluous body field instance in the event content type:
 
     /**
      * Remove extra body field from event
@@ -50,7 +50,7 @@ Voici une situation qui se produit de temps à autre :
  * D'autres types de contenu (les pages, par exemple) peuvent être traduits de la façon traditionnelle (où vous avez des `nid` différents selon la langue).
  * Pour ce faire, [entity translation](https://drupal.org/project/entity_translation) peut servir à rendre des champs traduisibles; vous créez donc un nouveau champ `translatable-body` juste pour les événements.
 
-Il en résultera deux champs body pour les événements, l'un traduisible et l'autre non. Si vous utilisez Features et un [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module) pour déployer votre site, vous pouvez utiliser quelque chose comme le code suivant dans les [hooks de mise à jour](https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_update_N/7) de votre module de déploiement de site pour retirer l'instance superflue du champ body dans le type de contenu événement :
+Il en résultera deux champs body pour les événements, l'un traduisible et l'autre non. Si vous utilisez Features et un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) pour déployer votre site, vous pouvez utiliser quelque chose comme le code suivant dans les [hooks de mise à jour](https://api.drupal.org/api/drupal/modules%21system%21system.api.php/function/hook_update_N/7) de votre module de déploiement de site pour retirer l'instance superflue du champ body dans le type de contenu événement :
 
     /**
      * Remove extra body field from event

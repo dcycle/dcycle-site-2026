@@ -13,15 +13,31 @@ maxrequestspersecond=1000
 ignore=
   # Drupal.org always answers 403 forbidden to link checkers.
   [./]drupal\.org(/|$)
-  # Sample addresses in blog posts, which do not exist.
+  # These sites also refuse link checkers, although their pages work in a browser.
+  ^https?://([^/]+\.)?(stackoverflow|stackexchange|superuser|medium|amazon|nytimes)\.com(:|/|$)
+  # So do these pages.
+  ^https?://www\.namecheap\.com/?$
+  ^https?://(www\.)?cssninja\.io/?$
+  ^https?://blog\.kubernauts\.io/ingress-on-kubernetes-with-cert-manager-ad7d413d76f0$
+  # This run is no longer on GitHub.
+  ^https://github\.com/dcycle/starterkit-drupal-ddev/actions/runs/24841626768$
+  # Sample addresses in blog posts, which do not exist: example domains and IP
+  # addresses; names which only work on a local network, such as http://web or
+  # https://my-website.local; and placeholders such as MY_REPO_NAME.
   ^https?://([^/]+\.)?example\.(com|org|net)(:|/|$)
-  ^https?://(localhost|0\.0\.0\.0)(:|/|$)
+  ^mailto:[^@]+@example\.(com|org|net)$
+  ^https?://(0\.0\.0\.0|1\.2\.3\.4)(:|/|$)
+  ^https?://[^./:]+(:|/|$)
+  ^https?://[^/:]+\.(local|localhost|ddev\.site)\.?(:|/|$)
+  (?i)^https?://([^/]+/)*(my|mon)_[a-z]
 
 [output]
 warnings=0
 status=0
 # Sample addresses such as http://0.0.0.0:PORT are errors even if ignored above,
-# because the port is not a number. Keep this setting last in the file, because
+# because the port is not a number. code.google.com often has temporary server
+# errors; others, such as 404 not found, are still reported. Keep this setting last in the file, because
 # ./check-broken-links.sh adds to it.
 ignoreerrors=
   ^https?://0\.0\.0\.0:[A-Za-z] has.invalid.port
+  ^https?://code\.google\.com/ ^50[0-9]

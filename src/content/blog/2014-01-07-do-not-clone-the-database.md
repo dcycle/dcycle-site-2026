@@ -14,13 +14,13 @@ redirect_from:
 
 <!-- lang: en -->
 
-It is generally agreed that cloning the database downstream (that is, from development toward production) is a bad idea, if only because by doing so all production content is lost; most developers use [Features](http://drupal.org/project/features), [Context](http://drupal.org/project/context), some variation on a [site deployment module](http://blog.dcycle.com/blog/44), or a rudimentary written procedure to move new configuration downstream.
+It is generally agreed that cloning the database downstream (that is, from development toward production) is a bad idea, if only because by doing so all production content is lost; most developers use [Features](http://drupal.org/project/features), [Context](http://drupal.org/project/context), some variation on a [site deployment module](/en/blog/44/what-site-deployment-module/), or a rudimentary written procedure to move new configuration downstream.
 
 However, in a dev-stage-production workflow, the database is often still periodically cloned back upstream:
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/environment_flow.png" style="width:100%"/>
+<img src="/assets/img/2014-01-07-do-not-clone-the-database/environment_flow.png" style="width:100%"/>
 
-In such an approach, anything not in [Features](http://drupal.org/project/features) or a [site deployment module](http://blog.dcycle.com/blog/44) exists solely in the database. For example: any content, your default theme, and other information (such as variables not exported with [Strongarm](http://drupal.org/project/strongarm) or block placement information not exported with [Context](http://drupal.org/project/context)) are defined only in your database and not in code. Therefore, to create a realistic development environment, it is tempting to clone your database.
+In such an approach, anything not in [Features](http://drupal.org/project/features) or a [site deployment module](/en/blog/44/what-site-deployment-module/) exists solely in the database. For example: any content, your default theme, and other information (such as variables not exported with [Strongarm](http://drupal.org/project/strongarm) or block placement information not exported with [Context](http://drupal.org/project/context)) are defined only in your database and not in code. Therefore, to create a realistic development environment, it is tempting to clone your database.
 
 I'll explain why I think database cloning is the wrong approach, and then look at other ways to achieve the same goals. Finally, I'll look at some situations where cloning the database is a good idea.
 
@@ -60,7 +60,7 @@ Because of the importance of having a known-good starting point, Drupal automate
 
 For example, let's say you have a block appear when there are more than 20 registered users on your site. The only way to accurately test this is to have your test control the number of users, and test the presence or absence of your block. If the only way to deploy a new environment with your site is to clone the database, the test has no real way of creating the conditions (active theme, block placement, active modules) to run this test.
 
-However, if you are using Features and a [site deployment module](http://blog.dcycle.com/blog/44), all your tests needs to do for the above example is to:
+However, if you are using Features and a [site deployment module](/en/blog/44/what-site-deployment-module/), all your tests needs to do for the above example is to:
 
  * (1) Enable your site deployment module.
  * (2) Make sure the special block does not appear.
@@ -110,15 +110,15 @@ This is possible without cloning the database. Here are some tips and techniques
 
 ### Getting the same configuration and features as production ###
 
-In an ideal world any Drupal site should be deployable without cloning the database, by getting the code from git and enabling the [site deployment module](http://blog.dcycle.com/blog/44).
+In an ideal world any Drupal site should be deployable without cloning the database, by getting the code from git and enabling the [site deployment module](/en/blog/44/what-site-deployment-module/).
 
 You are most likely, however, to inherit a site which is a mess: no site deployment module, no tests, with [Features](http://drupal.org/project/features), if they exist at all, likely to be overridden on the production site. On some projects you'd be lucky to even have a git repo.
 
-One might think that for such sites, which we'll call legacy sites for the purpose of this article, cloning the production database is the only viable option. Unfortunately, that is true, but it should only be a temporary solution, to give you time to extract the important configuration into code, and to create a [site deployment module](http://blog.dcycle.com/blog/44).
+One might think that for such sites, which we'll call legacy sites for the purpose of this article, cloning the production database is the only viable option. Unfortunately, that is true, but it should only be a temporary solution, to give you time to extract the important configuration into code, and to create a [site deployment module](/en/blog/44/what-site-deployment-module/).
 
 Let's say, for example, I get a work request to "fix a little bug on a site which is almost ready". The first thing I do is to clone the entire site to my laptop, with the database and all, and and determine which configurations, features, and variables are affected by the bug. Let's say the site in question has 20 content types, 20 views, 50 enabled modules, three languages and a custom theme.
 
-But the bug in question only affects 2 content types, one view, 3 modules and does not require the custom theme or i18n. I would start by generating a feature (if one does not exist) with the required views and content types, and a site deployment module with the feature as a dependency and a [basic automated test](http://blog.dcycle.com/blog/30). Now I can use test-driven development to fix my bug, push everything back to version control and to my continuous integration server, and deploy to production using drush.
+But the bug in question only affects 2 content types, one view, 3 modules and does not require the custom theme or i18n. I would start by generating a feature (if one does not exist) with the required views and content types, and a site deployment module with the feature as a dependency and a [basic automated test](/en/blog/30/basic-test/). Now I can use test-driven development to fix my bug, push everything back to version control and to my continuous integration server, and deploy to production using drush.
 
 Thus, every time an issue is being worked on, a site gradually moves from being a legacy site to a modern, tested site with continuous integration (don't do it all at once as you will get discouraged).
 
@@ -141,7 +141,7 @@ I see this situation as more of an opportunity, and have come up with [a way of 
 When is it OK to clone the database?
 ------------------------------------
 
-"*Don't clone the database*" is a good rule of thumb, but in some cases [cloning the database](http://blog.dcycle.com/blog/33) is good idea, for example in the following cases:
+"*Don't clone the database*" is a good rule of thumb, but in some cases [cloning the database](/en/blog/33/using-drush-and-ssh-clone-remote-database/) is good idea, for example in the following cases:
 
  * For backups and restores.
  * For hard-to-debug "production-only" problems.
@@ -158,18 +158,18 @@ Once in a while, you will have a problem which only manifests itself on a produc
 
 ### As a temporary measure to update a legacy site ###
 
-As mentioned in *"Getting the same configuration and features as production"*, above, most projects are a complete mess once you get your hands on them. We'll call these legacy sites. The only way to move important configuration information into code is often to clone these sites temporarily until you have working [Features](http://drupal.org/project/features) and a [site deployment module](http://blog.dcycle.com/blog/44).
+As mentioned in *"Getting the same configuration and features as production"*, above, most projects are a complete mess once you get your hands on them. We'll call these legacy sites. The only way to move important configuration information into code is often to clone these sites temporarily until you have working [Features](http://drupal.org/project/features) and a [site deployment module](/en/blog/44/what-site-deployment-module/).
 
 ### For proproduction environments ###
 
-For some critical projects, you might decide to [continually deploy](http://blog.dcycle.com/blog/46), but not directly to production. In such circumstances, you might have your Jenkins projects continually deploy to a preproduction site (cloned from production before each deployment), to give the team, and the client, a few hours or a day to walk through the changes before approving them for deployment to production.
+For some critical projects, you might decide to [continually deploy](/en/blog/46/continuous-deployment-drupal-style/), but not directly to production. In such circumstances, you might have your Jenkins projects continually deploy to a preproduction site (cloned from production before each deployment), to give the team, and the client, a few hours or a day to walk through the changes before approving them for deployment to production.
 
 Conclusion
 ----------
 
 Since being interested in Drupal dev-stage-prod, deployment and testing, I have often come across colleagues who systematically cloned the database, and have always felt uneasy about it, and in writing this post I have set out to explain why. The post turned out _a lot_ longer than I thought, and the main take-away is that we should all consider our sites as software products, not single-use sites.
 
-As software products, we need standardized deployment methods, both initial and incremental, via a [site deployment module](http://blog.dcycle.com/blog/44).
+As software products, we need standardized deployment methods, both initial and incremental, via a [site deployment module](/en/blog/44/what-site-deployment-module/).
 
 As software products, we also need to implement modern testing and continuous integration techniques.
 
@@ -179,13 +179,13 @@ Such a focus on reproducibility will hopefully pave the way to more dependable t
 
 <!-- lang: fr -->
 
-Il est généralement admis que cloner la base de données vers l'aval (c'est-à-dire du développement vers la production) est une mauvaise idée, ne serait-ce que parce que tout le contenu de production est alors perdu; la plupart des développeurs utilisent [Features](http://drupal.org/project/features), [Context](http://drupal.org/project/context), une variante d'un [module de déploiement de site](http://blog.dcycle.com/blog/44), ou une procédure écrite rudimentaire pour amener la nouvelle configuration vers l'aval.
+Il est généralement admis que cloner la base de données vers l'aval (c'est-à-dire du développement vers la production) est une mauvaise idée, ne serait-ce que parce que tout le contenu de production est alors perdu; la plupart des développeurs utilisent [Features](http://drupal.org/project/features), [Context](http://drupal.org/project/context), une variante d'un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/), ou une procédure écrite rudimentaire pour amener la nouvelle configuration vers l'aval.
 
 Cependant, dans un flux de travail dev-stage-production, la base de données est souvent encore clonée périodiquement vers l'amont :
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/environment_flow.png" style="width:100%"/>
+<img src="/assets/img/2014-01-07-do-not-clone-the-database/environment_flow.png" style="width:100%"/>
 
-Dans une telle approche, tout ce qui n'est pas dans [Features](http://drupal.org/project/features) ou dans un [module de déploiement de site](http://blog.dcycle.com/blog/44) n'existe que dans la base de données. Par exemple : tout contenu, votre thème par défaut et d'autres renseignements (comme les variables non exportées avec [Strongarm](http://drupal.org/project/strongarm) ou l'emplacement des blocs non exporté avec [Context](http://drupal.org/project/context)) ne sont définis que dans votre base de données, et non dans le code. Pour créer un environnement de développement réaliste, il est donc tentant de cloner votre base de données.
+Dans une telle approche, tout ce qui n'est pas dans [Features](http://drupal.org/project/features) ou dans un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) n'existe que dans la base de données. Par exemple : tout contenu, votre thème par défaut et d'autres renseignements (comme les variables non exportées avec [Strongarm](http://drupal.org/project/strongarm) ou l'emplacement des blocs non exporté avec [Context](http://drupal.org/project/context)) ne sont définis que dans votre base de données, et non dans le code. Pour créer un environnement de développement réaliste, il est donc tentant de cloner votre base de données.
 
 J'expliquerai pourquoi je pense que cloner la base de données est la mauvaise approche, puis je verrai d'autres façons d'atteindre les mêmes objectifs. Enfin, je verrai quelques situations où cloner la base de données est une bonne idée.
 
@@ -225,7 +225,7 @@ En raison de l'importance d'avoir un point de départ connu et fiable, les tests
 
 Par exemple, disons qu'un bloc apparaît lorsqu'il y a plus de 20 utilisateurs inscrits sur votre site. La seule façon de tester cela avec exactitude est que votre test contrôle le nombre d'utilisateurs, et vérifie la présence ou l'absence de votre bloc. Si la seule façon de déployer un nouvel environnement avec votre site est de cloner la base de données, le test n'a aucun vrai moyen de créer les conditions (thème actif, emplacement des blocs, modules actifs) nécessaires à son exécution.
 
-Cependant, si vous utilisez Features et un [module de déploiement de site](http://blog.dcycle.com/blog/44), tout ce que votre test doit faire pour l'exemple ci-dessus est :
+Cependant, si vous utilisez Features et un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/), tout ce que votre test doit faire pour l'exemple ci-dessus est :
 
  * (1) Activer votre module de déploiement de site.
  * (2) S'assurer que le bloc spécial n'apparaît pas.
@@ -275,15 +275,15 @@ C'est possible sans cloner la base de données. Voici quelques conseils et techn
 
 ### Obtenir la même configuration et les mêmes fonctionnalités qu'en production ###
 
-Dans un monde idéal, tout site Drupal devrait pouvoir être déployé sans cloner la base de données, en obtenant le code de git et en activant le [module de déploiement de site](http://blog.dcycle.com/blog/44).
+Dans un monde idéal, tout site Drupal devrait pouvoir être déployé sans cloner la base de données, en obtenant le code de git et en activant le [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/).
 
 Il est toutefois plus probable que vous héritiez d'un site en désordre : aucun module de déploiement de site, aucun test, et des [Features](http://drupal.org/project/features) qui, si elles existent, ont probablement été modifiées sur le site de production. Dans certains projets, vous serez chanceux d'avoir ne serait-ce qu'un dépôt git.
 
-On pourrait penser que pour de tels sites, que nous appellerons des sites patrimoniaux pour les besoins de cet article, cloner la base de données de production est la seule option viable. Malheureusement, c'est vrai, mais ce ne devrait être qu'une solution temporaire, pour vous donner le temps d'extraire la configuration importante dans du code, et de créer un [module de déploiement de site](http://blog.dcycle.com/blog/44).
+On pourrait penser que pour de tels sites, que nous appellerons des sites patrimoniaux pour les besoins de cet article, cloner la base de données de production est la seule option viable. Malheureusement, c'est vrai, mais ce ne devrait être qu'une solution temporaire, pour vous donner le temps d'extraire la configuration importante dans du code, et de créer un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/).
 
 Disons, par exemple, qu'on me demande de « corriger un petit bogue sur un site presque prêt ». La première chose que je fais est de cloner tout le site sur mon portable, base de données comprise, et de déterminer quelles configurations, fonctionnalités et variables sont touchées par le bogue. Disons que le site en question a 20 types de contenu, 20 vues, 50 modules activés, trois langues et un thème sur mesure.
 
-Mais le bogue en question ne touche que 2 types de contenu, une vue et 3 modules, et n'exige ni le thème sur mesure ni i18n. Je commencerais par générer une feature (s'il n'en existe pas) avec les vues et types de contenu requis, et un module de déploiement de site ayant la feature comme dépendance et un [test automatisé de base](http://blog.dcycle.com/blog/30). Je peux maintenant utiliser le développement piloté par les tests pour corriger mon bogue, tout pousser vers le contrôle de version et mon serveur d'intégration continue, et déployer en production avec drush.
+Mais le bogue en question ne touche que 2 types de contenu, une vue et 3 modules, et n'exige ni le thème sur mesure ni i18n. Je commencerais par générer une feature (s'il n'en existe pas) avec les vues et types de contenu requis, et un module de déploiement de site ayant la feature comme dépendance et un [test automatisé de base](/fr/blogue/30/basic-test/). Je peux maintenant utiliser le développement piloté par les tests pour corriger mon bogue, tout pousser vers le contrôle de version et mon serveur d'intégration continue, et déployer en production avec drush.
 
 Ainsi, chaque fois qu'on travaille sur un billet, un site passe graduellement de l'état de site patrimonial à celui de site moderne et testé, avec intégration continue (ne faites pas tout d'un coup, vous vous découragerez).
 
@@ -306,7 +306,7 @@ Je vois plutôt cette situation comme une occasion, et j'ai trouvé [une façon 
 Quand est-il acceptable de cloner la base de données?
 ------------------------------------
 
-« *Ne clonez pas la base de données* » est une bonne règle générale, mais dans certains cas [cloner la base de données](http://blog.dcycle.com/blog/33) est une bonne idée, par exemple :
+« *Ne clonez pas la base de données* » est une bonne règle générale, mais dans certains cas [cloner la base de données](/fr/blogue/33/using-drush-and-ssh-clone-remote-database/) est une bonne idée, par exemple :
 
  * Pour les sauvegardes et les restaurations.
  * Pour les problèmes difficiles à déboguer qui ne surviennent qu'en production.
@@ -323,18 +323,18 @@ De temps à autre, vous aurez un problème qui ne se manifeste que sur un site d
 
 ### Comme mesure temporaire pour mettre à jour un site patrimonial ###
 
-Comme mentionné dans *« Obtenir la même configuration et les mêmes fonctionnalités qu'en production »*, ci-dessus, la plupart des projets sont un désordre complet lorsque vous en héritez. Nous les appellerons des sites patrimoniaux. La seule façon de déplacer la configuration importante dans le code est souvent de cloner ces sites temporairement, jusqu'à ce que vous ayez des [Features](http://drupal.org/project/features) fonctionnelles et un [module de déploiement de site](http://blog.dcycle.com/blog/44).
+Comme mentionné dans *« Obtenir la même configuration et les mêmes fonctionnalités qu'en production »*, ci-dessus, la plupart des projets sont un désordre complet lorsque vous en héritez. Nous les appellerons des sites patrimoniaux. La seule façon de déplacer la configuration importante dans le code est souvent de cloner ces sites temporairement, jusqu'à ce que vous ayez des [Features](http://drupal.org/project/features) fonctionnelles et un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/).
 
 ### Pour les environnements de préproduction ###
 
-Pour certains projets critiques, vous pourriez décider de [déployer en continu](http://blog.dcycle.com/blog/46), mais pas directement en production. Dans de telles circonstances, vos projets Jenkins pourraient déployer en continu sur un site de préproduction (cloné à partir de la production avant chaque déploiement), pour donner à l'équipe et au client quelques heures ou une journée pour parcourir les changements avant de les approuver pour le déploiement en production.
+Pour certains projets critiques, vous pourriez décider de [déployer en continu](/fr/blogue/46/continuous-deployment-drupal-style/), mais pas directement en production. Dans de telles circonstances, vos projets Jenkins pourraient déployer en continu sur un site de préproduction (cloné à partir de la production avant chaque déploiement), pour donner à l'équipe et au client quelques heures ou une journée pour parcourir les changements avant de les approuver pour le déploiement en production.
 
 Conclusion
 ----------
 
 Depuis que je m'intéresse au dev-stage-prod, au déploiement et aux tests dans Drupal, j'ai souvent rencontré des collègues qui clonaient systématiquement la base de données, et j'ai toujours ressenti un malaise à ce sujet; en écrivant cet article, j'ai voulu expliquer pourquoi. L'article s'est avéré _beaucoup_ plus long que je le pensais, et l'essentiel à retenir est que nous devrions tous considérer nos sites comme des produits logiciels, et non comme des sites à usage unique.
 
-Comme pour tout produit logiciel, il nous faut des méthodes de déploiement standardisées, tant initiales qu'incrémentielles, au moyen d'un [module de déploiement de site](http://blog.dcycle.com/blog/44).
+Comme pour tout produit logiciel, il nous faut des méthodes de déploiement standardisées, tant initiales qu'incrémentielles, au moyen d'un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/).
 
 Comme pour tout produit logiciel, nous devons aussi mettre en œuvre des techniques modernes de test et d'intégration continue.
 

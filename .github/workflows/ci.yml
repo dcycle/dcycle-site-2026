@@ -36,5 +36,5 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Build the site and check its internal links
+      - name: Build the site, check its internal links and run the end-to-end tests
         run: ./scripts/ci.sh

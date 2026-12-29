@@ -36,7 +36,7 @@ Now, I add this function to my site deployment module and call it from an update
       }
     }
 
-My [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module)'s install file might contain something like:
+My [site deployment module](/en/blog/44/what-site-deployment-module/)'s install file might contain something like:
 
     mysite_deploy_update_7123() {
       _mysite_deploy_update_dependencies();
@@ -76,7 +76,7 @@ Maintenant, j'ajoute cette fonction à mon module de déploiement de site et je 
       }
     }
 
-Le fichier install de mon [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module) pourrait contenir quelque chose comme :
+Le fichier install de mon [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) pourrait contenir quelque chose comme :
 
     mysite_deploy_update_7123() {
       _mysite_deploy_update_dependencies();

@@ -1,0 +1,25 @@
+---
+// A form which sends messages by email with https://formspree.io. It is only
+// displayed if formspree_form_id is set in ./src/site.config.js.
+import { formspree_form_id } from '../../site.config.js'
+import { t } from '../../lib/translate.js'
+
+export const id = 'contact_form'
+
+const { lang = 'en' } = Astro.props
+---
+
+{formspree_form_id && (
+  <form class="contact-form" action={`https://formspree.io/f/${formspree_form_id}`} method="POST">
+    <p>{t('contactIntro', lang)}</p>
+    <label for="name">{t('contactName', lang)}</label>
+    <input class="input" type="text" id="name" name="name" autocomplete="name" />
+    <label for="email">{t('contactEmail', lang)}</label>
+    <input class="input" type="email" id="email" name="email" autocomplete="email" required />
+    <label for="message">{t('contactMessage', lang)}</label>
+    <textarea class="textarea" id="message" name="message" rows="8" required></textarea>
+    {/* Hidden from people, so only robots fill it in; Formspree ignores those messages. */}
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="button is-link" type="submit">{t('contactSend', lang)}</button>
+  </form>
+)}

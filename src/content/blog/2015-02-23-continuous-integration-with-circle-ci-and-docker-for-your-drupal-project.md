@@ -46,9 +46,9 @@ Step 1: get a local CoreOS+Docker environment
 
 Let's start by setting up a local development environment on which we can run Docker. Docker is a system which uses Linux containers to run your software and all its dependencies in an isolated environment.
 
-If you need a primer on Docker, check out [Getting Started with Docker on Servers for Hackers (March 20, 2014)](https://serversforhackers.com/getting-started-with-docker/), and [A quick intro to Docker for a Drupal project](http://blog.dcycle.com/blog/91/quick-intro-docker-drupal-project).
+If you need a primer on Docker, check out [Getting Started with Docker on Servers for Hackers (March 20, 2014)](https://serversforhackers.com/getting-started-with-docker/), and [A quick intro to Docker for a Drupal project](/en/blog/91/quick-intro-docker-drupal-project/).
 
-Docker works best on CoreOS, which you can install quite easily on any computer using Vagrant and VirtualBox, as explained at [Running CoreOS on Vagrant](https://coreos.com/docs/running-coreos/platforms/vagrant/).
+Docker works best on CoreOS, which you can install quite easily on any computer using Vagrant and VirtualBox, as explained at Running CoreOS on Vagrant (link no longer available).
 
 Step 2: Add a Dockerfile to your project
 -----
@@ -70,18 +70,18 @@ Having test results on your command line is nice, but there is no reason to run 
 
 Some of you might be familiar with [Jenkins](https://jenkins-ci.org), which I use myself and which is great, but for open source projects, there are free CI services out there: the two I know of, [CircleCI](https://circleci.com) and [Travis CI](https://travis-ci.org), synchronize with GitHub, not with Drupal.org, so you need a mirror of your project on GitHub.
 
-Note that it is possible, using the tool [HubDrop](http://hubdrop.org), to mirror your project on GitHub, but _it's not on your account_, whereas the CI tools sync only with projects on your own account. My solution has been to add a `./scripts/mirror.sh` script to Realistic Dummy Content, and call it once every ten minutes via a Jenkins job on my personal Jenkins server. If you don't have access to a Jenkins server you can also use a cron job on any server to do this.
+Note that it is possible, using the tool HubDrop (no longer available), to mirror your project on GitHub, but _it's not on your account_, whereas the CI tools sync only with projects on your own account. My solution has been to add a `./scripts/mirror.sh` script to Realistic Dummy Content, and call it once every ten minutes via a Jenkins job on my personal Jenkins server. If you don't have access to a Jenkins server you can also use a cron job on any server to do this.
 
-The mirror of [Realistic Dummy Content](http://drupal.org/project/realistic_dummy_content) on GitHub is [here](https://github.com/alberto56/realistic_dummy_content).
+The mirror of [Realistic Dummy Content](http://drupal.org/project/realistic_dummy_content) on GitHub is here (no longer available).
 
 Step 4: Open a CircleCI account and link it to your GitHub account
 -----
 
 As mentioned above, two of the CI tools out there are CircleCI and Travis CI. One of my requirements is that the CI tool integrate well with Docker, because that's my DevOps tool of choice.
 
-As mentioned in [Faster Builds with Container-Based Infrastructure and Docker (Mathias Meyer, Travis CI blog, 17 Dec. 2014)](http://blog.travis-ci.com/2014-12-17-faster-builds-with-container-based-infrastructure/), it seems that Travis CI is moving towards Docker, but it seems that its new infrastructure is _based on Docker_, but does not let you run your own Docker containers.
+As mentioned in Faster Builds with Container-Based Infrastructure and Docker (Mathias Meyer, Travis CI blog, 17 Dec. 2014) (no longer available), it seems that Travis CI is moving towards Docker, but it seems that its new infrastructure is _based on Docker_, but does not let you run your own Docker containers.
 
-Circle CI, on the other hand, seems to provide more flexibility with regards to Docker, as explained in the article [Continuous Integration and Delivery with Docker](https://circleci.com/docs/docker) on CircleCI's website.
+Circle CI, on the other hand, seems to provide more flexibility with regards to Docker, as explained in the article Continuous Integration and Delivery with Docker (no longer available) on CircleCI's website.
 
 Although Travis is a great, widely-used tool ([Drush uses it](https://travis-ci.org/drush-ops/drush)), we'll use CircleCI because I found it easier to set up with Docker.
 
@@ -142,9 +142,9 @@ Pour les besoins de cet article, disons que nous voulons utiliser SQLite avec ph
 
 Commençons par mettre en place un environnement de développement local où nous pouvons exécuter Docker. Docker est un système qui utilise des conteneurs Linux pour exécuter votre logiciel et toutes ses dépendances dans un environnement isolé.
 
-Si vous avez besoin d'une introduction à Docker, consultez [Getting Started with Docker sur Servers for Hackers (20 mars 2014)](https://serversforhackers.com/getting-started-with-docker/) et [Une brève introduction à Docker pour un projet Drupal](http://blog.dcycle.com/blog/91/quick-intro-docker-drupal-project).
+Si vous avez besoin d'une introduction à Docker, consultez [Getting Started with Docker sur Servers for Hackers (20 mars 2014)](https://serversforhackers.com/getting-started-with-docker/) et [Une brève introduction à Docker pour un projet Drupal](/fr/blogue/91/quick-intro-docker-drupal-project/).
 
-Docker fonctionne mieux sur CoreOS, que vous pouvez installer assez facilement sur n'importe quel ordinateur avec Vagrant et VirtualBox, comme expliqué dans [Running CoreOS on Vagrant](https://coreos.com/docs/running-coreos/platforms/vagrant/).
+Docker fonctionne mieux sur CoreOS, que vous pouvez installer assez facilement sur n'importe quel ordinateur avec Vagrant et VirtualBox, comme expliqué dans Running CoreOS on Vagrant (le lien n'est plus disponible).
 
 Étape 2 : ajouter un Dockerfile à votre projet
 -----
@@ -166,18 +166,18 @@ Avoir des résultats de test en ligne de commande, c'est bien, mais il n'y a pas
 
 Certains d'entre vous connaissent peut-être [Jenkins](https://jenkins-ci.org), que j'utilise moi-même et qui est excellent, mais pour les projets à code source ouvert, il existe des services de CI gratuits : les deux que je connais, [CircleCI](https://circleci.com) et [Travis CI](https://travis-ci.org), se synchronisent avec GitHub, pas avec Drupal.org; il vous faut donc un miroir de votre projet sur GitHub.
 
-Notez qu'il est possible, avec l'outil [HubDrop](http://hubdrop.org), d'avoir un miroir de votre projet sur GitHub, mais _il n'est pas dans votre compte_, alors que les outils de CI ne se synchronisent qu'avec les projets de votre propre compte. Ma solution a été d'ajouter un script `./scripts/mirror.sh` à Realistic Dummy Content, et de l'appeler toutes les dix minutes avec une tâche Jenkins sur mon serveur Jenkins personnel. Si vous n'avez pas accès à un serveur Jenkins, vous pouvez aussi utiliser une tâche cron sur n'importe quel serveur.
+Notez qu'il est possible, avec l'outil HubDrop (n'est plus disponible), d'avoir un miroir de votre projet sur GitHub, mais _il n'est pas dans votre compte_, alors que les outils de CI ne se synchronisent qu'avec les projets de votre propre compte. Ma solution a été d'ajouter un script `./scripts/mirror.sh` à Realistic Dummy Content, et de l'appeler toutes les dix minutes avec une tâche Jenkins sur mon serveur Jenkins personnel. Si vous n'avez pas accès à un serveur Jenkins, vous pouvez aussi utiliser une tâche cron sur n'importe quel serveur.
 
-Le miroir de [Realistic Dummy Content](http://drupal.org/project/realistic_dummy_content) sur GitHub est [ici](https://github.com/alberto56/realistic_dummy_content).
+Le miroir de [Realistic Dummy Content](http://drupal.org/project/realistic_dummy_content) sur GitHub est ici (n'est plus disponible).
 
 Étape 4 : ouvrir un compte CircleCI et le lier à votre compte GitHub
 -----
 
 Comme mentionné plus haut, deux des outils de CI offerts sont CircleCI et Travis CI. Une de mes exigences est que l'outil de CI s'intègre bien à Docker, parce que c'est mon outil DevOps de prédilection.
 
-Comme mentionné dans [Faster Builds with Container-Based Infrastructure and Docker (Mathias Meyer, blogue de Travis CI, 17 déc. 2014)](http://blog.travis-ci.com/2014-12-17-faster-builds-with-container-based-infrastructure/), Travis CI semble se diriger vers Docker, mais il semble que sa nouvelle infrastructure soit _basée sur Docker_ sans vous permettre d'exécuter vos propres conteneurs Docker.
+Comme mentionné dans Faster Builds with Container-Based Infrastructure and Docker (Mathias Meyer, blogue de Travis CI, 17 déc. 2014) (n'est plus disponible), Travis CI semble se diriger vers Docker, mais il semble que sa nouvelle infrastructure soit _basée sur Docker_ sans vous permettre d'exécuter vos propres conteneurs Docker.
 
-Circle CI, en revanche, semble offrir plus de souplesse quant à Docker, comme l'explique l'article [Continuous Integration and Delivery with Docker](https://circleci.com/docs/docker) sur le site web de CircleCI.
+Circle CI, en revanche, semble offrir plus de souplesse quant à Docker, comme l'explique l'article Continuous Integration and Delivery with Docker (n'est plus disponible) sur le site web de CircleCI.
 
 Bien que Travis soit un excellent outil, largement utilisé ([Drush l'utilise](https://travis-ci.org/drush-ops/drush)), nous utiliserons CircleCI parce que je l'ai trouvé plus facile à configurer avec Docker.
 

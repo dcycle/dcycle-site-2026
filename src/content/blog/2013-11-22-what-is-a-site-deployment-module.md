@@ -49,7 +49,7 @@ Using a deployment module aims to meet the following goals:
 
 Essentially, anything not in version control is unreliable, and cloning the database today can yield a bug which won't be present if you clone the database tomorrow. So we'll avoid cloning the database in most cases.
 
-The [Dcycle manifesto](http://blog.dcycle.com/manifesto) states that each site should have a deployment module whose job it is to keep track of deployment-related configuration. Once you have settled on a namespace for your project, for example `example`, by convention your deployment module should reside in `sites/*/modules/custom/example_deploy`.
+The [Dcycle manifesto](/en/manifesto/) states that each site should have a deployment module whose job it is to keep track of deployment-related configuration. Once you have settled on a namespace for your project, for example `example`, by convention your deployment module should reside in `sites/*/modules/custom/example_deploy`.
 
 Let's now say that we are starting a project, and our first order of business is to create a specific view: we will create the view, export it as a feature, and make the feature a dependency of our deployment module. Starting now, if all your code is under version control, all new environments (production, continuous integration, testing, new local sites) are deployed the same way, simply by creating a database and enabling the deployment module. Using [Drush](https://github.com/drush-ops/drush), you would call something like:
 
@@ -119,7 +119,7 @@ Now, simply add the following code to a `hook_update_N()` in your deployment mod
 
 Now, calling `drush updb -y` on _any_ environment, including your local environment, should enable Javascript aggregation.
 
-It is important to realize that `hook_update_N()s` are only called on environments where the deployment module is already in place, and not on new deployments. To make sure that new deployments and incremental deployments behave similarly, I call all my update hooks from my hook_install, as described [in a previous post](http://blog.dcycle.com/node/43):
+It is important to realize that `hook_update_N()s` are only called on environments where the deployment module is already in place, and not on new deployments. To make sure that new deployments and incremental deployments behave similarly, I call all my update hooks from my hook_install, as described [in a previous post](/en/blog/43/run-all-update-hooks-install-hook/):
 
     /**
      * Implements hook_install().
@@ -236,7 +236,7 @@ L'utilisation d'un module de déploiement vise à atteindre les objectifs suivan
 
 Essentiellement, tout ce qui n'est pas sous contrôle de version n'est pas fiable, et cloner la base de données aujourd'hui peut produire un bogue qui ne sera pas présent si vous la clonez demain. Nous éviterons donc de cloner la base de données dans la plupart des cas.
 
-Le [manifeste Dcycle](http://blog.dcycle.com/manifesto) énonce que chaque site devrait avoir un module de déploiement dont le rôle est de faire le suivi de la configuration liée au déploiement. Une fois que vous avez choisi un espace de noms pour votre projet, par exemple `example`, votre module de déploiement devrait par convention se trouver dans `sites/*/modules/custom/example_deploy`.
+Le [manifeste Dcycle](/fr/manifeste/) énonce que chaque site devrait avoir un module de déploiement dont le rôle est de faire le suivi de la configuration liée au déploiement. Une fois que vous avez choisi un espace de noms pour votre projet, par exemple `example`, votre module de déploiement devrait par convention se trouver dans `sites/*/modules/custom/example_deploy`.
 
 Disons maintenant que nous démarrons un projet, et que notre première tâche est de créer une vue précise : nous créerons la vue, l'exporterons comme feature, et ferons de cette feature une dépendance de notre module de déploiement. À partir de maintenant, si tout votre code est sous contrôle de version, tous les nouveaux environnements (production, intégration continue, tests, nouveaux sites locaux) sont déployés de la même façon, simplement en créant une base de données et en activant le module de déploiement. Avec [Drush](https://github.com/drush-ops/drush), vous exécuteriez quelque chose comme :
 
@@ -306,7 +306,7 @@ Maintenant, ajoutez simplement le code suivant à un `hook_update_N()` dans le f
 
 Désormais, exécuter `drush updb -y` sur _n'importe quel_ environnement, y compris votre environnement local, devrait activer l'agrégation Javascript.
 
-Il est important de comprendre que les `hook_update_N()s` ne sont appelés que sur les environnements où le module de déploiement est déjà en place, et non lors de nouveaux déploiements. Pour m'assurer que les nouveaux déploiements et les déploiements incrémentiels se comportent de façon semblable, j'appelle tous mes hooks de mise à jour à partir de mon hook_install, comme décrit [dans un article précédent](http://blog.dcycle.com/node/43) :
+Il est important de comprendre que les `hook_update_N()s` ne sont appelés que sur les environnements où le module de déploiement est déjà en place, et non lors de nouveaux déploiements. Pour m'assurer que les nouveaux déploiements et les déploiements incrémentiels se comportent de façon semblable, j'appelle tous mes hooks de mise à jour à partir de mon hook_install, comme décrit [dans un article précédent](/fr/blogue/43/run-all-update-hooks-install-hook/) :
 
     /**
      * Implements hook_install().

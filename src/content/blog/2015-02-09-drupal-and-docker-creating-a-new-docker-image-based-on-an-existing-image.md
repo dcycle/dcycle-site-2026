@@ -15,7 +15,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-To get the most of this blog post, please read and understand [Getting Started with Docker (Servers for Hackers, 2014/03/20)](https://serversforhackers.com/getting-started-with-docker/). Also, all the steps outlined here have been done on a [Vagrant CoreOS virtual machine (VM)](https://coreos.com/docs/running-coreos/platforms/vagrant/).
+To get the most of this blog post, please read and understand [Getting Started with Docker (Servers for Hackers, 2014/03/20)](https://serversforhackers.com/getting-started-with-docker/). Also, all the steps outlined here have been done on a Vagrant CoreOS virtual machine (VM) (link no longer available).
 
 I recently needed a really simple non-production Drupal Docker image on which I could run tests. `b7alt/drupal` (which you can find by typing `docker search drupal`, or [on GitHub](https://github.com/b7alt/drupal)) worked for my needs, except that it did not have the cUrl php library installed, so `drush en simpletest -y` was throwing an error.
 
@@ -83,7 +83,7 @@ One we start thinking of our environments like this (as entities which should be
 
 <!-- lang: fr -->
 
-Pour tirer le maximum de cet article, veuillez lire et comprendre [Getting Started with Docker (Servers for Hackers, 2014/03/20)](https://serversforhackers.com/getting-started-with-docker/). De plus, toutes les étapes décrites ici ont été faites sur une [machine virtuelle (VM) CoreOS avec Vagrant](https://coreos.com/docs/running-coreos/platforms/vagrant/).
+Pour tirer le maximum de cet article, veuillez lire et comprendre [Getting Started with Docker (Servers for Hackers, 2014/03/20)](https://serversforhackers.com/getting-started-with-docker/). De plus, toutes les étapes décrites ici ont été faites sur une machine virtuelle (VM) CoreOS avec Vagrant (le lien n'est plus disponible).
 
 J'ai récemment eu besoin d'une image Docker de Drupal très simple, non destinée à la production, sur laquelle exécuter des tests. `b7alt/drupal` (que vous pouvez trouver en tapant `docker search drupal`, ou [sur GitHub](https://github.com/b7alt/drupal)) répondait à mes besoins, sauf que la bibliothèque php cUrl n'y était pas installée; `drush en simpletest -y` produisait donc une erreur.
 

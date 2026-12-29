@@ -162,7 +162,7 @@ Recall that our `php:apache-buster` image was 131.16 MB; `httpd:alpine` and `php
 Resources
 -----
 
-* [Containerize This! How to use PHP, Apache, MySQL within Docker containers, Cloudreach, 16 July 2018](https://www.cloudreach.com/en/technical-blog/containerize-this-how-to-use-php-apache-mysql-within-docker-containers/)
+* Containerize This! How to use PHP, Apache, MySQL within Docker containers, Cloudreach, 16 July 2018 (no longer available)
 * [php docker link apache docker, StackOverflow](https://stackoverflow.com/questions/33230871/php-docker-link-apache-docker)
 
 <!-- lang: fr -->
@@ -316,5 +316,5 @@ Rappelez-vous que notre image `php:apache-buster` faisait 131,16 Mo; `httpd:alpi
 Ressources
 -----
 
-* [Containerize This! How to use PHP, Apache, MySQL within Docker containers, Cloudreach, 16 juillet 2018](https://www.cloudreach.com/en/technical-blog/containerize-this-how-to-use-php-apache-mysql-within-docker-containers/)
+* Containerize This! How to use PHP, Apache, MySQL within Docker containers, Cloudreach, 16 juillet 2018 (n'est plus disponible)
 * [php docker link apache docker, StackOverflow](https://stackoverflow.com/questions/33230871/php-docker-link-apache-docker)

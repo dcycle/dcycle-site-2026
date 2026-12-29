@@ -17,6 +17,9 @@ importers:
       '@alpinejs/persist':
         specifier: 3.13.10
         version: 3.13.10
+      '@astrojs/markdown-remark':
+        specifier: 5.1.0
+        version: 5.1.0(supports-color@5.5.0)
       alpinejs:
         specifier: 3.13.10
         version: 3.13.10

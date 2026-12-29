@@ -33,15 +33,20 @@ export async function resolveMenu(menu, lang) {
 }
 
 // One route per page in ./src/content/pages and per language, except for pages
-// which have their own file in ./src/pages.
+// which have their own file in ./src/pages; and the redirects from the old blog's
+// addresses.
 export async function getPageStaticPaths() {
   const pages = await getPages()
   return pages
     .filter((page) => !page.data.custom_route)
-    .flatMap((page) =>
-      Object.entries(page.data.path).map(([lang, path]) => ({
+    .flatMap((page) => [
+      ...Object.entries(page.data.path).map(([lang, path]) => ({
         params: { path: path.replace(/^\/+|\/+$/g, '') || undefined },
         props: { page, lang },
-      }))
-    )
+      })),
+      ...page.data.redirect_from.map((path) => ({
+        params: { path: path.replace(/^\/+|\/+$/g, '') },
+        props: { redirectTo: page.data.path.en },
+      })),
+    ])
 }

@@ -1,0 +1,13 @@
+---
+// The date of a blog post and, if it was updated, the date of its update.
+import { postDate } from '../lib/blog.js'
+import { formatDate } from '../lib/text.js'
+import { t } from '../lib/translate.js'
+
+const { post, lang = 'en' } = Astro.props
+const date = postDate(post)
+const { updated } = post.data
+const iso = (date) => date.toISOString().slice(0, 10)
+---
+
+<span class="post-date"><time datetime={iso(date)}>{formatDate(date, lang)}</time>{updated && <Fragment>{`, ${t('updated', lang)} `}<time datetime={iso(updated)}>{formatDate(updated, lang)}</time></Fragment>}</span>

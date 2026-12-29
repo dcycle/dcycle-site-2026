@@ -14,7 +14,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-Edit (2016-10-03): [This website is no longer Drupal-based](http://blog.dcycle.com/blog/2016-10-02/when-not-to-use-drupal/).
+Edit (2016-10-03): [This website is no longer Drupal-based](/en/blog/2016-10-02/when-not-to-use-drupal/).
 
 Deployments are often one of the most pain-inducing aspects of the Drupal development cycle. I have talked to Drupal developers in several shops, and have found that best practices are often ignored in favor of cloning databases downstream, manually reproducing content on prod environments, following a series of error-prone manual steps on each environment, and other bad practices, all of which should be thrown out the door.
 
@@ -22,17 +22,17 @@ In this article I am referring to deployment of site configuration (not content)
 
 Taking best practices to the extreme, it is possible to deploy _continually_, dozens of times a day, automatically. The following procedure is a proof of concept, and you will probably want to adapt it to your needs, introducing a manual step perhaps, if only to make sure your deployments happen on fixed schedule.
 
-Still, I have started using the exact procedure discussed herein to deploy the website you are currently reading, [blog.dcycle.com](http://blog.dcycle.com). Furthermore, [the code is on Github](https://github.com/alberto56/dcyclesite), so anyone can reproduce the dcycle project site, without the content (I'll detail how later on).
+Still, I have started using the exact procedure discussed herein to deploy the website you are currently reading, [blog.dcycle.com](/en/blog/). Furthermore, the code is on Github (no longer available), so anyone can reproduce the dcycle project site, without the content (I'll detail how later on).
 
 Initial goal
 ============
 
-In an effort to demonstrate that the principles of the [Dcycle manifesto](http://blog.dcycle.com/) work well for a real — albeit simple — website, I have started to deploy changes to the Dcycle website itself via a [site deployment module](http://blog.dcycle.com/blog/44) with automatic testing, a continuous integration server (Jenkins), and continuous deployment. In fact, if you visit [the dcycle website](http://blog.dcycle.com/), you might come across a maintenance page. This is a deployment in action, and chances are it's happening automatically.
+In an effort to demonstrate that the principles of the [Dcycle manifesto](/en/manifesto/) work well for a real — albeit simple — website, I have started to deploy changes to the Dcycle website itself via a [site deployment module](/en/blog/44/what-site-deployment-module/) with automatic testing, a continuous integration server (Jenkins), and continuous deployment. In fact, if you visit [the dcycle website](/en/blog/), you might come across a maintenance page. This is a deployment in action, and chances are it's happening automatically.
 
 So what is continuous deployment? For our purposes, it is a site development method which follows these principles:
 
  * The site's code is under version control (we are using [Git](http://git-scm.com)).
- * Our site is deployed, initially and incrementally, via a [site deployment module](http://blog.dcycle.com/blog/44).
+ * Our site is deployed, initially and incrementally, via a [site deployment module](/en/blog/44/what-site-deployment-module/).
  * Automatic testing confirms that the features we have developed actually work.
  * Two branches exist: `master`, on which development occurs, and `prod`, considered stable, on which all tests have passed.
  * A continuous integration server (in our case [Jenkins](http://jenkins-ci.org)) monitors the `master` branch, and moves code to the `prod` branch only if automated tests pass.
@@ -53,7 +53,7 @@ Tools
 Before getting started, make sure you have the following.
 
  * A continuous integration server, which can be on your laptop if you wish. [Jenkins](http://jenkins-ci.org) is easy to set up, and took me five minutes to install on Mac OS, and another five minutes on CentOS. Just follow the instructions.
- * A central git repo. You can fork [the code for the blog.dcycle.com website](https://github.com/alberto56/dcyclesite) if you like.
+ * A central git repo. You can fork the code for the blog.dcycle.com website (no longer available) if you like.
  * A webserver on your laptop. I am using [MAMP](http://www.mamp.info/en/index.html).
  * Access to your production website on the command line via SSH.
  * SSH public-private key access to the production server, to avoid being asked for passwords. This is important for Jenkins to modify the production server automatically.
@@ -63,7 +63,7 @@ We won't be using git hooks or Drupal's GUI.
 Step one: pick an issue
 =======================
 
-More often than not, we are working on _existing_ Drupal sites, not new ones, and we don't have the luxury of redeveloping everything with best practices. So we'll start with a single issue, either a bug or feature request. Here is a real-life example for the [Dcycle website](http://blog.dcycle.com):
+More often than not, we are working on _existing_ Drupal sites, not new ones, and we don't have the luxury of redeveloping everything with best practices. So we'll start with a single issue, either a bug or feature request. Here is a real-life example for the [Dcycle website](/en/blog/):
 
 I like the idea of each article having its ID reflected in the URL, as is the case with [Stack Overflow](http://stackoverflow.com/). I want the path of my articles to be in the format `blog/12345/title-of-the-post`. I also want it to be possible to shorten the path and have it redirect the full path, so for example `blog/12345` redirects to `blog/12345/title-of-the-post`, as is the case on Stack Overflow.
 
@@ -72,13 +72,13 @@ So, I started out with the goal of implementing this feature using continuous de
 Step two: create a local version of the website
 ===============================================
 
-If your site has a [site deployment module](http://blog.dcycle.com/blog/44) or something like it, download your code from git and deploy the site locally, using these commands, substituting your own site deployment module name and database credentials for those in the example:
+If your site has a [site deployment module](/en/blog/44/what-site-deployment-module/) or something like it, download your code from git and deploy the site locally, using these commands, substituting your own site deployment module name and database credentials for those in the example:
 
     echo 'create database example' | mysql -uroot -proot
     drush si --db-url=mysql://root:root@localhost/example --account-name=root --account-pass=root
     drush en example_deploy -y
 
-If you want to try this at home and create a local version of the [Dcycle website](http://blog.dcycle.com), make sure you have a webserver, PHP and MySQL installed, and run the following commands (if you want to actually modify the code, fork it first and use your project URL instead of mine). This example uses MAMP.
+If you want to try this at home and create a local version of the [Dcycle website](/en/blog/), make sure you have a webserver, PHP and MySQL installed, and run the following commands (if you want to actually modify the code, fork it first and use your project URL instead of mine). This example uses MAMP.
 
     cd /Applications/MAMP/htdocs
     git clone https://github.com/alberto56/dcyclesite.git dcyclesample
@@ -92,12 +92,12 @@ The above will yield an empty website. Adding some generated content will make d
     drush en devel_generate -y
     drush generate-content 50
 
-If there is no site deployment site, you can [clone the database](http://blog.dcycle.com/blog/33), but don't make a habit of it!
+If there is no site deployment site, you can [clone the database](/en/blog/33/using-drush-and-ssh-clone-remote-database/), but don't make a habit of it!
 
 Step three: make sure you have a site deployment module
 =======================================================
 
-To work well with continuous deployment, your site needs to have a consistent way of being initially and incrementally deployed. To achieve this, I recommend the use of a [site deployment module](http://blog.dcycle.com/blog/44).
+To work well with continuous deployment, your site needs to have a consistent way of being initially and incrementally deployed. To achieve this, I recommend the use of a [site deployment module](/en/blog/44/what-site-deployment-module/).
 
 Create one for your site (one already exists for the Dcycle website code, if you are using that), and make sure the `.install` file contains everything necessary to deploy your site. To make sure initial deployment and incremental deployment result in the same state, I just call all my `update` hooks from my `install` hook, and that has worked fine for me. Your `.install` file might look something like:
 
@@ -322,7 +322,7 @@ Jenkins is one of the easiest pieces of software I have ever installed. You can 
 Once that is done, set up Jenkins:
 
  * Make sure the `jenkins` user on your Jenkins server has an SSH key pair, and has public-private SSH key access to both the git repo and the production server. Note that this will allow anyone with access to your Jenkins server to access your production server and your git repo, so apply security best practices to your Jenkins server!
- * In Jenkins's plugin manager page, install [the Git plugin](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin) and the [post-build task plugin](http://wiki.hudson-ci.org/display/HUDSON/Post+build+task), which allows you to add a second script if the first script succeeds.
+ * In Jenkins's plugin manager page, install [the Git plugin](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin) and the post-build task plugin (link no longer available), which allows you to add a second script if the first script succeeds.
 
 Now create a single job with the following attributes:
 
@@ -379,7 +379,7 @@ That's basically all there is to it! However, because of the sheer number of ste
 
 <!-- lang: fr -->
 
-Mise à jour (2016-10-03) : [ce site web n'est plus basé sur Drupal](http://blog.dcycle.com/blog/2016-10-02/when-not-to-use-drupal/).
+Mise à jour (2016-10-03) : [ce site web n'est plus basé sur Drupal](/fr/blogue/2016-10-02/when-not-to-use-drupal/).
 
 Les déploiements sont souvent un des aspects les plus pénibles du cycle de développement Drupal. J'ai parlé à des développeurs Drupal de plusieurs agences, et j'ai constaté que les pratiques exemplaires sont souvent ignorées au profit du clonage de bases de données vers l'aval, de la reproduction manuelle de contenu dans les environnements de production, d'une série d'étapes manuelles sujettes aux erreurs dans chaque environnement, et d'autres mauvaises pratiques, qui devraient toutes être jetées aux oubliettes.
 
@@ -387,17 +387,17 @@ Dans cet article, je parle du déploiement de la configuration d'un site (et non
 
 En poussant les pratiques exemplaires à l'extrême, il est possible de déployer _en continu_, des dizaines de fois par jour, automatiquement. La procédure suivante est une preuve de concept, et vous voudrez probablement l'adapter à vos besoins, peut-être en y ajoutant une étape manuelle, ne serait-ce que pour vous assurer que vos déploiements se font selon un horaire fixe.
 
-J'ai néanmoins commencé à utiliser exactement la procédure présentée ici pour déployer le site web que vous lisez en ce moment, [blog.dcycle.com](http://blog.dcycle.com). De plus, [le code est sur Github](https://github.com/alberto56/dcyclesite), de sorte que n'importe qui peut reproduire le site du projet dcycle, sans le contenu (j'expliquerai comment plus loin).
+J'ai néanmoins commencé à utiliser exactement la procédure présentée ici pour déployer le site web que vous lisez en ce moment, [blog.dcycle.com](/fr/blogue/). De plus, le code est sur Github (n'est plus disponible), de sorte que n'importe qui peut reproduire le site du projet dcycle, sans le contenu (j'expliquerai comment plus loin).
 
 Objectif initial
 ============
 
-Afin de démontrer que les principes du [manifeste Dcycle](http://blog.dcycle.com/) fonctionnent bien pour un vrai site web — quoique simple —, j'ai commencé à déployer les changements au site web Dcycle lui-même au moyen d'un [module de déploiement de site](http://blog.dcycle.com/blog/44) avec des tests automatiques, un serveur d'intégration continue (Jenkins) et le déploiement continu. En fait, si vous visitez [le site web dcycle](http://blog.dcycle.com/), vous pourriez tomber sur une page de maintenance. C'est un déploiement en action, et il y a de bonnes chances qu'il se fasse automatiquement.
+Afin de démontrer que les principes du [manifeste Dcycle](/fr/manifeste/) fonctionnent bien pour un vrai site web — quoique simple —, j'ai commencé à déployer les changements au site web Dcycle lui-même au moyen d'un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) avec des tests automatiques, un serveur d'intégration continue (Jenkins) et le déploiement continu. En fait, si vous visitez [le site web dcycle](/fr/blogue/), vous pourriez tomber sur une page de maintenance. C'est un déploiement en action, et il y a de bonnes chances qu'il se fasse automatiquement.
 
 Qu'est-ce donc que le déploiement continu? Pour nos besoins, c'est une méthode de développement de sites qui suit ces principes :
 
  * Le code du site est sous contrôle de version (nous utilisons [Git](http://git-scm.com)).
- * Notre site est déployé, initialement et de façon incrémentielle, au moyen d'un [module de déploiement de site](http://blog.dcycle.com/blog/44).
+ * Notre site est déployé, initialement et de façon incrémentielle, au moyen d'un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/).
  * Des tests automatiques confirment que les fonctionnalités que nous avons développées marchent réellement.
  * Deux branches existent : `master`, où se fait le développement, et `prod`, considérée comme stable, où tous les tests ont réussi.
  * Un serveur d'intégration continue (dans notre cas [Jenkins](http://jenkins-ci.org)) surveille la branche `master`, et déplace le code vers la branche `prod` seulement si les tests automatisés réussissent.
@@ -418,7 +418,7 @@ Outils
 Avant de commencer, assurez-vous d'avoir ce qui suit.
 
  * Un serveur d'intégration continue, qui peut être sur votre portable si vous le voulez. [Jenkins](http://jenkins-ci.org) est facile à mettre en place : il m'a fallu cinq minutes pour l'installer sous Mac OS, et cinq autres sous CentOS. Suivez simplement les instructions.
- * Un dépôt git central. Vous pouvez faire un fork du [code du site web blog.dcycle.com](https://github.com/alberto56/dcyclesite) si vous le voulez.
+ * Un dépôt git central. Vous pouvez faire un fork du code du site web blog.dcycle.com (n'est plus disponible) si vous le voulez.
  * Un serveur web sur votre portable. J'utilise [MAMP](http://www.mamp.info/en/index.html).
  * Un accès à votre site web de production en ligne de commande par SSH.
  * Un accès par clés SSH publique et privée au serveur de production, pour éviter de se faire demander des mots de passe. C'est important pour que Jenkins puisse modifier le serveur de production automatiquement.
@@ -428,7 +428,7 @@ Nous n'utiliserons ni les hooks git ni l'interface graphique de Drupal.
 Étape un : choisir un billet
 =======================
 
-Le plus souvent, nous travaillons sur des sites Drupal _existants_, pas des nouveaux, et nous n'avons pas le luxe de tout redévelopper selon les pratiques exemplaires. Nous commencerons donc par un seul billet, soit un bogue, soit une demande de fonctionnalité. Voici un exemple réel pour le [site web Dcycle](http://blog.dcycle.com) :
+Le plus souvent, nous travaillons sur des sites Drupal _existants_, pas des nouveaux, et nous n'avons pas le luxe de tout redévelopper selon les pratiques exemplaires. Nous commencerons donc par un seul billet, soit un bogue, soit une demande de fonctionnalité. Voici un exemple réel pour le [site web Dcycle](/fr/blogue/) :
 
 J'aime l'idée que l'ID de chaque article se reflète dans l'URL, comme c'est le cas avec [Stack Overflow](http://stackoverflow.com/). Je veux que le chemin de mes articles soit au format `blog/12345/title-of-the-post`. Je veux aussi qu'il soit possible de raccourcir le chemin et qu'il redirige vers le chemin complet; par exemple, `blog/12345` redirige vers `blog/12345/title-of-the-post`, comme c'est le cas sur Stack Overflow.
 
@@ -437,13 +437,13 @@ J'ai donc commencé avec l'objectif de mettre en œuvre cette fonctionnalité av
 Étape deux : créer une version locale du site web
 ===============================================
 
-Si votre site a un [module de déploiement de site](http://blog.dcycle.com/blog/44) ou quelque chose de semblable, téléchargez votre code à partir de git et déployez le site localement avec ces commandes, en remplaçant le nom du module de déploiement de site et les identifiants de base de données de l'exemple par les vôtres :
+Si votre site a un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) ou quelque chose de semblable, téléchargez votre code à partir de git et déployez le site localement avec ces commandes, en remplaçant le nom du module de déploiement de site et les identifiants de base de données de l'exemple par les vôtres :
 
     echo 'create database example' | mysql -uroot -proot
     drush si --db-url=mysql://root:root@localhost/example --account-name=root --account-pass=root
     drush en example_deploy -y
 
-Si vous voulez essayer ceci à la maison et créer une version locale du [site web Dcycle](http://blog.dcycle.com), assurez-vous d'avoir un serveur web, PHP et MySQL installés, et exécutez les commandes suivantes (si vous voulez réellement modifier le code, faites-en d'abord un fork et utilisez l'URL de votre projet au lieu de la mienne). Cet exemple utilise MAMP.
+Si vous voulez essayer ceci à la maison et créer une version locale du [site web Dcycle](/fr/blogue/), assurez-vous d'avoir un serveur web, PHP et MySQL installés, et exécutez les commandes suivantes (si vous voulez réellement modifier le code, faites-en d'abord un fork et utilisez l'URL de votre projet au lieu de la mienne). Cet exemple utilise MAMP.
 
     cd /Applications/MAMP/htdocs
     git clone https://github.com/alberto56/dcyclesite.git dcyclesample
@@ -457,12 +457,12 @@ Cela donnera un site web vide. Ajouter du contenu généré facilitera le dével
     drush en devel_generate -y
     drush generate-content 50
 
-S'il n'y a pas de module de déploiement de site, vous pouvez [cloner la base de données](http://blog.dcycle.com/blog/33), mais n'en faites pas une habitude!
+S'il n'y a pas de module de déploiement de site, vous pouvez [cloner la base de données](/fr/blogue/33/using-drush-and-ssh-clone-remote-database/), mais n'en faites pas une habitude!
 
 Étape trois : s'assurer d'avoir un module de déploiement de site
 =======================================================
 
-Pour bien fonctionner avec le déploiement continu, votre site doit avoir une façon uniforme d'être déployé, initialement et de façon incrémentielle. Pour y arriver, je recommande d'utiliser un [module de déploiement de site](http://blog.dcycle.com/blog/44).
+Pour bien fonctionner avec le déploiement continu, votre site doit avoir une façon uniforme d'être déployé, initialement et de façon incrémentielle. Pour y arriver, je recommande d'utiliser un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/).
 
 Créez-en un pour votre site (il en existe déjà un pour le code du site web Dcycle, si vous l'utilisez), et assurez-vous que le fichier `.install` contient tout ce qu'il faut pour déployer votre site. Pour m'assurer que le déploiement initial et le déploiement incrémentiel mènent au même état, j'appelle simplement tous mes hooks `update` à partir de mon hook `install`, et cela a bien fonctionné pour moi. Votre fichier `.install` pourrait ressembler à ceci :
 
@@ -687,7 +687,7 @@ Jenkins est un des logiciels les plus faciles que j'aie jamais installés. Vous 
 Une fois cela fait, configurez Jenkins :
 
  * Assurez-vous que l'utilisateur `jenkins` de votre serveur Jenkins a une paire de clés SSH, et qu'il a un accès par clés SSH publique et privée au dépôt git et au serveur de production. Notez que cela permettra à quiconque a accès à votre serveur Jenkins d'accéder à votre serveur de production et à votre dépôt git; appliquez donc les pratiques exemplaires de sécurité à votre serveur Jenkins!
- * Dans la page de gestion des plugiciels de Jenkins, installez [le plugiciel Git](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin) et le [plugiciel post-build task](http://wiki.hudson-ci.org/display/HUDSON/Post+build+task), qui permet d'ajouter un deuxième script si le premier réussit.
+ * Dans la page de gestion des plugiciels de Jenkins, installez [le plugiciel Git](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin) et le plugiciel post-build task (le lien n'est plus disponible), qui permet d'ajouter un deuxième script si le premier réussit.
 
 Créez maintenant une seule tâche avec les attributs suivants :
 

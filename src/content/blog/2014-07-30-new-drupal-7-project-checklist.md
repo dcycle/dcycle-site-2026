@@ -25,7 +25,7 @@ Questions to ask of a client at the project launch
  * Do you need SSL support?
  * What is your hosting arrangement?
  * Do you have a contact form?
- * What is your anti-spam method? Note that [CAPTCHA is no longer useful](http://www.popsci.com/article/technology/rip-captcha?src=SOC&dom=fb); I like [Mollom](https://mollom.com), but it's giving me more and more false positives with time. [Honeypot](https://www.drupal.org/project/honeypot) has given me good results as well.
+ * What is your anti-spam method? Note that [CAPTCHA is no longer useful](http://www.popsci.com/article/technology/rip-captcha?src=SOC&dom=fb); I like Mollom (no longer available), but it's giving me more and more false positives with time. [Honeypot](https://www.drupal.org/project/honeypot) has given me good results as well.
  * Is WYSIWYG required? I strongly suggest [using Markdown instead](http://readwrite.com/2012/04/17/why-you-need-to-learn-markdown).
  * Confirm that all emails are sent in plain text, not HTML. If you're sending out HTML mail, [do it right](http://www.aweber.com/blog/email-marketing/plain-text-vs-html-email-2014.htm).
  * Do you need an on-site search utility? If so, some thought, and resources, need to go into it or it will be frustrating.
@@ -38,15 +38,15 @@ Questions to ask of a client at the project launch
 
 Here is what should get done in the first Agile sprint, aka Sprint Zero:
 
- * If you are using [continuous integration](http://blog.dcycle.com/blog/46/continuous-deployment-drupal-style), a Jenkins job for tracking the master branch: this job should fail if any test fails on the codebase, or if quality metrics ([code review](https://www.drupal.org/project/coder), for example, or [pdepend](http://pdepend.org) metrics) reach predefined thresholds.
- * A Jenkins job for pushing to dev. This is triggered by the first job if tests pass. It pushed the new code to the dev environment, and updates the dev environment's database. [The database is never cloned](http://blog.dcycle.com/blog/48/do-not-clone-database); rather, a [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module) is used.
+ * If you are using [continuous integration](/en/blog/46/continuous-deployment-drupal-style/), a Jenkins job for tracking the master branch: this job should fail if any test fails on the codebase, or if quality metrics ([code review](https://www.drupal.org/project/coder), for example, or [pdepend](http://pdepend.org) metrics) reach predefined thresholds.
+ * A Jenkins job for pushing to dev. This is triggered by the first job if tests pass. It pushed the new code to the dev environment, and updates the dev environment's database. [The database is never cloned](/en/blog/48/do-not-clone-database/); rather, a [site deployment module](/en/blog/44/what-site-deployment-module/) is used.
  * An issue queue is set up and the client is given access to it, and training on how to use it.
  * A wiki is set up.
  * A dev environment is set up. This is where the code gets pushed automatically if all tests pass.
  * A prod environment is set up. This environment is normally updated manually after each end of sprint demo.
  * A git repo is set up with a basic Drupal site.
  * A custom module is set up in `sites/*/modules/custom`: this is where custom function go.
- * A [site deployment module](http://blog.dcycle.com/blog/44/what-site-deployment-module) in `sites/all/modules/custom`. All deployment-related code and dependencies go here. A [`.test`](http://blog.dcycle.com/blog/30/basic-test) file and an [`.install`](http://blog.dcycle.com/blog/65/basic-install-file-deployment-module) should be included.
+ * A [site deployment module](/en/blog/44/what-site-deployment-module/) in `sites/all/modules/custom`. All deployment-related code and dependencies go here. A [`.test`](/en/blog/30/basic-test/) file and an [`.install`](/en/blog/65/basic-install-file-deployment-module/) should be included.
  * A site development module is set up in `sites/*/modules/custom`, which is meant to contain all modules required or useful for development, as dependencies.
  * A custom theme is created.
  * An initial feature is created in `sites/*/modules/features`. This is where all your features will be added.
@@ -114,7 +114,7 @@ Launch checklist
  * Views should be cached.
  * System messages are properly themed.
  * Prevent very simple passwords.
- * [Using syslog instead of dblog](http://linuxdev.dk/blog/sending-drupal-log-enteries-syslog) on prod
+ * Using syslog instead of dblog (link no longer available) on prod
 
 In conclusion
 -------------
@@ -134,7 +134,7 @@ Questions à poser à un client au lancement du projet
  * Avez-vous besoin de la prise en charge de SSL?
  * Quelle est votre solution d'hébergement?
  * Avez-vous un formulaire de contact?
- * Quelle est votre méthode antipourriel? Notez que [CAPTCHA n'est plus utile](http://www.popsci.com/article/technology/rip-captcha?src=SOC&dom=fb); j'aime [Mollom](https://mollom.com), mais il me donne de plus en plus de faux positifs avec le temps. [Honeypot](https://www.drupal.org/project/honeypot) m'a aussi donné de bons résultats.
+ * Quelle est votre méthode antipourriel? Notez que [CAPTCHA n'est plus utile](http://www.popsci.com/article/technology/rip-captcha?src=SOC&dom=fb); j'aime Mollom (n'est plus disponible), mais il me donne de plus en plus de faux positifs avec le temps. [Honeypot](https://www.drupal.org/project/honeypot) m'a aussi donné de bons résultats.
  * Un éditeur WYSIWYG est-il requis? Je suggère fortement d'[utiliser plutôt Markdown](http://readwrite.com/2012/04/17/why-you-need-to-learn-markdown).
  * Confirmez que tous les courriels sont envoyés en texte brut, pas en HTML. Si vous envoyez des courriels HTML, [faites-le bien](http://www.aweber.com/blog/email-marketing/plain-text-vs-html-email-2014.htm).
  * Avez-vous besoin d'un outil de recherche sur le site? Si oui, il faut y consacrer de la réflexion et des ressources, sinon ce sera frustrant.
@@ -147,15 +147,15 @@ Questions à poser à un client au lancement du projet
 
 Voici ce qui devrait être fait dans le premier sprint Agile, ou sprint zéro :
 
- * Si vous utilisez l'[intégration continue](http://blog.dcycle.com/blog/46/continuous-deployment-drupal-style), une tâche Jenkins pour suivre la branche master : cette tâche devrait échouer si un test échoue dans le code, ou si des mesures de qualité (celles de [code review](https://www.drupal.org/project/coder), par exemple, ou de [pdepend](http://pdepend.org)) atteignent des seuils prédéfinis.
- * Une tâche Jenkins pour pousser vers le développement. Elle est déclenchée par la première si les tests réussissent. Elle pousse le nouveau code vers l'environnement de développement, et met à jour la base de données de celui-ci. [La base de données n'est jamais clonée](http://blog.dcycle.com/blog/48/do-not-clone-database); on utilise plutôt un [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module).
+ * Si vous utilisez l'[intégration continue](/fr/blogue/46/continuous-deployment-drupal-style/), une tâche Jenkins pour suivre la branche master : cette tâche devrait échouer si un test échoue dans le code, ou si des mesures de qualité (celles de [code review](https://www.drupal.org/project/coder), par exemple, ou de [pdepend](http://pdepend.org)) atteignent des seuils prédéfinis.
+ * Une tâche Jenkins pour pousser vers le développement. Elle est déclenchée par la première si les tests réussissent. Elle pousse le nouveau code vers l'environnement de développement, et met à jour la base de données de celui-ci. [La base de données n'est jamais clonée](/fr/blogue/48/do-not-clone-database/); on utilise plutôt un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/).
  * Une file de billets est mise en place, et le client y reçoit un accès ainsi qu'une formation sur son utilisation.
  * Un wiki est mis en place.
  * Un environnement de développement est mis en place. C'est là que le code est poussé automatiquement si tous les tests réussissent.
  * Un environnement de production est mis en place. Cet environnement est normalement mis à jour manuellement après chaque démonstration de fin de sprint.
  * Un dépôt git est mis en place avec un site Drupal de base.
  * Un module sur mesure est mis en place dans `sites/*/modules/custom` : c'est là que vont les fonctions sur mesure.
- * Un [module de déploiement de site](http://blog.dcycle.com/blog/44/what-site-deployment-module) dans `sites/all/modules/custom`. Tout le code et toutes les dépendances liés au déploiement vont ici. Un fichier [`.test`](http://blog.dcycle.com/blog/30/basic-test) et un [`.install`](http://blog.dcycle.com/blog/65/basic-install-file-deployment-module) devraient être inclus.
+ * Un [module de déploiement de site](/fr/blogue/44/what-site-deployment-module/) dans `sites/all/modules/custom`. Tout le code et toutes les dépendances liés au déploiement vont ici. Un fichier [`.test`](/fr/blogue/30/basic-test/) et un [`.install`](/fr/blogue/65/basic-install-file-deployment-module/) devraient être inclus.
  * Un module de développement du site est mis en place dans `sites/*/modules/custom`; il est destiné à contenir, comme dépendances, tous les modules requis ou utiles pour le développement.
  * Un thème sur mesure est créé.
  * Une feature initiale est créée dans `sites/*/modules/features`. C'est là que toutes vos features seront ajoutées.
@@ -223,7 +223,7 @@ Liste de vérification pour le lancement
  * Les vues devraient être mises en cache.
  * Les messages du système sont bien stylisés.
  * Empêcher les mots de passe très simples.
- * [Utiliser syslog au lieu de dblog](http://linuxdev.dk/blog/sending-drupal-log-enteries-syslog) en production
+ * Utiliser syslog au lieu de dblog (le lien n'est plus disponible) en production
 
 En conclusion
 -------------

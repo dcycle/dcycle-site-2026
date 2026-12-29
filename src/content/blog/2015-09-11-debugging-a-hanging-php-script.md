@@ -75,7 +75,7 @@ Now visit `http://example.local/test.php`, and it will hang.
 
 To figure out why it's hanging, on another page go to `http://example.local/webgrind`, and click "Update" periodically. A list of costly functions (in this case `whatever()` and `sleep()`) will be shown.
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/screen_shot_2015-09-11_at_1.09.25_pm.png" />
+<img src="/assets/img/2015-09-11-debugging-a-hanging-php-script/screen_shot_2015-09-11_at_1.09.25_pm.png" />
 
 <!-- lang: fr -->
 
@@ -140,4 +140,4 @@ Visitez maintenant `http://example.local/test.php`, qui figera.
 
 Pour comprendre pourquoi, allez dans une autre page à `http://example.local/webgrind`, et cliquez périodiquement sur « Update ». Une liste de fonctions coûteuses (dans ce cas `whatever()` et `sleep()`) s'affichera.
 
-<img src="http://blog.dcycle.com/sites/blog.dcycle.com/files/screen_shot_2015-09-11_at_1.09.25_pm.png" />
+<img src="/assets/img/2015-09-11-debugging-a-hanging-php-script/screen_shot_2015-09-11_at_1.09.25_pm.png" />

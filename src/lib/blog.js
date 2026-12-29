@@ -17,7 +17,10 @@ export const postTitle = (post, lang) =>
 // The date is the one in the front matter or, failing that, in the file name.
 export const postDate = (post) => post.data.date ?? new Date(post.id.slice(0, 10))
 
-// Every post, the most recent first.
+// The date of a post's update or, failing that, its date.
+export const lastUpdate = (post) => post.data.updated ?? postDate(post)
+
+// Every post, the most recently written or updated first.
 export async function getPosts() {
   const posts = await getCollection('blog')
   const ids = posts.map((post) => post.data.id)
@@ -26,7 +29,8 @@ export async function getPosts() {
     throw new Error(`Several files in src/content/blog have the id "${duplicate}".`)
   }
   return posts.sort(
-    (a, b) => postDate(b) - postDate(a) || b.id.localeCompare(a.id)
+    (a, b) =>
+      lastUpdate(b) - lastUpdate(a) || postDate(b) - postDate(a) || b.id.localeCompare(a.id)
   )
 }
 

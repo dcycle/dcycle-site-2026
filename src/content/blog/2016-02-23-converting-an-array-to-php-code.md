@@ -22,7 +22,7 @@ In Drupal, we sometimes need to mock some legacy code which calls functions whic
 
 This will give you some actual php code which you can use to simulate what call_to_my_legacy_function_which_should_be_mocked() would return.
 
-The above code is taken from [Convert JSON data to valid PHP code on NABITO.NET](http://www.nabito.net/convert-json-data-to-valid-php-code/).
+The above code is taken from Convert JSON data to valid PHP code on NABITO.NET (no longer available).
 
 <!-- lang: fr -->
 
@@ -34,4 +34,4 @@ Dans Drupal, nous devons parfois simuler du code ancien qui appelle des fonction
 
 Cela vous donnera du vrai code php que vous pouvez utiliser pour simuler ce que retournerait call_to_my_legacy_function_which_should_be_mocked().
 
-Le code ci-dessus est tiré de [Convert JSON data to valid PHP code sur NABITO.NET](http://www.nabito.net/convert-json-data-to-valid-php-code/).
+Le code ci-dessus est tiré de Convert JSON data to valid PHP code sur NABITO.NET (n'est plus disponible).

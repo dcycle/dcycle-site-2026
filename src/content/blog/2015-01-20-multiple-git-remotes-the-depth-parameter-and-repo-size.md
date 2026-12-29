@@ -15,7 +15,7 @@ redirect_from:
 
 <!-- lang: en -->
 
-When building a Drupal 7 site, one oft-used technique is to keep the entire Drupal root under git (for Drupal 8 sites, I favor [having the Drupal root one level up](http://blog.dcycle.com/blog/68)).
+When building a Drupal 7 site, one oft-used technique is to keep the entire Drupal root under git (for Drupal 8 sites, I favor [having the Drupal root one level up](/en/blog/68/approach-code-driven-development-drupal-8/)).
 
 Starting a new project can be done by downloading an unversioned copy of D7, and initializing a git repo, like this:
 
@@ -69,7 +69,7 @@ Adding the `--depth` parameter here reduces the initial size of your repo to 18M
 
 <!-- lang: fr -->
 
-Lorsqu'on construit un site Drupal 7, une technique souvent utilisée consiste à garder toute la racine de Drupal sous git (pour les sites Drupal 8, je préfère [avoir la racine de Drupal un niveau plus haut](http://blog.dcycle.com/blog/68)).
+Lorsqu'on construit un site Drupal 7, une technique souvent utilisée consiste à garder toute la racine de Drupal sous git (pour les sites Drupal 8, je préfère [avoir la racine de Drupal un niveau plus haut](/fr/blogue/68/approach-code-driven-development-drupal-8/)).
 
 On peut commencer un nouveau projet en téléchargeant une copie non versionnée de D7 et en initialisant un dépôt git, comme ceci :
 

@@ -1,5 +1,6 @@
 ---
-import { withBase, t } from '../site.config.js'
+import { withBase } from '../site.config.js'
+import { t } from '../lib/translate.js'
 import Layout from '../layouts/Default.astro'
 import Navbar from '../components/Navbar.astro'
 import NavbarClone from '../components/NavbarClone.astro'
@@ -35,8 +36,8 @@ const {
           <div class="columns is-vcentered">
             <!-- Landing page Title -->
             <div class="column is-5 landing-caption">
-              <h1 class="title is-1 is-light is-semibold is-spaced main-title">{t.tagline[lang]}</h1>
-              <h2 class="subtitle is-5 is-light is-thin">{t.subtitle[lang]}</h2>
+              <h1 class="title is-1 is-light is-semibold is-spaced main-title">{t('tagline', lang)}</h1>
+              <h2 class="subtitle is-5 is-light is-thin">{t('subtitle', lang)}</h2>
               <!-- CTA -->
               <p class="buttons">
                 <a href="#start" class="button k-button k-primary raised has-gradient is-fat is-bold">

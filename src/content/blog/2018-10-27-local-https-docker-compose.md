@@ -39,7 +39,7 @@ I often see questions related to setting up Let's Encrypt for local development.
 
 For local development, the Let's Encrypt folks suggest using [trusted, self-signed certificates instead](https://letsencrypt.org/docs/certificates-for-localhost/), which is what we are doing in our script.
 
-(If you are interested in setting up Let's Encrypt for a publicly-available domain, this article is not for you. You might be interested, instead, in [Letsencrypt HTTPS for Drupal on Docker](https://blog.dcycle.com/blog/170a6078/letsencrypt-drupal-docker/) and [Deploying Letsencrypt with Docker-Compose](http://blog.dcycle.com/blog/7f3ea9e1/letsencrypt-docker-compose/).)
+(If you are interested in setting up Let's Encrypt for a publicly-available domain, this article is not for you. You might be interested, instead, in [Letsencrypt HTTPS for Drupal on Docker](/en/blog/170a6078/letsencrypt-drupal-docker/) and [Deploying Letsencrypt with Docker-Compose](/en/blog/7f3ea9e1/letsencrypt-docker-compose/).)
 
 Make sure your project works _without_ https first
 -----
@@ -74,7 +74,7 @@ That is why your individual projects should not directly use ports 80 and/or 443
 Adding an Nginx proxy container in front of your project's container
 -----
 
-An oft-seen approach to making your project available locally via HTTPS is to fiddle with [your Dockerfile](https://github.com/dcycle/starterkit-drupal8site/blob/master/Dockerfile), installing openssl, setting up the certificate there; and rebuilding your container. This can work, but I would argue that it has significant drawbacks:
+An oft-seen approach to making your project available locally via HTTPS is to fiddle with your Dockerfile (link no longer available), installing openssl, setting up the certificate there; and rebuilding your container. This can work, but I would argue that it has significant drawbacks:
 
 * If you have several projects running on https port 443 locally, you could only develop one at a time because you only have one 443 port on your host machine.
 * You would need to maintain the SSL portion of your code for each of your projects.
@@ -165,7 +165,7 @@ Je vois souvent des questions sur la mise en place de Let's Encrypt pour le dév
 
 Pour le développement local, les gens de Let's Encrypt suggèrent d'utiliser plutôt [des certificats autosignés de confiance](https://letsencrypt.org/docs/certificates-for-localhost/), ce que nous faisons dans notre script.
 
-(Si vous voulez mettre en place Let's Encrypt pour un domaine accessible au public, cet article n'est pas pour vous. Vous pourriez plutôt être intéressé par [HTTPS avec Letsencrypt pour Drupal sur Docker](https://blog.dcycle.com/blog/170a6078/letsencrypt-drupal-docker/) et [Déployer Letsencrypt avec Docker-Compose](http://blog.dcycle.com/blog/7f3ea9e1/letsencrypt-docker-compose/).)
+(Si vous voulez mettre en place Let's Encrypt pour un domaine accessible au public, cet article n'est pas pour vous. Vous pourriez plutôt être intéressé par [HTTPS avec Letsencrypt pour Drupal sur Docker](/fr/blogue/170a6078/letsencrypt-drupal-docker/) et [Déployer Letsencrypt avec Docker-Compose](/fr/blogue/7f3ea9e1/letsencrypt-docker-compose/).)
 
 Assurez-vous d'abord que votre projet fonctionne _sans_ https
 -----
@@ -200,7 +200,7 @@ C'est pourquoi vos projets individuels ne devraient pas utiliser directement les
 Ajouter un conteneur de proxy Nginx devant le conteneur de votre projet
 -----
 
-Une approche fréquente pour rendre votre projet disponible localement par HTTPS est de jouer dans [votre Dockerfile](https://github.com/dcycle/starterkit-drupal8site/blob/master/Dockerfile), d'y installer openssl et d'y configurer le certificat, puis de reconstruire votre conteneur. Cela peut fonctionner, mais j'estime que cette approche a des inconvénients importants :
+Une approche fréquente pour rendre votre projet disponible localement par HTTPS est de jouer dans votre Dockerfile (le lien n'est plus disponible), d'y installer openssl et d'y configurer le certificat, puis de reconstruire votre conteneur. Cela peut fonctionner, mais j'estime que cette approche a des inconvénients importants :
 
 * Si vous avez plusieurs projets qui utilisent localement https sur le port 443, vous ne pourriez en développer qu'un seul à la fois, parce que vous n'avez qu'un seul port 443 sur votre machine hôte.
 * Vous devriez maintenir la partie SSL de votre code pour chacun de vos projets.
