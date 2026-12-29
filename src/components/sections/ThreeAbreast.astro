@@ -1,0 +1,42 @@
+---
+// Three short texts side by side, then a button to play a video.
+import { withBase } from '../../site.config.js'
+
+export const id = 'three_abreast'
+---
+
+<div class="content-wrapper is-medium mt-6">
+  <div class="columns is-vcentered">
+    <!-- Feature -->
+    <div class="column is-4">
+      <div class="feature">
+        <img src={withBase('/img/icons/chained.svg')} alt="" data-aos="fade-up" data-aos-delay="100" data-aos-offset="200" data-aos-easing="ease-out-quart" />
+        <h4 class="title is-6 is-tight is-light">Chaining</h4>
+        <p>Supercharged features to make you happy and lorem ipsum sit dolor amet</p>
+      </div>
+    </div>
+    <!-- Feature -->
+    <div class="column is-4">
+      <div class="feature">
+        <img src={withBase('/img/icons/stacked.svg')} alt="" data-aos="fade-up" data-aos-delay="300" data-aos-offset="200" data-aos-easing="ease-out-quart" />
+        <h4 class="title is-6 is-tight is-light">Stacking</h4>
+        <p>Supercharged features to make you happy and lorem ipsum sit dolor amet</p>
+      </div>
+    </div>
+    <!-- Feature -->
+    <div class="column is-4">
+      <div class="feature">
+        <img src={withBase('/img/icons/compact.svg')} alt="" data-aos="fade-up" data-aos-delay="500" data-aos-offset="200" data-aos-easing="ease-out-quart" />
+        <h4 class="title is-6 is-tight is-light">Managing</h4>
+        <p>Supercharged features to make you happy and lorem ipsum sit dolor amet</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Play video button -->
+  <div class="cta-wrapper has-text-centered">
+    <div class="video-button levitate js-modal-btn" data-video-id="6WG7D47tGb0">
+      <img src={withBase('/img/icons/play.svg')} alt="" />
+    </div>
+  </div>
+</div>

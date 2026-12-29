@@ -1,16 +1,22 @@
 ---
 // A form which sends messages by email with https://formspree.io. It is only
-// displayed if formspree_form_id is set in ./src/site.config.js.
+// displayed if formspree_form_id is set in ./src/site.config.js; "preview" displays
+// it anyway, but then it sends nothing.
+import { z } from 'astro/zod'
 import { formspree_form_id } from '../../site.config.js'
 import { t } from '../../lib/translate.js'
 
 export const id = 'contact_form'
+export const args = z.object({ preview: z.boolean().default(false) })
+export const examples = {
+  preview: true,
+}
 
-const { lang = 'en' } = Astro.props
+const { preview, lang = 'en' } = Astro.props
 ---
 
-{formspree_form_id && (
-  <form class="contact-form" action={`https://formspree.io/f/${formspree_form_id}`} method="POST">
+{(formspree_form_id || preview) && (
+  <form class="contact-form" action={preview ? undefined : `https://formspree.io/f/${formspree_form_id}`} method={preview ? 'dialog' : 'POST'}>
     <p>{t('contactIntro', lang)}</p>
     <label for="name">{t('contactName', lang)}</label>
     <input class="input" type="text" id="name" name="name" autocomplete="name" />

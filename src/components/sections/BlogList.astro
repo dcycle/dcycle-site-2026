@@ -1,25 +1,24 @@
 ---
-import { withBase } from '../../site.config.js'
-import { getPosts, postPath, postTitle } from '../../lib/blog.js'
-import PostDate from '../PostDate.astro'
+import { z } from 'astro/zod'
+import { getPosts } from '../../lib/blog.js'
+import InfiniteScroll from '../InfiniteScroll.astro'
+import Card from '../../views/Card.astro'
 
 export const id = 'blog_list'
+export const args = z.object({ max: z.number().int().positive().optional() })
+export const examples = {
+  max: 3,
+}
 
-const { lang = 'en' } = Astro.props
-const posts = await Promise.all(
-  (await getPosts()).map(async (post) => ({
-    post,
-    title: postTitle(post, lang),
-    path: await postPath(post, lang),
-  }))
-)
+// "max" is optional: only that many posts are listed, the most recent first.
+const { max, lang = 'en' } = Astro.props
+const posts = (await getPosts()).slice(0, max)
 ---
 
-<ul class="blog-list">
-  {posts.map(({ post, title, path }) => (
-    <li>
-      <PostDate post={post} lang={lang} />
-      <a href={withBase(path)}>{title}</a>
-    </li>
-  ))}
-</ul>
+<InfiniteScroll batch={10} lang={lang}>
+  <div class="column is-10 is-offset-1">
+    {posts.map((post) => (
+      <Card content={post} lang={lang}/>
+    ))}
+  </div>
+</InfiniteScroll>

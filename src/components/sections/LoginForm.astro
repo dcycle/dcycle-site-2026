@@ -1,0 +1,33 @@
+---
+// An email address, a password and a button. This is only an example: it logs nobody in.
+export const id = 'login_form'
+---
+
+<div class="columns">
+  <div class="column is-6 is-offset-3">
+    <form class="login-form">
+      <!-- Field -->
+      <div class="control-material is-primary">
+        <input class="material-input" type="email" required />
+        <span class="material-highlight"></span>
+        <span class="bar"></span>
+        <label>Email</label>
+      </div>
+      <!-- Field -->
+      <div class="control-material is-primary">
+        <input class="material-input" type="password" required />
+        <span class="material-highlight"></span>
+        <span class="bar"></span>
+        <label>Password</label>
+      </div>
+
+      <!-- Submit -->
+      <div>
+        <button class="button is-button k-button k-primary raised has-gradient is-bold is-fullwidth">
+          <span class="text">Login</span>
+          <span class="front-gradient"></span>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

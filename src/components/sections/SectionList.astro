@@ -1,0 +1,31 @@
+---
+// All the sections, each with a link to its example in the style guide. The
+// links are to the pages created by ./src/lib/style-guide.js.
+import { withBase } from '../../site.config.js'
+import { getPage } from '../../lib/pages.js'
+
+export const id = 'section_list'
+
+const { lang = 'en' } = Astro.props
+// Imported here and not above, because that file itself imports this one.
+const { allSections } = await import('../../lib/sections.js')
+const sections = allSections.map(({ name, id }) => ({ name: name.replace('.astro', ''), id }))
+const { data } = await getPage('style-guide')
+---
+
+<ul>
+  {sections.map(({ name, id }) => (
+    <li><a href={withBase(`${data.path[lang]}/${name}`)}>{name}</a> <code>{id}</code></li>
+  ))}
+</ul>
+
+<style>
+  code {
+    background: none;
+    color: inherit;
+    opacity: 0.7;
+  }
+  li {
+    color: white;
+  }
+</style>

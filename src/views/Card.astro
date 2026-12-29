@@ -1,0 +1,13 @@
+---
+import CardTemplate from '../viewsTemplates/Card.astro'
+import { ContentFactory } from '../lib/ContentFactory.js'
+
+const { content, lang = 'en' } = Astro.props
+const item = new ContentFactory().get(content)
+const title = item.title(lang)
+const date = item.date(lang)
+const desc = await item.desc(lang)
+const link = await item.link(lang)
+---
+
+<CardTemplate title={title} date={date} desc={desc} link={link}/>

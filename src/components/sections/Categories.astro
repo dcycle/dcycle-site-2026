@@ -1,0 +1,50 @@
+---
+// A list of categories, one of which is active, with its number of posts.
+export const id = 'categories'
+---
+
+<div class="media-wrapper">
+  <div class="columns">
+    <div class="column is-4">
+      <div class="categories-widget">
+        <div class="widget-title">Categories</div>
+
+        <ul class="categories-list">
+          <li>
+            <a href="#">
+              <span>All Posts</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span>Blockchain</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span>Crypto Market</span>
+            </a>
+          </li>
+          <li>
+            <a class="is-active" href="#">
+              <span>Cryptomining</span>
+              <span class="tag">6</span>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span>Featured</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* This class is only for the style of what it contains. */
+  .media-wrapper {
+    background: none;
+  }
+</style>

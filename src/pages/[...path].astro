@@ -1,10 +1,12 @@
 ---
-// Publishes every page defined in ./src/content/pages, every blog post in
+// Publishes every page defined in ./src/content/pages, the examples of sections in
+// the style guide, every blog post in
 // ./src/content/blog, every tutorial page in ./src/content/tutorials, and the redirects from the old blog's addresses.
 import Page from '@components/Page.astro'
 import BlogPost from '@components/BlogPost.astro'
 import TutorialPage from '@components/TutorialPage.astro'
 import { getPageStaticPaths } from '@lib/pages.js'
+import { getStyleGuideStaticPaths } from '@lib/style-guide.js'
 import { getBlogStaticPaths } from '@lib/blog.js'
 import { getTutorialStaticPaths } from '@lib/tutorials.js'
 import { withBase } from '@site.config.js'
@@ -12,6 +14,7 @@ import { withBase } from '@site.config.js'
 export async function getStaticPaths() {
   return [
     ...(await getPageStaticPaths()),
+    ...(await getStyleGuideStaticPaths()),
     ...(await getBlogStaticPaths()),
     ...(await getTutorialStaticPaths()),
   ]

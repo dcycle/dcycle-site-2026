@@ -1,0 +1,87 @@
+---
+// The top of a page such as the home page. Only for the first section of a page: it has the menu
+// and replaces the usual title.
+import { Image } from 'astro:assets'
+import { t } from '../../lib/translate.js'
+import Navbar from '../Navbar.astro'
+import NavbarClone from '../NavbarClone.astro'
+import Starfall from '../Starfall.astro'
+import patent from '../../assets/images/patent-5996743/patent-white-on-transparent.png'
+import randomStuff from '../../assets/images/hand-drawn-random-objects/5120469.png'
+
+export const id = 'hero'
+export const fullWidth = true
+export const isHeader = true
+
+const { page, other = [], lang = 'en' } = Astro.props
+---
+
+<section class="hero is-fullheight is-transparent">
+  <div class="hero-head">
+    <!-- Cloned navbar -->
+    <NavbarClone lang={lang} other={other} pageId={page.data.id} />
+
+    <!-- Static navbar -->
+  <Navbar lang={lang} other={other} pageId={page.data.id} />
+  </div>
+
+  <!-- Animated particles -->
+  <Starfall />
+
+  <!-- Hero Image and Title -->
+  <div class="hero-body">
+    <div class="container">
+      <div class="columns is-vcentered">
+        <!-- Landing page Title -->
+        <div class="column is-5 landing-caption">
+          <h1 class="title is-1 is-light is-semibold is-spaced main-title">{t('tagline', lang)}</h1>
+          <h2 class="subtitle is-5 is-light is-thin">{t('subtitle', lang)}</h2>
+          <!-- CTA -->
+          <p class="buttons">
+            <a href="#start" class="button k-button k-primary raised has-gradient is-fat is-bold">
+              <span class="text">Get Started</span>
+              <span class="front-gradient"></span>
+            </a>
+            <a href="#" class="button k-button k-primary raised has-gradient is-fat is-bold">
+              <span class="text">Learn More</span>
+              <span class="front-gradient"></span>
+            </a>
+          </p>
+        </div>
+        <!-- Hero image -->
+        <div class="column is-7">
+          <div class="my-image-wrapper">
+            <figure class="image">
+              <Image src={patent} alt="" />
+            </figure>
+            <div class="my-image-stuff" style="width: 79px; height: 65px; overflow: hidden;">
+              <Image src={randomStuff} width="300" style="max-width: none; position: absolute; left: -93px; top: -141px;" alt="..." />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Leave room for a line of logos (client_list) at the bottom of the screen. */
+  .hero.is-fullheight {
+    min-height: calc(100vh - 80px);
+  }
+  /* On phones the logos take four lines. */
+  @media (max-width: 768px) {
+    .hero.is-fullheight {
+      min-height: calc(100vh - 320px);
+    }
+  }
+  .my-image-wrapper {
+    position: relative;
+    margin: 0 10rem;
+  }
+  .my-image-stuff {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+</style>

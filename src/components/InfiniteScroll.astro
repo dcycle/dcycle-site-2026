@@ -1,0 +1,109 @@
+---
+// Displays the first items of a list, then more when scrolling down. After a few
+// times there is a button instead, so that the footer can be reached. Put the
+// list, whatever its type, directly inside:
+//
+//   <InfiniteScroll batch={10} lang={lang}>
+//     <ul>{items.map((item) => <li>...</li>)}</ul>
+//   </InfiniteScroll>
+//
+// All items are in the page, and some are hidden: without JavaScript, and for
+// search engines, the list is complete. Give images in the items
+// loading="lazy", so that they are only loaded once displayed.
+//
+// "batch" is the number of items to add each time, and "auto" how many times this
+// happens without the button. "name" is only needed if a page has several such
+// lists.
+import { t } from '../lib/translate.js'
+
+const { batch = 10, auto = 2, name = 'list', lang = 'en' } = Astro.props
+// Hides the items until the script below has started, so that the complete list
+// does not appear for a moment.
+const css = `@media (scripting: enabled) {
+  infinite-scroll[data-batch="${batch}"]:not([data-ready]) > * > :nth-child(n + ${batch + 1}) { display: none; }
+}`
+---
+
+<style is:inline set:html={css}></style>
+<infinite-scroll data-batch={batch} data-auto={auto} data-key={`infinite-scroll:${Astro.url.pathname}:${name}`}>
+  <slot />
+  <div class="has-text-centered" data-more hidden>
+    <button type="button" class="button k-button k-primary raised has-gradient is-fat is-bold">
+      <span class="text">{t('showMore', lang)}</span>
+      <span class="front-gradient"></span>
+    </button>
+  </div>
+</infinite-scroll>
+
+<style is:global>
+  infinite-scroll {
+    display: block;
+  }
+  infinite-scroll [data-not-yet] {
+    display: none !important;
+  }
+</style>
+
+<script>
+  // A custom element also starts when <ViewTransitions /> changes the page
+  // without reloading it.
+  class InfiniteScroll extends HTMLElement {
+    connectedCallback() {
+      this.items = [...(this.firstElementChild?.children ?? [])]
+      this.batch = Number(this.dataset.batch)
+      // Once this many items are displayed, use the button.
+      this.autoLimit = this.batch * (1 + Number(this.dataset.auto))
+      this.button = this.querySelector(':scope > [data-more]')
+      this.button.querySelector('button').onclick = () => this.clicked()
+      // As many as last time, so that "Back" returns to the same place.
+      this.show(Math.max(this.batch, Number(sessionStorage.getItem(this.dataset.key))))
+      this.dataset.ready = ''
+
+      this.end = document.createElement('div')
+      this.append(this.end)
+      // Start a little before the end of the list is visible.
+      this.observer = new IntersectionObserver(
+        ([entry]) => entry.isIntersecting && this.more(),
+        { rootMargin: '0px 0px 600px 0px' }
+      )
+      this.wait()
+    }
+
+    disconnectedCallback() {
+      this.observer?.disconnect()
+      this.end?.remove()
+    }
+
+    show(count) {
+      this.shown = count
+      this.items.forEach((item, i) => item.toggleAttribute('data-not-yet', i >= count))
+    }
+
+    // Wait for the visitor to scroll down or to use the button.
+    wait() {
+      this.observer.unobserve(this.end)
+      const complete = this.shown >= this.items.length
+      const auto = this.shown < this.autoLimit
+      this.button.hidden = complete || auto
+      // Observing again checks whether the end is still visible.
+      if (!complete && auto) this.observer.observe(this.end)
+    }
+
+    clicked() {
+      const first = this.items[this.shown]
+      this.more()
+      // For those who use a keyboard or a screen reader, continue from there.
+      first?.querySelector('a, button')?.focus({ preventScroll: true })
+    }
+
+    more() {
+      this.show(this.shown + this.batch)
+      sessionStorage.setItem(this.dataset.key, this.shown)
+      this.wait()
+    }
+  }
+
+  if (!customElements.get('infinite-scroll')) {
+    customElements.define('infinite-scroll', InfiniteScroll)
+  }
+</script>

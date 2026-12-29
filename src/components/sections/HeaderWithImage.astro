@@ -1,0 +1,75 @@
+---
+// A title and its author, with a picture on the right. Only for the first section of a page: it has the menu
+// and replaces the usual title.
+import { withBase } from '../../site.config.js'
+import Navbar from '../Navbar.astro'
+import NavbarClone from '../NavbarClone.astro'
+
+export const id = 'header_with_image'
+export const fullWidth = true
+export const isHeader = true
+
+const { page, other = [], lang = 'en' } = Astro.props
+---
+
+<div class="media-wrapper">
+  <section class="hero">
+    <div class="hero-head">
+      <!-- Cloned navbar -->
+      <NavbarClone lang={lang} other={other} pageId={page.data.id} />
+
+      <!-- Static navbar -->
+      <Navbar lang={lang} other={other} pageId={page.data.id} />
+    </div>
+
+    <!-- Hero Image and Title -->
+    <div class="hero-body">
+      <div class="container">
+        <div class="columns is-vcentered">
+          <!-- Landing page Title -->
+          <div class="column is-5 is-offset-1 post-caption">
+            <div class="divider"></div>
+            <h1 class="title is-2 is-light is-semibold is-spaced main-title">What is Cryptomining ?</h1>
+
+            <div class="author-block">
+              <div class="image is-32x32">
+                <img src={withBase('/img/team/sandra.jpg')} alt="" />
+              </div>
+              <div class="author-name">
+                <span>by Sandra Bernard</span>
+                <span><small>in</small> Cryptomining<small>, March 28th</small> </span>
+              </div>
+            </div>
+          </div>
+          <!-- Hero image -->
+          <div class="column is-5">
+            <figure class="image">
+              <img class="blog-featured" src={withBase('/img/media/post3.svg')} alt="" />
+
+              <a
+                x-data="initLike()"
+                @click="likeAction()"
+                href="javascript:void(0);"
+                class="like-button"
+                :class=`{
+                    'is-active gelatine': isLiked,
+                    '': !isLiked
+                }`
+              >
+                <span><iconify-icon class="iconify" icon="lucide:heart"></iconify-icon></span>
+                <span class="like-overlay"></span>
+              </a>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<style>
+  /* This class is only for the style of what it contains. */
+  .media-wrapper {
+    background: none;
+  }
+</style>

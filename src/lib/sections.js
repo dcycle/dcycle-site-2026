@@ -6,11 +6,15 @@
 // Pages in ./src/content/pages can then use "- structure: my_section". Anything
 // else set there is passed to the section, along with "lang", "current" (the
 // title of the page) and "page" (the page itself). A section can also export "args", a zod schema, to have
-// what the page sets checked; see IntroText.astro for an example.
+// what the page sets checked, and "examples", the arguments used to display it in the
+// style guide; see IntroText.astro. A
+// section which exports "isHeader" as true, such as "hero", replaces the usual
+// title if it is the first of a page. On these pages, a section which exports
+// "fullWidth" as true is not limited to the width of the text.
 const files = import.meta.glob('../components/sections/*.astro', { eager: true })
 
 const sections = {}
-for (const [file, { id, args, default: Section }] of Object.entries(files)) {
+for (const [file, { id, args, examples = {}, fullWidth = false, isHeader = false, default: Section }] of Object.entries(files)) {
   const name = file.split('/').pop()
   if (!id) {
     throw new Error(`src/components/sections/${name} needs a line such as: export const id = 'my_section'`)
@@ -18,24 +22,27 @@ for (const [file, { id, args, default: Section }] of Object.entries(files)) {
   if (sections[id]) {
     throw new Error(`Both ${sections[id].name} and ${name} in src/components/sections have the id "${id}".`)
   }
-  sections[id] = { name, args, Section }
+  sections[id] = { id, name, args, examples, fullWidth, isHeader, Section }
 }
+
+export const allSections = Object.values(sections)
 
 // The sections of a page, each with its component and its arguments.
 export function getSections(page) {
   return page.data.sections.map(({ structure, ...args }) => {
-    const where = `src/content/pages/${page.id}`
+    const where = page.file ?? `src/content/pages/${page.id}`
     const section = sections[structure]
     if (!section) {
       const known = Object.keys(sections).sort().join(', ')
       throw new Error(`${where} uses the section "${structure}", but no file in src/components/sections has that id. Known ids: ${known}.`)
     }
-    if (!section.args) return { Section: section.Section, args }
+    const { Section, fullWidth, isHeader } = section
+    if (!section.args) return { Section, fullWidth, isHeader, args }
     const result = section.args.safeParse(args)
     if (!result.success) {
       const problems = result.error.issues.map(({ path, message }) => `${path.join('.')}: ${message}`).join('; ')
       throw new Error(`${where} has a problem in its section "${structure}": ${problems}`)
     }
-    return { Section: section.Section, args: result.data }
+    return { Section, fullWidth, isHeader, args: result.data }
   })
 }

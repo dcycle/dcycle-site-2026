@@ -23,9 +23,29 @@
     "en": "updated",
     "fr": "mis à jour le"
   },
+  "originallyPublished": {
+    "en": "Originally published {date} -- ",
+    "fr": "Publié à l'origine le {date} -- "
+  },
   "outOfDate": {
     "en": "This post is more than {age} old and may be out of date.",
     "fr": "Cet article est vieux de plus de {age} et pourrait ne pas être à jour."
+  },
+  "showMore": {
+    "en": "Show more",
+    "fr": "Afficher plus"
+  },
+  "notFoundTitle": {
+    "en": "Page not found",
+    "fr": "Page introuvable"
+  },
+  "notFoundText": {
+    "en": "This page does not exist, or has moved.",
+    "fr": "Cette page n'existe pas ou a été déplacée."
+  },
+  "notFoundLink": {
+    "en": "Go to the home page",
+    "fr": "Aller à la page d'accueil"
   },
   "previousPage": {
     "en": "Previous page:",
