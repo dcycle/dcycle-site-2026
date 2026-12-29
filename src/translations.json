@@ -35,6 +35,18 @@
     "en": "Show more",
     "fr": "Afficher plus"
   },
+  "notFoundTitle": {
+    "en": "Page not found",
+    "fr": "Page introuvable"
+  },
+  "notFoundText": {
+    "en": "This page does not exist, or has moved.",
+    "fr": "Cette page n'existe pas ou a été déplacée."
+  },
+  "notFoundLink": {
+    "en": "Go to the home page",
+    "fr": "Aller à la page d'accueil"
+  },
   "previousPage": {
     "en": "Previous page:",
     "fr": "Page précédente :"

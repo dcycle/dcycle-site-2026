@@ -1,0 +1,68 @@
+---
+// The time left before a date, with a progress bar and a button. The date is in
+// ./src/js/libs/components/countdown/countdown.js. Use it only once per page.
+export const id = 'countdown'
+---
+
+<div class="columns">
+  <div class="column is-6 is-offset-3 ico-countdown">
+    <div x-data="initCountdown()" x-init="setupCountdown()" class="ico-card animated preFadeInUp fadeInUp">
+      <!-- Countdown -->
+      <ul id="countdown" class="is-ico">
+        <li id="days">
+          <div id="days-count" class="timer-number">00</div>
+          <div class="label">Days</div>
+        </li>
+        <li id="hours">
+          <div id="hours-count" class="timer-number">00</div>
+          <div class="label">Hours</div>
+        </li>
+        <li id="minutes">
+          <div id="minutes-count" class="timer-number">00</div>
+          <div class="label">Minutes</div>
+        </li>
+        <li id="seconds">
+          <div id="seconds-count" class="timer-number">00</div>
+          <div class="label">Seconds</div>
+        </li>
+      </ul>
+      <!-- Progress bar -->
+      <div class="progress-block">
+        <!-- Tags -->
+        <div class="progress-tags">
+          <div>Presale</div>
+          <div>Soft Cap</div>
+          <div>Bonus</div>
+        </div>
+        <progress class="progress ico-progress" value="65" max="100">65%</progress>
+      </div>
+
+      <!-- Button -->
+      <div class="button-block">
+        <a href="#" class="button k-button k-secondary raised has-gradient is-bold is-fullwidth rounded">
+          <span class="text">Register for ICO</span>
+          <span class="front-gradient"></span>
+        </a>
+      </div>
+
+      <!-- Icons -->
+      <div class="icon-block">
+        <i><iconify-icon class="iconify" icon="cryptocurrency:btc"></iconify-icon></i>
+        <i><iconify-icon class="iconify" icon="cryptocurrency:eth"></iconify-icon></i>
+        <i><iconify-icon class="iconify" icon="cryptocurrency:ltc"></iconify-icon></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* The page already has space on both sides. */
+  @media screen and (max-width: 768px) {
+    .ico-countdown .ico-card {
+      padding: 20px 5px;
+    }
+    .ico-countdown .ico-card .progress-block .progress-tags {
+      padding: 20px 10px;
+    }
+  }
+</style>

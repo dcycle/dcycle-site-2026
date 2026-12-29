@@ -1,0 +1,129 @@
+---
+// A login form, a countdown and a few logos. The form is only an example: it logs
+// nobody in. Only for the first section of a page:
+// it has the menu and replaces the usual title. Do not use it on the same page as countdown.
+import { withBase } from '../../site.config.js'
+import Navbar from '../Navbar.astro'
+import NavbarClone from '../NavbarClone.astro'
+
+export const id = 'header_with_login'
+export const fullWidth = true
+export const isHeader = true
+
+const { page, other = [], lang = 'en' } = Astro.props
+---
+
+<section class="hero is-fullheight has-big-dark-gradient">
+  <div class="hero-head">
+    <!-- Cloned navbar -->
+    <NavbarClone lang={lang} other={other} pageId={page.data.id} />
+
+    <!-- Static navbar -->
+    <Navbar lang={lang} other={other} pageId={page.data.id} />
+  </div>
+
+  <!-- Hero Image and Title -->
+  <div class="hero-body">
+    <div class="container">
+      <div class="columns is-vcentered">
+        <!-- Landing page Title -->
+        <div class="column is-5 landing-caption">
+          <h1 class="title is-3 is-light is-semibold is-spaced main-title has-text-centered">Login to ICO</h1>
+          <form class="login-form">
+            <!-- Field -->
+            <div class="control-material is-primary">
+              <input class="material-input" type="email" required />
+              <span class="material-highlight"></span>
+              <span class="bar"></span>
+              <label>Email</label>
+            </div>
+            <!-- Field -->
+            <div class="control-material is-primary">
+              <input class="material-input" type="password" required />
+              <span class="material-highlight"></span>
+              <span class="bar"></span>
+              <label>Password</label>
+            </div>
+
+            <!-- Submit -->
+            <div>
+              <button class="button is-button k-button k-primary raised has-gradient is-bold is-fullwidth">
+                <span class="text">Login</span>
+                <span class="front-gradient"></span>
+              </button>
+            </div>
+          </form>
+        </div>
+        <!-- Hero image -->
+        <div class="column is-5 is-offset-1 ico-countdown">
+          <div x-data="initCountdown()" x-init="setupCountdown()" class="ico-card animated preFadeInUp fadeInUp">
+            <!-- Countdown -->
+            <ul id="countdown" class="is-ico">
+              <li id="days">
+                <div id="days-count" class="timer-number">00</div>
+                <div class="label">Days</div>
+              </li>
+              <li id="hours">
+                <div id="hours-count" class="timer-number">00</div>
+                <div class="label">Hours</div>
+              </li>
+              <li id="minutes">
+                <div id="minutes-count" class="timer-number">00</div>
+                <div class="label">Minutes</div>
+              </li>
+              <li id="seconds">
+                <div id="seconds-count" class="timer-number">00</div>
+                <div class="label">Seconds</div>
+              </li>
+            </ul>
+            <!-- Progress bar -->
+            <div class="progress-block">
+              <!-- Tags -->
+              <div class="progress-tags">
+                <div>Presale</div>
+                <div>Soft Cap</div>
+                <div>Bonus</div>
+              </div>
+              <progress class="progress ico-progress" value="65" max="100">65%</progress>
+            </div>
+
+            <!-- Button -->
+            <div class="button-block">
+              <a href="#" class="button k-button k-secondary raised has-gradient is-bold is-fullwidth rounded">
+                <span class="text">Register for ICO</span>
+                <span class="front-gradient"></span>
+              </a>
+            </div>
+
+            <!-- Icons -->
+            <div class="icon-block">
+              <i><iconify-icon class="iconify" icon="cryptocurrency:btc"></iconify-icon></i>
+              <i><iconify-icon class="iconify" icon="cryptocurrency:eth"></iconify-icon></i>
+              <i><iconify-icon class="iconify" icon="cryptocurrency:ltc"></iconify-icon></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero footer -->
+  <div class="hero-foot">
+    <div class="container">
+      <div class="tabs is-centered">
+        <!-- Client / partner list -->
+        <ul>
+          <li>
+            <a><img class="hero-logo" src={withBase('/img/clients/cryptomarket.svg')} alt="" /> </a>
+          </li>
+          <li>
+            <a><img class="hero-logo" src={withBase('/img/clients/bitit.svg')} alt="" /> </a>
+          </li>
+          <li>
+            <a><img class="hero-logo" src={withBase('/img/clients/coin.svg')} alt="" /> </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

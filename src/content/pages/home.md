@@ -1,11 +1,11 @@
 ---
-id: home-beta
+id: home
 title:
   en: Home
   fr: Accueil
 path:
-  fr: /fr-beta/
-  en: /en-beta/
+  fr: /fr/
+  en: /
 sections:
 - structure: hero
 - structure: client_list
@@ -31,5 +31,5 @@ sections:
 - structure: link
   to: blog
 - structure: client_list
-- structure: contact_form
+- structure: get_in_touch
 ---

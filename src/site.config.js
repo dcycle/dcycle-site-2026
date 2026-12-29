@@ -43,12 +43,12 @@ export const topMenu = [
 export const smallMenu = [
   {
     fr: {
-      name: 'Composantes',
-      path: '/no-robots/fr/composantes'
+      name: 'Guide de style',
+      path: '/no-robots/fr/guide-de-style/sections'
     },
     en: {
-      name: 'Components',
-      path: '/no-robots/en/components'
+      name: 'Style guide',
+      path: '/no-robots/en/style-guide/sections'
     },
   },
 ];

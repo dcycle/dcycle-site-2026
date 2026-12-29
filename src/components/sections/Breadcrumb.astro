@@ -6,6 +6,9 @@ import { t } from '../../lib/translate.js'
 
 export const id = 'breadcrumb'
 export const args = z.object({ ids: z.array(z.string()) })
+export const examples = {
+  ids: ['home', 'home', 'home'],
+}
 
 // "ids" are the parent pages, in order. "parent" is an optional last parent
 // which is not a page, with its title and path. "current" is the title of the page

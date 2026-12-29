@@ -1,0 +1,52 @@
+---
+// A large title and a subtitle, with an illustration on the right. Only for the first section of a page:
+// it has the menu and replaces the usual title.
+import { withBase } from '../../site.config.js'
+import Navbar from '../Navbar.astro'
+import NavbarClone from '../NavbarClone.astro'
+
+export const id = 'header_with_illustration'
+export const fullWidth = true
+export const isHeader = true
+
+const { page, other = [], lang = 'en' } = Astro.props
+---
+
+<div class="media-wrapper">
+  <section class="hero">
+    <div class="hero-head">
+      <!-- Cloned navbar -->
+      <NavbarClone lang={lang} other={other} pageId={page.data.id} />
+
+      <!-- Static navbar -->
+      <Navbar lang={lang} other={other} pageId={page.data.id} />
+    </div>
+
+    <!-- Hero Image and Title -->
+    <div class="hero-body">
+      <div class="container">
+        <div class="columns is-vcentered">
+          <!-- Landing page Title -->
+          <div class="column is-5 is-offset-1 landing-caption">
+            <div class="divider"></div>
+            <h1 class="title is-1 is-light is-semibold is-spaced main-title">News & Media</h1>
+            <h2 class="subtitle is-6 is-light is-thin">Cryptocurrency brought to the next level. Join our ICO for supercharged rates.</h2>
+          </div>
+          <!-- Hero image -->
+          <div class="column is-6">
+            <figure class="image">
+              <img src={withBase('/img/illustrations/media.svg')} alt="" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<style>
+  /* This class is only for the style of what it contains. */
+  .media-wrapper {
+    background: none;
+  }
+</style>

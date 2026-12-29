@@ -1,0 +1,48 @@
+---
+// A short list of posts, each with a picture and its author.
+import { withBase } from '../../site.config.js'
+
+export const id = 'recent_posts'
+---
+
+<div class="media-wrapper">
+  <div class="columns">
+    <div class="column is-4">
+      <div class="posts-widget">
+        <div class="widget-title">Recent posts</div>
+        <div class="recent-posts">
+          <div class="recent-post">
+            <img src={withBase('/img/team/glenn.jpg')} alt="" />
+            <div class="meta">
+              <a href="#">Featured on Coinative</a>
+              <span>by Glenn Dunward</span>
+            </div>
+          </div>
+
+          <div class="recent-post">
+            <img src={withBase('/img/team/john.jpg')} alt="" />
+            <div class="meta">
+              <a href="#">Blockchain for Dummies</a>
+              <span>by John Cambell</span>
+            </div>
+          </div>
+
+          <div class="recent-post">
+            <img src={withBase('/img/team/joshua.jpg')} alt="" />
+            <div class="meta">
+              <a href="#">The Krypton chain algorythm</a>
+              <span>by Joshua Stevens</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* This class is only for the style of what it contains. */
+  .media-wrapper {
+    background: none;
+  }
+</style>

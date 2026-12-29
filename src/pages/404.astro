@@ -1,1 +1,42 @@
-404
+---
+// Displayed for addresses which do not exist. It is the same page for the entire
+// site, so it is in both languages. Its texts are in ./src/translations.json.
+import Layout from '@layouts/Default.astro'
+import Navbar from '@components/Navbar.astro'
+import NavbarClone from '@components/NavbarClone.astro'
+import { t } from '@lib/translate.js'
+import { withBase } from '@site.config.js'
+
+const homes = { en: '/', fr: '/fr/' }
+const other = [{ lang: 'fr', path: homes.fr }]
+---
+
+<Layout title="404" lang="en" other={other}>
+  <div class="media-wrapper">
+    <section class="hero">
+      <div class="hero-head">
+        <NavbarClone lang="en" other={other} />
+        <Navbar lang="en" other={other} />
+      </div>
+      <div class="hero-body">
+        <div class="container">
+          <h1 class="title is-2 is-light is-semibold is-spaced main-title">404</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="post-body">
+          {Object.entries(homes).map(([lang, path]) => (
+            <div class="content blog-content" lang={lang}>
+              <h2>{t('notFoundTitle', lang)}</h2>
+              <p>{t('notFoundText', lang)}</p>
+              <p><a href={withBase(path)}>{t('notFoundLink', lang)}</a></p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>

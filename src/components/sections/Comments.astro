@@ -1,0 +1,114 @@
+---
+// Comments and a field to add one. This is only an example: it saves nothing.
+import { withBase } from '../../site.config.js'
+
+export const id = 'comments'
+---
+
+<div class="media-wrapper">
+  <div class="comments">
+    <div class="comments-heading">3 Comments</div>
+
+    <div class="comments-list">
+      <article class="media is-comment">
+        <figure class="media-left">
+          <p class="image is-48x48">
+            <img src={withBase('/img/team/glenn.jpg')} alt="" />
+          </p>
+        </figure>
+        <div class="media-content">
+          <div class="user-meta">
+            <span>Dave Wrapper</span>
+            <small>4 days ago</small>
+          </div>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ornare magna eros, eu pellentesque tortor vestibulum ut. Maecenas non massa sem. Etiam finibus odio quis feugiat
+            facilisis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ornare magna eros, eu pellentesque tortor.
+          </p>
+
+          <div class="post-controls">
+            <span><iconify-icon class="iconify" icon="lucide:message-circle"></iconify-icon> </span>
+            <span><iconify-icon class="iconify" icon="lucide:edit-2"></iconify-icon> </span>
+            <span><iconify-icon class="iconify" icon="lucide:trash"></iconify-icon> </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="media is-comment">
+        <figure class="media-left">
+          <p class="image is-48x48">
+            <img src={withBase('/img/team/helen.jpg')} alt="" />
+          </p>
+        </figure>
+        <div class="media-content">
+          <div class="user-meta">
+            <span>Alina Novalsky</span>
+            <small>a week ago</small>
+          </div>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ornare magna eros, eu pellentesque tortor vestibulum ut. Maecenas non massa sem. Etiam finibus odio quis feugiat
+            facilisis. Lorem ipsum dolor sit amet.
+          </p>
+
+          <div class="post-controls">
+            <span><iconify-icon class="iconify" icon="lucide:message-circle"></iconify-icon> </span>
+            <span><iconify-icon class="iconify" icon="lucide:edit-2"></iconify-icon> </span>
+            <span><iconify-icon class="iconify" icon="lucide:trash"></iconify-icon> </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="media is-comment">
+        <figure class="media-left">
+          <p class="image is-48x48">
+            <img src={withBase('/img/team/joshua.jpg')} alt="" />
+          </p>
+        </figure>
+        <div class="media-content">
+          <div class="user-meta">
+            <span>Dan Novak</span>
+            <small>march 23 2020</small>
+          </div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ornare magna eros, eu pellentesque tortor vestibulum ut. Maecenas non massa sem.</p>
+
+          <div class="post-controls">
+            <span><iconify-icon class="iconify" icon="lucide:message-circle"></iconify-icon> </span>
+            <span><iconify-icon class="iconify" icon="lucide:edit-2"></iconify-icon> </span>
+            <span><iconify-icon class="iconify" icon="lucide:trash"></iconify-icon> </span>
+          </div>
+        </div>
+      </article>
+
+      <div class="is-form">
+        <img src={withBase('/img/team/mike.jpg')} alt="" />
+        <div class="control">
+          <label>Join the discussion</label>
+          <textarea class="textarea" rows="5"></textarea>
+        </div>
+      </div>
+      <div class="comment-controls has-text-right">
+        <a href="#" class="button k-button k-secondary raised has-gradient is-bold">
+          <span class="text">Post Comment</span>
+          <span class="front-gradient"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* This class is only for the style of what it contains. */
+  .media-wrapper {
+    background: none;
+  }
+
+  /* The page already has space on both sides. */
+  @media screen and (max-width: 768px) {
+    .media-wrapper .comments {
+      padding: 0;
+    }
+    .media-wrapper .comments .comments-list {
+      padding: 20px 0;
+    }
+  }
+</style>

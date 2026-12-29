@@ -1,0 +1,51 @@
+---
+// A picture, a title and a button, in the centre. Only for the first section of a page: it has the menu
+// and replaces the usual title.
+import { withBase } from '../../site.config.js'
+import Navbar from '../Navbar.astro'
+import NavbarClone from '../NavbarClone.astro'
+
+export const id = 'header_centered'
+export const fullWidth = true
+export const isHeader = true
+
+const { page, other = [], lang = 'en' } = Astro.props
+---
+
+<div class="token-wrapper">
+  <section class="hero is-medium">
+    <div class="hero-head">
+      <!-- Cloned navbar -->
+      <NavbarClone lang={lang} other={other} pageId={page.data.id} />
+
+      <!-- Static navbar -->
+      <Navbar lang={lang} other={other} pageId={page.data.id} />
+    </div>
+
+    <div class="hero-body has-text-centered">
+      <div class="columns">
+        <div class="column is-6 is-offset-3">
+          <div class="token-image">
+            <img src={withBase('/img/illustrations/krypton-token.svg')} alt="" />
+          </div>
+          <h1 class="title is-2 is-light is-semibold is-spaced main-title">The K Token</h1>
+          <h2 class="subtitle is-5 is-light is-thin">Cryptocurrency brought to the next level. Join our ICO for supercharged rates.</h2>
+          <!-- CTA -->
+          <p>
+            <a href={withBase('/#start')} class="button k-button k-primary raised has-gradient is-fat is-bold">
+              <span class="text">More details</span>
+              <span class="front-gradient"></span>
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<style>
+  /* This class is only for the style of what it contains. */
+  .token-wrapper {
+    background: none;
+  }
+</style>

@@ -1,0 +1,81 @@
+---
+// A list of languages and documents to download.
+import { withBase } from '../../site.config.js'
+
+export const id = 'documentation'
+---
+
+<div class="token-wrapper">
+  <div class="token-documentation">
+    <div class="documentation-title">Documentation</div>
+    <div class="columns is-vcentered">
+      <div class="column is-5">
+        <div class="columns">
+          <div class="column is-6">
+            <ul>
+              <li class="is-active">English</li>
+              <li>Español</li>
+              <li>Français</li>
+              <li>Deutch</li>
+            </ul>
+          </div>
+          <div class="column is-6">
+            <ul>
+              <li>العربية</li>
+              <li>русский</li>
+              <li>Polski</li>
+              <li>日本語</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="column is-7">
+        <div class="columns is-vcentered has-text-centered">
+          <div class="column is-4">
+            <div class="document-block has-text-centered">
+              <img src={withBase('/img/icons/whitepaper.svg')} alt="" />
+              <a href={withBase('/#start')} class="button k-button k-primary raised has-gradient is-bold">
+                <span class="text">Whitepaper</span>
+                <span class="front-gradient"></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="column is-4">
+            <div class="document-block has-text-centered">
+              <img src={withBase('/img/icons/techpaper.svg')} alt="" />
+              <a href={withBase('/#start')} class="button k-button k-primary raised has-gradient is-bold">
+                <span class="text">Techpaper</span>
+                <span class="front-gradient"></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="column is-4">
+            <div class="document-block has-text-centered">
+              <img src={withBase('/img/icons/livechat.svg')} alt="" />
+              <a href={withBase('/#start')} class="button k-button k-secondary raised has-gradient is-bold">
+                <span class="text">Live Chat</span>
+                <span class="front-gradient"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* This class is only for the style of what it contains. */
+  .token-wrapper {
+    background: none;
+  }
+
+  /* The page already has space on both sides. */
+  @media screen and (max-width: 768px) {
+    .token-wrapper .token-documentation {
+      padding: 30px 20px;
+    }
+  }
+</style>

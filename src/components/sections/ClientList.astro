@@ -1,0 +1,18 @@
+---
+// The logos of our clients.
+import ClientList from '../ClientList.astro'
+
+export const id = 'client_list'
+
+const { lang = 'en' } = Astro.props
+---
+
+<div class="clients">
+  <ClientList lang={lang} />
+</div>
+
+<style>
+  .clients {
+    padding-bottom: 3rem;
+  }
+</style>

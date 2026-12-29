@@ -4,6 +4,9 @@ import { getStudies } from '../../lib/studies.js'
 
 export const id = 'case_studies_list'
 export const args = z.object({ tags: z.array(z.string()).default([]) })
+export const examples = {
+  tags: ['drupal'],
+}
 
 // "tags" is optional: only the studies with at least one of them are listed.
 const { tags, lang = 'en' } = Astro.props

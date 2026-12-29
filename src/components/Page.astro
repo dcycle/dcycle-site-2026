@@ -10,28 +10,52 @@ const sections = getSections(page)
 const other = Object.entries(page.data.path)
   .filter(([otherLang]) => otherLang !== lang)
   .map(([otherLang, path]) => ({ lang: otherLang, path }))
+// A page which starts with a header such as "hero", like the home page, uses the
+// full width.
+const startsWithHeader = sections[0]?.isHeader
 ---
 
 <Layout title={title} lang={lang} other={other}>
-  <div class="media-wrapper">
-    <section class="hero">
-      <div class="hero-head">
-        <NavbarClone lang={lang} other={other} pageId={page.data.id} />
-        <Navbar lang={lang} other={other} pageId={page.data.id} />
-      </div>
-      <div class="hero-body">
-        <div class="container">
-          <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title}</h1>
+  {startsWithHeader ? (
+    <div class="dark-wrapper">
+      {sections.map(({ Section, fullWidth, args }) => {
+        const section = <Section {...args} page={page} lang={lang} other={other} current={title} />
+        return fullWidth ? section : (
+          <section class="section is-transparent landing-section">
+            <div class="container">{section}</div>
+          </section>
+        )
+      })}
+    </div>
+  ) : (
+    <div class="media-wrapper">
+      <section class="hero">
+        <div class="hero-head">
+          <NavbarClone lang={lang} other={other} pageId={page.data.id} />
+          <Navbar lang={lang} other={other} pageId={page.data.id} />
         </div>
-      </div>
-    </section>
+        <div class="hero-body">
+          <div class="container">
+            <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title}</h1>
+          </div>
+        </div>
+      </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="post-body">
-          {sections.map(({ Section, args }) => <Section {...args} page={page} lang={lang} current={title} />)}
+      <section class="section">
+        <div class="container">
+          <div class="post-body">
+            {sections.map(({ Section, args }) => <Section {...args} page={page} lang={lang} current={title} />)}
+          </div>
         </div>
-      </div>
-    </section>
-  </div>
+      </section>
+    </div>
+  )}
 </Layout>
+
+<style>
+  /* The sections themselves have the space above and below them. */
+  .landing-section {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+</style>

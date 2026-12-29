@@ -8,6 +8,12 @@ import LanguageContent from '../LanguageContent.astro'
 
 export const id = 'intro_text'
 export const args = z.object({ text: translated })
+export const examples = {
+  text: {
+    en: 'This is an introduction, with some **bold text** and [a link](/en/blog).',
+    fr: 'Ceci est une introduction, avec du **texte en gras** et [un lien](/fr/blogue).',
+  },
+}
 
 const { text, lang = 'en' } = Astro.props
 const processor = await createMarkdownProcessor()
