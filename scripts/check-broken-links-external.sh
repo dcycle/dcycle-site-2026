@@ -1,8 +1,9 @@
 #!/bin/bash
 #
-# Fail if there are broken links to other sites. Our site must be served by
-# ./scripts/serve-static-site.sh. This is not part of ./scripts/ci.sh, because
-# we do not control other sites.
+# Fail if links to other sites have been broken for some time, see
+# ./scripts/lib/track-broken-links.py. Meant to run every week. Our site must be
+# served by ./scripts/serve-static-site.sh. This is not part of ./scripts/ci.sh,
+# because we do not control other sites.
 #
 set -euo pipefail
 
