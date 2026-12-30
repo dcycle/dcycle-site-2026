@@ -5,6 +5,7 @@ import InfiniteScroll from '../InfiniteScroll.astro'
 import Card from '../../views/Card.astro'
 
 export const id = 'blog_list'
+export const hasMargins = true
 export const args = z.object({ max: z.number().int().positive().optional() })
 export const examples = {
   max: 3,

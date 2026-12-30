@@ -1,15 +1,135 @@
 ---
+// All the projects, under their tags. At first all tags are selected; choosing
+// one displays only its projects, then others can be added or removed. The choice
+// is kept in the address, for example "?filter=drupal,docker". Without
+// JavaScript the tags are not displayed, and the list is complete.
 import { withBase } from '../../site.config.js'
-import { getProjects, projectsPath } from '../../lib/projects.js'
+import { getProjects, getTags, projectsPath } from '../../lib/projects.js'
+import { t } from '../../lib/translate.js'
 
 export const id = 'project_list'
 
 const { lang = 'en' } = Astro.props
 const projects = await getProjects()
+const tags = getTags(projects)
 ---
 
-<ul>
-  {projects.map((project) => (
-    <li><a href={withBase(`${projectsPath[lang]}/${project.slug}`)}>{project.data.title}</a></li>
-  ))}
-</ul>
+<project-list>
+  <div class="tag-filter" role="group" aria-label={t('filterByTag', lang)} hidden>
+    {tags.map((tag) => <button type="button" data-tag={tag} aria-pressed="true">{tag}</button>)}
+  </div>
+  <ul>
+    {projects.map((project) => (
+      <li data-tags={JSON.stringify(project.data.tags)}>
+        <a href={withBase(`${projectsPath[lang]}/${project.slug}`)}>{project.data.title}</a>
+      </li>
+    ))}
+  </ul>
+</project-list>
+
+<style lang="scss">
+  project-list {
+    display: block;
+  }
+
+  .tag-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+
+    &[hidden] {
+      display: none;
+    }
+
+    button {
+      padding: 0.3rem 0.9rem;
+      border: 1px solid #7f00ff;
+      border-radius: 100px;
+      background: transparent;
+      color: #fff;
+      font: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background-color 0.2s;
+
+      &[aria-pressed='true'] {
+        background: #7f00ff;
+      }
+
+      &:hover {
+        border-color: #fff;
+      }
+
+      &:focus-visible {
+        outline: 2px solid #fff;
+        outline-offset: 2px;
+      }
+    }
+  }
+</style>
+
+<script>
+  // A custom element also starts when <ViewTransitions /> changes the page
+  // without reloading it.
+  class ProjectList extends HTMLElement {
+    connectedCallback() {
+      this.buttons = [...this.querySelectorAll('[data-tag]')]
+      this.projects = [...this.querySelectorAll('[data-tags]')].map((item) => ({
+        item,
+        tags: JSON.parse(item.dataset.tags),
+      }))
+      this.buttons.forEach((button) => {
+        button.onclick = () => this.toggle(button.dataset.tag)
+      })
+      this.querySelector('.tag-filter').hidden = false
+      this.read = () => this.readAddress()
+      this.read()
+      // <ViewTransitions /> may only change the address after the page.
+      document.addEventListener('astro:page-load', this.read)
+    }
+
+    disconnectedCallback() {
+      document.removeEventListener('astro:page-load', this.read)
+    }
+
+    readAddress() {
+      const filter = new URLSearchParams(location.search).get('filter') ?? ''
+      this.select(filter.split(','))
+    }
+
+    // Selecting no known tag, or all of them, is the same as having no filter.
+    select(tags) {
+      const known = this.buttons.map((button) => button.dataset.tag).filter((tag) => tags.includes(tag))
+      this.filtered = known.length > 0 && known.length < this.buttons.length
+      this.selected = known
+      this.buttons.forEach((button) => {
+        button.setAttribute('aria-pressed', String(!this.filtered || known.includes(button.dataset.tag)))
+      })
+      this.projects.forEach(({ item, tags }) => {
+        item.hidden = this.filtered && !tags.some((tag) => known.includes(tag))
+      })
+    }
+
+    toggle(tag) {
+      if (!this.filtered) this.select([tag])
+      else if (this.selected.includes(tag)) this.select(this.selected.filter((other) => other !== tag))
+      else this.select([...this.selected, tag])
+      this.writeAddress()
+    }
+
+    writeAddress() {
+      const params = new URLSearchParams(location.search)
+      params.delete('filter')
+      const filter = this.filtered ? `filter=${this.selected.map(encodeURIComponent).join(',')}` : ''
+      const search = [params.toString(), filter].filter(Boolean).join('&')
+      // Replaces the address, so that "Back" leaves the page instead of undoing
+      // each click. The state belongs to <ViewTransitions />.
+      history.replaceState(history.state, '', location.pathname + (search && `?${search}`) + location.hash)
+    }
+  }
+
+  if (!customElements.get('project-list')) {
+    customElements.define('project-list', ProjectList)
+  }
+</script>

@@ -20,6 +20,14 @@ const processor = await createMarkdownProcessor()
 const { code } = await processor.render(text[lang])
 ---
 
-<div class="content blog-content">
+<div class="content blog-content intro-text">
   <LanguageContent lang={lang}><Fragment set:html={code} /></LanguageContent>
 </div>
+
+<style>
+  /* Only on pages which start with a header: see Page.astro. On others, this
+     section often has all the text of the page. */
+  :global(.landing-section) .intro-text {
+    font-size: 1.5rem;
+  }
+</style>

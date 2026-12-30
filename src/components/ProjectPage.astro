@@ -1,36 +1,26 @@
 ---
+import { getPage } from '../lib/pages.js'
 import { otherLanguages } from '../lib/projects.js'
 import { paragraphs } from '../lib/text.js'
 import { t } from '../lib/translate.js'
 import Layout from '../layouts/Default.astro'
-import Navbar from './Navbar.astro'
-import NavbarClone from './NavbarClone.astro'
-import Breadcrumb from './sections/Breadcrumb.astro'
+import HeaderAndBreadcrumb from './sections/HeaderAndBreadcrumb.astro'
 
 const { project, lang = 'en' } = Astro.props
 const { title, url, tags, description } = project.data
 const other = otherLanguages(lang, project.slug)
+// The menu item of the list of projects is the active one.
+const projectsPage = await getPage('projects')
 ---
 
 <Layout title={title} lang={lang} other={other}>
   <div class="media-wrapper">
-    <section class="hero">
-      <div class="hero-head">
-        <NavbarClone lang={lang} other={other} pageId="projects" />
-        <Navbar lang={lang} other={other} pageId="projects" />
-      </div>
-      <div class="hero-body">
-        <div class="container">
-          <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title}</h1>
-        </div>
-      </div>
-    </section>
+    <HeaderAndBreadcrumb ids={['home', 'projects']} page={projectsPage} current={title} lang={lang} other={other} />
 
     <section class="section">
       <div class="container">
-        <div class="post-body">
-          <Breadcrumb ids={['home', 'projects']} lang={lang} />
-          <div class="content">
+        <div class="post-body is-post">
+          <div class="content blog-content">
             {tags.length > 0 && (
               <div class="tags">
                 {tags.map((tag) => <span class="tag">{tag}</span>)}

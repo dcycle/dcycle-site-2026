@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Default.astro'
+import ContentMargins from './ContentMargins.astro'
 import Navbar from './Navbar.astro'
 import NavbarClone from './NavbarClone.astro'
 import { getSections } from '../lib/sections.js'
@@ -13,16 +14,20 @@ const other = Object.entries(page.data.path)
 // A page which starts with a header such as "hero", like the home page, uses the
 // full width.
 const startsWithHeader = sections[0]?.isHeader
+// Some headers have margins which the sections under them must have too.
+const alignsContent = sections[0]?.alignsContent
 ---
 
 <Layout title={title} lang={lang} other={other}>
   {startsWithHeader ? (
     <div class="dark-wrapper">
-      {sections.map(({ Section, fullWidth, args }) => {
+      {sections.map(({ Section, fullWidth, hasMargins, args }) => {
         const section = <Section {...args} page={page} lang={lang} other={other} current={title} />
         return fullWidth ? section : (
           <section class="section is-transparent landing-section">
-            <div class="container">{section}</div>
+            <div class="container">
+              {alignsContent && !hasMargins ? <ContentMargins wide={alignsContent === 'wide'}>{section}</ContentMargins> : section}
+            </div>
           </section>
         )
       })}

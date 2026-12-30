@@ -7,13 +7,10 @@ path:
   fr: /fr/blogue
   en: /en/blog
 sections:
-- structure: breadcrumb
+- structure: header_and_breadcrumb
   ids: ['home']
-- structure: intro_text
-  text:
-    fr: 
-      Voici le blogue de Dcycle.
-    en: 
-      Here is the Dcycle blog.
+  title: 
+    en: Dcycle Blog
+    fr: Blogue Dcycle
 - structure: blog_list
 ---
