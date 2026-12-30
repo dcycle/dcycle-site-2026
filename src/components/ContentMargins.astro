@@ -1,0 +1,45 @@
+---
+// Gives what is inside the same space on the sides as a header, so that they are
+// aligned. By default this is also the space around the cards in the section
+// "blog_list". With "wide", it is that of the section "header_with_image", from
+// its title to the right of its picture.
+const { wide = false } = Astro.props
+---
+
+{wide ? (
+  <div class="wide">
+    <div class="columns">
+      <div class="column is-10 is-offset-1"><slot /></div>
+    </div>
+  </div>
+) : (
+  <!-- Not inside "columns", which would make it wider. -->
+  <div class="column is-10 is-offset-1">
+    <div class="content-margins"><slot /></div>
+  </div>
+)}
+
+<style>
+  /* The space on the sides of a card: see ".blog-post" in
+     ./src/styles/layout/_blog.scss. */
+  .content-margins {
+    padding: 0 50px;
+  }
+  @media (max-width: 768px) {
+    .content-margins {
+      padding: 0 calc(4% + 10px);
+    }
+  }
+
+  /* Keep the space between one section and the next. */
+  .wide > .columns {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  /* On tablets, headers have more space on the sides than other sections. */
+  @media (min-width: 769px) and (max-width: 1023px) {
+    .wide {
+      padding: 0 1.5rem;
+    }
+  }
+</style>

@@ -30,6 +30,9 @@ export const withBase = (path) =>
 const blog = {
   id: 'blog',
 };
+const projects = {
+  id: 'projects',
+};
 const contact = {
   id: 'contact',
   en: {
@@ -46,6 +49,7 @@ const contact = {
 // the current page's menu item. The name and path come from that page, unless
 // they are set here (for example for external links).
 export const topMenu = [
+  projects,
   blog,
 ];
 

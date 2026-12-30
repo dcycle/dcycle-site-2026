@@ -1,0 +1,61 @@
+---
+// The section "header_with_image_and_breadcrumb", without the picture and the
+// author. Only for the first section of a page: it has the menu and replaces the
+// usual title. "ids" are the parent pages, as in the section "breadcrumb".
+// "title" is optional: without it, the title of the page is displayed.
+import { z } from 'astro/zod'
+import { translated } from '../../lib/schema.js'
+import ContentMargins from '../ContentMargins.astro'
+import Navbar from '../Navbar.astro'
+import NavbarClone from '../NavbarClone.astro'
+import Breadcrumb from './Breadcrumb.astro'
+
+export const id = 'header_and_breadcrumb'
+export const fullWidth = true
+export const isHeader = true
+// The sections under this one are aligned with it.
+export const alignsContent = true
+export const args = z.object({ ids: z.array(z.string()), title: translated.optional() })
+export const examples = {
+  ids: ['home', 'blog'],
+}
+
+const { ids, title, page, current, other = [], lang = 'en' } = Astro.props
+---
+
+<div class="media-wrapper">
+  <section class="hero">
+    <div class="hero-head">
+      <!-- Cloned navbar -->
+      <NavbarClone lang={lang} other={other} pageId={page.data.id} />
+
+      <!-- Static navbar -->
+      <Navbar lang={lang} other={other} pageId={page.data.id} />
+    </div>
+
+    <div class="hero-body">
+      <div class="container">
+        <ContentMargins>
+          <Breadcrumb ids={ids} lang={lang} />
+          <div class="divider"></div>
+          <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title?.[lang] ?? current}</h1>
+        </ContentMargins>
+      </div>
+    </div>
+  </section>
+</div>
+
+<style>
+  /* This class is only for the style of what it contains. */
+  .media-wrapper {
+    background: none;
+  }
+
+  /* On tablets, "hero-body" has more space on the sides than other sections. */
+  @media (min-width: 769px) and (max-width: 1023px) {
+    .hero-body {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+</style>

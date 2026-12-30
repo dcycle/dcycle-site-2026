@@ -116,7 +116,8 @@ const images = defineCollection({
     source: z.string().optional(),
     license: z.string().optional(),
     description: translated,
-    date: z.date().optional(),
+    // A date, or text such as "the 1980s".
+    date: z.union([z.date(), z.string()]).optional(),
     // From the root of the project. Astro makes a smaller version for the site.
     file: z.string().startsWith('src/assets/images/'),
   }),

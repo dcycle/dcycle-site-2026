@@ -1,9 +1,19 @@
 ---
-// A title and its author, with a picture on the right. Only for the first section of a page: it has the menu
-// and replaces the usual title.
+// A title, with a picture on the right. Only for the first section of a page: it
+// has the menu and replaces the usual title. All of these are optional:
+//
+// - "title": without it, the title of the page is displayed.
+// - "image": the id of an image in ./src/content/images.
+// - "author": the id of a person in ./src/content/people. Without it, no author
+//   is displayed.
+// - "display_heart": true to have a "like" button, a heart, on the picture.
+//
+// Blog posts give "post" instead, which also has a date.
+import { z } from 'astro/zod'
 import { Image } from 'astro:assets'
 import { getImageById } from '../../lib/images.js'
 import { getPersonById } from '../../lib/people.js'
+import { translated } from '../../lib/schema.js'
 import { t } from '../../lib/translate.js'
 import AuthorPhoto from '../AuthorPhoto.astro'
 import Navbar from '../Navbar.astro'
@@ -13,11 +23,27 @@ import PostDate from '../PostDate.astro'
 export const id = 'header_with_image'
 export const fullWidth = true
 export const isHeader = true
+// The sections under this one are aligned with it: see ContentMargins.astro.
+export const alignsContent = 'wide'
+export const args = z.object({
+  title: translated.optional(),
+  image: z.string().optional(),
+  author: z.string().optional(),
+  display_heart: z.boolean().default(false),
+})
+export const examples = {
+  title: { en: 'A title', fr: 'Un titre' },
+  image: 'patent-us37165',
+  author: 'albert',
+}
 
-// "title" and "post" are given by blog posts. Without them, examples are displayed.
-const { post, page, title = 'What is Cryptomining ?', other = [], lang = 'en' } = Astro.props
-const image = await getImageById(post?.data.image ?? 'patent-us37165', lang)
-const author = await getPersonById(post?.data.author ?? 'albert', lang)
+const { post, page, title, image: imageId, author: authorId, display_heart = false, current, other = [], lang = 'en' } = Astro.props
+const image = await getImageById(post?.data.image ?? imageId ?? 'patent-us37165', lang)
+// Posts which do not say who wrote them are by Albert.
+const person = post ? post.data.author ?? 'albert' : authorId
+const author = person && await getPersonById(person, lang)
+// Twice the size at which it is displayed, for high-resolution screens.
+const width = Math.min(1200, image.src.width)
 ---
 
 <div class="media-wrapper">
@@ -38,34 +64,38 @@ const author = await getPersonById(post?.data.author ?? 'albert', lang)
           <div class="column is-5 is-offset-1 post-caption">
             <slot name="above-line" />
             <div class="divider"></div>
-            <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title}</h1>
+            <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title?.[lang] ?? current}</h1>
 
-            <div class="author-block">
-              <AuthorPhoto person={author} />
-              <div class="author-name">
-                <span>{t('by', lang)} {author.name}</span>
-                {post && <span><small><PostDate post={post} lang={lang} /></small></span>}
+            {author && (
+              <div class="author-block">
+                <AuthorPhoto person={author} />
+                <div class="author-name">
+                  <span>{t('by', lang)} {author.name}</span>
+                  {post && <span><small><PostDate post={post} lang={lang} /></small></span>}
+                </div>
               </div>
-            </div>
+            )}
           </div>
           <!-- Hero image -->
           <div class="column is-5">
             <figure class="image">
-              <Image class="blog-featured" src={image.src} alt="" format="avif" quality={50} loading="eager" />
+              <Image class="blog-featured" src={image.src} width={width} alt="" format="avif" quality={50} loading="eager" />
 
-              <a
-                x-data="initLike()"
-                @click="likeAction()"
-                href="javascript:void(0);"
-                class="like-button"
-                :class=`{
-                    'is-active gelatine': isLiked,
-                    '': !isLiked
-                }`
-              >
-                <span><iconify-icon class="iconify" icon="lucide:heart"></iconify-icon></span>
-                <span class="like-overlay"></span>
-              </a>
+              {display_heart && (
+                <a
+                  x-data="initLike()"
+                  @click="likeAction()"
+                  href="javascript:void(0);"
+                  class="like-button"
+                  :class=`{
+                      'is-active gelatine': isLiked,
+                      '': !isLiked
+                  }`
+                >
+                  <span><iconify-icon class="iconify" icon="lucide:heart"></iconify-icon></span>
+                  <span class="like-overlay"></span>
+                </a>
+              )}
             </figure>
           </div>
         </div>
