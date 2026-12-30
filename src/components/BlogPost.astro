@@ -1,17 +1,17 @@
 ---
 import { postPath, postTitle } from '../lib/blog.js'
 import { hasLanguage } from '../lib/language.js'
+import { getPage } from '../lib/pages.js'
 import { t } from '../lib/translate.js'
 import Layout from '../layouts/Default.astro'
-import Navbar from './Navbar.astro'
-import NavbarClone from './NavbarClone.astro'
-import Breadcrumb from './sections/Breadcrumb.astro'
 import LanguageContent from './LanguageContent.astro'
 import OutOfDateWarning from './OutOfDateWarning.astro'
-import PostDate from './PostDate.astro'
+import HeaderWithImageAndBreadcrumb from './sections/HeaderWithImageAndBreadcrumb.astro'
 
 const { post, lang = 'en' } = Astro.props
 const title = postTitle(post, lang)
+// The menu item of the blog is the active one.
+const blogPage = await getPage('blog')
 const { Content } = await post.render()
 const otherLang = lang === 'en' ? 'fr' : 'en'
 const other = [{ lang: otherLang, path: await postPath(post, otherLang) }]
@@ -22,24 +22,12 @@ const contentLang = translated ? lang : post.data.lang
 
 <Layout title={title} lang={lang} other={other}>
   <div class="media-wrapper">
-    <section class="hero">
-      <div class="hero-head">
-        <NavbarClone lang={lang} other={other} pageId="blog" />
-        <Navbar lang={lang} other={other} pageId="blog" />
-      </div>
-      <div class="hero-body">
-        <div class="container">
-          <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title}</h1>
-        </div>
-      </div>
-    </section>
+    <HeaderWithImageAndBreadcrumb ids={['home', 'blog']} post={post} page={blogPage} title={title} lang={lang} other={other} />
 
     <section class="section">
       <div class="container">
-        <div class="post-body">
-          <Breadcrumb ids={['home', 'blog']} current={title} lang={lang} />
+        <div class="post-body is-post">
           <OutOfDateWarning post={post} lang={lang} />
-          <p><PostDate post={post} lang={lang} /></p>
           {contentLang !== lang && <p class="intro">{t('notTranslated', lang)}</p>}
           <div class="content blog-content" lang={contentLang}>
             <LanguageContent lang={contentLang}><Content /></LanguageContent>

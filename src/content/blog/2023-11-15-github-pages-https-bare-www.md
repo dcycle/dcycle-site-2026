@@ -3,7 +3,11 @@ title: "Setting up encrypted custom domain (apex and www) on GitHub pages"
 translated_title: "Configurer un domaine personnalisé chiffré (apex et www) sur GitHub Pages"
 date: 2023-11-15T14:43:30.853Z
 id: 2023-11-15
-author: admin
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2023-11-15/github-pages-https-apex-www/

@@ -2,6 +2,11 @@
 title: 'Case study: installing mock objects for testing Drupal-Nuxeo synchronisation'
 translated_title: "Étude de cas : installer des objets simulés pour tester la synchronisation Drupal-Nuxeo"
 id: 38
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1384357278
 tags:
   - blog

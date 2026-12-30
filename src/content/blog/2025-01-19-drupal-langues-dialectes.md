@@ -4,7 +4,11 @@ title: "Langues et dialectes dans Drupal"
 translated_title: "Languages and dialects in Drupal"
 date: 2025-01-19T14:43:30.853Z
 id: 2025-01-19
-author: admin
+image: patent-us37165
+author: albert
+ai:
+  en: "AI translation of a non-AI text"
+  fr: 0
 tags:
   - blog
 permalink: /blog/2025-01-19/drupal-langues-dialectes/

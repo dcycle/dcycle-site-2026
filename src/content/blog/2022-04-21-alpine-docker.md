@@ -1,8 +1,12 @@
 ---
 title:  "Alpine and Docker, a perfect fit"
 translated_title: "Alpine et Docker, un mariage parfait"
-author: admin
 id: 2022-04-21
+image: patent-us34363a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2022-04-21/alpine-docker/

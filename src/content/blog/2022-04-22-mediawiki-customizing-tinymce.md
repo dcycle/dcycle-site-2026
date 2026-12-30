@@ -1,8 +1,12 @@
 ---
 title:  "Customizing TinyMCE on Mediawiki"
 translated_title: "Personnaliser TinyMCE sur Mediawiki"
-author: admin
 id: 2022-04-22
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2022-04-22/mediawiki-customizing-tinymce/

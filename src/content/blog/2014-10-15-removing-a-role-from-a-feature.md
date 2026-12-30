@@ -1,8 +1,12 @@
 ---
 title: Removing a role from a feature
 translated_title: "Retirer un rôle d'une feature"
-author: admin
 id: 76
+image: patent-us1905133a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1413378509
 tags:
   - snippet

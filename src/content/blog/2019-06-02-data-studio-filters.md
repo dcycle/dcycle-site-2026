@@ -3,6 +3,11 @@ title:  "Filters on Blended Data in Google Data Studio"
 translated_title: "Filtres sur des données combinées dans Google Data Studio"
 date:   2019-06-01
 id: 2019-06-01
+image: patent-us34363a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2019-06-01/data-studio-filters/

@@ -2,6 +2,11 @@
 title: Do not use incremental IDs in your code
 translated_title: "N'utilisez pas d'identifiants incrémentiels dans votre code"
 id: 50
+image: patent-us1905133a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1390230486
 tags:
   - blog

@@ -4,7 +4,11 @@ title: "Limiter la taille d'une base de données dans Drupal"
 translated_title: "Limiting the size of a database in Drupal"
 date: 2024-08-16T14:43:30.853Z
 id: 2024-08-16
-author: admin
+image: patent-us2007a
+author: albert
+ai:
+  en: "AI translation of a non-AI text"
+  fr: 0
 tags:
   - blog
 permalink: /blog/2024-08-16/cache-drupal/

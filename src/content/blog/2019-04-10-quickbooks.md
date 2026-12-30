@@ -3,6 +3,11 @@ title:  "Quickbooks usability issues"
 translated_title: "Problèmes de convivialité de Quickbooks"
 date:   2019-04-10
 id: 2019-04-10
+image: patent-us1905133a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2019-04-10/quickbooks/

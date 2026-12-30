@@ -1,8 +1,12 @@
 ---
 title: Multiple git remotes, the --depth parameter and repo size
 translated_title: "Plusieurs dépôts git distants, le paramètre --depth et la taille du dépôt"
-author: admin
 id: 87
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1421767863
 tags:
   - blog

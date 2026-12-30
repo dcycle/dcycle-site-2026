@@ -5,6 +5,11 @@ date:   2018-02-23
 tags:
   - blog
 id: 2018-02-23
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2018-02-23/microsoft-mozaik/
 redirect_from:
   - /blog/2018-02-23/

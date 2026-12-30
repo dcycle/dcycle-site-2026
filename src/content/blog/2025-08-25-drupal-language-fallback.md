@@ -3,7 +3,11 @@ title: "What is Language Fallback on Drupal?"
 translated_title: "Qu'est-ce que la langue de repli (language fallback) dans Drupal?"
 date: 2025-08-25T14:43:30.853Z
 id: 2025-08-25
-author: admin
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
   - planet

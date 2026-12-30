@@ -5,6 +5,11 @@ date:   2019-03-04
 tags:
   - blog
 id: 2019-03-04
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2019-03-04/accounting/
 redirect_from:
   - /blog/2019-03-04/

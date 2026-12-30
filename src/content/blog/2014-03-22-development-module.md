@@ -2,6 +2,11 @@
 title: Development module
 translated_title: "Module de développement"
 id: 54
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1395526543
 tags:
   - snippet

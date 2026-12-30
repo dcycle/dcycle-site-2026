@@ -2,6 +2,11 @@
 title: What is a site deployment module?
 translated_title: "Qu'est-ce qu'un module de déploiement de site?"
 id: 44
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1385148846
 tags:
   - blog

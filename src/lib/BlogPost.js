@@ -2,7 +2,9 @@ import { withBase } from '../site.config.js'
 import { postDate, postPath, postTitle } from './blog.js'
 import { Content } from './Content.js'
 import { firstSentences } from './excerpt.js'
+import { getImageById } from './images.js'
 import { filterLanguage, hasLanguage } from './language.js'
+import { getPersonById } from './people.js'
 import { formatDate } from './text.js'
 import { t } from './translate.js'
 
@@ -25,6 +27,18 @@ export class BlogPost extends Content {
 
   publicationDate(lang) {
     return formatDate(postDate(this.content), lang)
+  }
+
+  // The person whose id is in the front matter, if any: see people.js.
+  async author(lang) {
+    const { author } = this.content.data
+    return author ? getPersonById(author, lang) : null
+  }
+
+  // The image whose id is in the front matter, if any: see images.js.
+  async image(lang) {
+    const { image } = this.content.data
+    return image ? getImageById(image, lang) : null
   }
 
   // The first sentences, in the original language if there is no translation. If

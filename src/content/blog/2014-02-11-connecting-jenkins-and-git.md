@@ -2,6 +2,11 @@
 title: Connecting Jenkins and Git
 translated_title: "Connecter Jenkins et Git"
 id: 51
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1392137590
 tags:
   - blog

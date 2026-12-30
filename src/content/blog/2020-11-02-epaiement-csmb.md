@@ -2,8 +2,12 @@
 lang: fr
 title: Compte https://epaiement.csmb.qc.ca non-crédité
 translated_title: "https://epaiement.csmb.qc.ca account not credited"
-author: admin
 id: 2020-11-02
+image: patent-us37165
+author: albert
+ai:
+  en: "AI translation of a non-AI text"
+  fr: 0
 permalink: /blog/2020-11-02/epaiement-csmb/
 redirect_from:
   - /blog/2020-11-02/

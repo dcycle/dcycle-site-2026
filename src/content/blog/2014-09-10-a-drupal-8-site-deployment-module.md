@@ -1,8 +1,12 @@
 ---
 title: A Drupal 8 site deployment module
 translated_title: "Un module de déploiement de site pour Drupal 8"
-author: admin
 id: 69
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1410375278
 tags:
   - snippet

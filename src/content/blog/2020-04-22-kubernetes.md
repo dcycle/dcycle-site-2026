@@ -4,6 +4,11 @@ translated_title: "Déployer Drupal sur Kubernetes, sans connaissances préalabl
 date: 2020-04-22T14:27:32.381Z
 updated: 2022-11-06T14:27:32.381Z
 id: 2020-04-22
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
   - planet

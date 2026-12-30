@@ -6,6 +6,11 @@ tags:
   - planet
   - blog
 id: 2016-10-02
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2016-10-02/when-not-to-use-drupal/
 redirect_from:
   - /blog/2016-10-02/

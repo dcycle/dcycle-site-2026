@@ -38,8 +38,8 @@ const nextPath = next && (await tutorialPath(next, post, lang))
 
     <section class="section">
       <div class="container">
-        <div class="post-body">
-          <Breadcrumb ids={['home', 'blog']} parent={parent} current={title} lang={lang} />
+        <div class="post-body is-post">
+          <Breadcrumb ids={['home', 'blog']} parent={parent} lang={lang} />
           <OutOfDateWarning post={post} lang={lang} />
           <p><PostDate post={post} lang={lang} /></p>
           <div class="content blog-content">

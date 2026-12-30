@@ -3,6 +3,11 @@ title:  "Start unit testing your Drupal and other PHP code today"
 translated_title: "Commencez dès aujourd'hui les tests unitaires de votre code Drupal et de tout autre code PHP"
 date:   2019-10-16
 id: 2019-10-16
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
   - planet

@@ -2,6 +2,11 @@
 title: Letsencrypt HTTPS for Drupal on Docker
 translated_title: "HTTPS avec Letsencrypt pour Drupal sur Docker"
 id: 170a6078
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - planet
   - blog

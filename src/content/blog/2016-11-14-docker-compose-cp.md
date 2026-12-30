@@ -1,8 +1,12 @@
 ---
 title: 'Docker-compose cp'
 translated_title: "Docker-compose cp"
-author: admin
 id: ae67284c
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - snippet
 permalink: /blog/ae67284c/docker-compose-cp/

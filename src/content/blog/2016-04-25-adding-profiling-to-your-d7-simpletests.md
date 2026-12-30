@@ -1,8 +1,12 @@
 ---
 title: Adding profiling to your D7 simpletests
 translated_title: "Ajouter le profilage à vos simpletests D7"
-author: admin
 id: 110
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1461592254
 tags:
   - snippet

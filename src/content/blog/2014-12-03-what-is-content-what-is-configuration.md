@@ -1,8 +1,12 @@
 ---
 title: What is content? What is configuration?
 translated_title: "Qu'est-ce que le contenu? Qu'est-ce que la configuration?"
-author: admin
 id: 83
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1417619932
 tags:
   - blog

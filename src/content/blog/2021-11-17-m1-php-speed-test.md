@@ -1,8 +1,12 @@
 ---
 title:  "Docker PHP on the M1 chip, example with Static Analysis on Drupal: 9 times faster"
 translated_title: "PHP sur Docker avec la puce M1, exemple d'analyse statique sur Drupal : 9 fois plus rapide"
-author: admin
 id: 2021-11-17
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
   - planet

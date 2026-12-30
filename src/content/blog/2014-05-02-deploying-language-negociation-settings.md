@@ -2,6 +2,11 @@
 title: Deploying language negociation settings
 translated_title: "Déployer les paramètres de négociation de langue"
 id: 60
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1399037721
 tags:
   - snippet

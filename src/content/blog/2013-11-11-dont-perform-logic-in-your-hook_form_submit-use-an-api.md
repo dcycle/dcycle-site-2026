@@ -2,6 +2,11 @@
 title: 'Don''t perform logic in your hook_form_submit: use an API'
 translated_title: "Ne mettez pas de logique dans votre hook_form_submit : utilisez une API"
 id: 27
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1384179257
 tags:
   - blog

@@ -2,6 +2,11 @@
 title: Disabling and deleting modules in the Dcycle workflow
 translated_title: "Désactiver et supprimer des modules dans le flux de travail Dcycle"
 id: 18
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1374680795
 permalink: /blog/disabling-and-deleting-modules-dcycle-workflow/
 redirect_from:

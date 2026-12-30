@@ -1,8 +1,12 @@
 ---
 title: Debugging a hanging PHP script
 translated_title: "Déboguer un script PHP qui fige"
-author: admin
 id: 100
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1441994905
 tags:
   - blog

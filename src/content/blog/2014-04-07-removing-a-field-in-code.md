@@ -2,6 +2,11 @@
 title: Removing a field in code
 translated_title: "Retirer un champ par le code"
 id: 55
+image: patent-us34363a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1396875575
 tags:
   - snippet

@@ -2,6 +2,11 @@
 title: Printing a structured variable during a simpletest
 translated_title: "Afficher une variable structurée pendant un simpletest"
 id: 49
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1389995179
 tags:
   - snippet

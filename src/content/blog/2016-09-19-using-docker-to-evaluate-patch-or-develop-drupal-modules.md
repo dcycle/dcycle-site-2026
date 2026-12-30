@@ -1,8 +1,12 @@
 ---
 title: Using Docker to evaluate, patch or develop Drupal modules
 translated_title: "Utiliser Docker pour évaluer, corriger ou développer des modules Drupal"
-author: admin
 id: 113
+image: patent-us34363a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1474296697
 tags:
   - blog

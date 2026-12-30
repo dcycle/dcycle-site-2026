@@ -2,6 +2,11 @@
 title: Run all update hooks in the install hook
 translated_title: "Exécuter tous les hooks de mise à jour dans le hook d'installation"
 id: 43
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1384874736
 tags:
   - snippet

@@ -5,6 +5,11 @@ date:   2018-02-25
 tags:
   - blog
 id: 2018-02-25
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2018-02-25/dell-no-toner/
 redirect_from:
   - /blog/2018-02-25/

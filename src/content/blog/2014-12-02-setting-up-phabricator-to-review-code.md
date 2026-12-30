@@ -1,8 +1,12 @@
 ---
 title: Setting up Phabricator to review code
 translated_title: "Configurer Phabricator pour réviser du code"
-author: admin
 id: 81
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1417553429
 tags:
   - blog

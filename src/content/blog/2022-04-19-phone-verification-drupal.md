@@ -1,8 +1,12 @@
 ---
 title:  "Verifying telephone numbers in Drupal"
 translated_title: "Vérifier des numéros de téléphone dans Drupal"
-author: admin
 id: 2022-04-19
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
   - planet

@@ -3,7 +3,11 @@ title: The Revenge of Simple
 translated_title: "La revanche de la simplicité"
 date: 2021-07-19T14:43:30.853Z
 id: 2021-07-19
-author: admin
+image: patent-us34363a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2021-07-19/revenge-of-simple/

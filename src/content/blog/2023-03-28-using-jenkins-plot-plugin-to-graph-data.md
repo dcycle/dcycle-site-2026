@@ -3,7 +3,11 @@ title: Using Jenkins' Plot plugin to graph data
 translated_title: "Utiliser le plugin Plot de Jenkins pour représenter des données sur un graphique"
 date: 2023-03-28T14:43:30.853Z
 id: 2023-03-28
-author: admin
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2023-03-28/jenkins-plot-plugin/

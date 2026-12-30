@@ -1,8 +1,12 @@
 ---
 title: Gitsubmodulizing and Gitflow
 translated_title: "Conversion en sous-modules git et Gitflow"
-author: admin
 id: 105
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1447695985
 tags:
   - blog

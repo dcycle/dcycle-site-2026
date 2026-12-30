@@ -1,8 +1,12 @@
 ---
 title: Using git bisect to determine when a failure was introduced
 translated_title: "Utiliser git bisect pour déterminer quand un échec a été introduit"
-author: admin
 id: 111
+image: patent-us1905133a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1462669698
 tags:
   - blog

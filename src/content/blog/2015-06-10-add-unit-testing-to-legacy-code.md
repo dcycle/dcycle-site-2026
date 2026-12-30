@@ -1,8 +1,12 @@
 ---
 title: Add unit testing to legacy code
 translated_title: "Ajouter des tests unitaires à du code patrimonial"
-author: admin
 id: 94
+image: patent-us34363a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1433947259
 tags:
   - blog

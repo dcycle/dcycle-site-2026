@@ -32,6 +32,13 @@ TABLE OF CONTENTS
         border-radius: 6px;
         overflow: hidden;
         box-shadow: 0 15px 26px rgba(0, 0, 0, 0.4);
+
+        //Always 16:10: what does not fit is cropped
+        img {
+            height: auto;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+        }
     }
 
     //Link style
@@ -116,6 +123,9 @@ TABLE OF CONTENTS
 
                 img {
                     border-radius: 50%;
+                    width: 32px;
+                    height: 32px;
+                    object-fit: cover;
                 }
 
                 .author-name {
@@ -201,6 +211,9 @@ TABLE OF CONTENTS
 
         img {
             border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            object-fit: cover;
         }
 
         .author-name {
@@ -311,12 +324,6 @@ TABLE OF CONTENTS
 
         .featured-image {
             width: 100%;
-
-            img {
-                width: 100%;
-                height: 150px;
-                object-fit: cover;
-            }
         }
     }
 }

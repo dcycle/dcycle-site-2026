@@ -1,8 +1,12 @@
 ---
 title: Search and replace on the command line
 translated_title: "Rechercher et remplacer en ligne de commande"
-author: admin
 id: 106
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1450450271
 tags:
   - snippet

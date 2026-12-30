@@ -1,0 +1,21 @@
+---
+// The section "header_with_image", with a breadcrumb right above its horizontal
+// line. "ids" are the parent pages, as in the section "breadcrumb".
+import { z } from 'astro/zod'
+import Breadcrumb from './Breadcrumb.astro'
+import HeaderWithImage from './HeaderWithImage.astro'
+
+export const id = 'header_with_image_and_breadcrumb'
+export const fullWidth = true
+export const isHeader = true
+export const args = z.object({ ids: z.array(z.string()) })
+export const examples = {
+  ids: ['home', 'blog'],
+}
+
+const { post, ids, page, title, other, lang = 'en' } = Astro.props
+---
+
+<HeaderWithImage post={post} page={page} title={title} other={other} lang={lang}>
+  <Breadcrumb slot="above-line" ids={ids} lang={lang} />
+</HeaderWithImage>

@@ -1,8 +1,12 @@
 ---
 title:  "Installing Docker for Windows (not for the faint of heart)"
 translated_title: "Installer Docker pour Windows (âmes sensibles s'abstenir)"
-author: admin
 id: 2022-03-24
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2022-03-24/installing-docker-for-windows/

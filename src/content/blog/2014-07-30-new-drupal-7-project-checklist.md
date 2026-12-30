@@ -2,6 +2,11 @@
 title: New Drupal 7 project checklist
 translated_title: "Liste de vérification pour un nouveau projet Drupal 7"
 id: 66
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1406729425
 tags:
   - blog
