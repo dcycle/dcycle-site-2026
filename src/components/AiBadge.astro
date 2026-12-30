@@ -1,0 +1,33 @@
+---
+// A badge which says whether a text is made by AI. "ai" is 0 if it is not, or an
+// explanation, such as "AI translation of a non-AI text". Without it, there is no
+// badge. The space around the badge is up to where it is used.
+import { t } from '../lib/translate.js'
+
+const { ai, lang = 'en' } = Astro.props
+---
+
+{ai !== undefined && (
+  <div class:list={['ai-badge', { 'is-non-ai': ai === 0 }]}>
+    {ai === 0 ? t('nonAi', lang) : t('ai', lang).replace('{text}', ai)}
+  </div>
+)}
+
+<style>
+  .ai-badge {
+    display: inline-block;
+    padding: .35rem 1rem;
+    border: 1px solid #b98cff;
+    border-radius: 1rem;
+    background: rgba(185, 140, 255, 0.15);
+    color: #fff;
+    font-size: .9rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .is-non-ai {
+    border-color: #2bb673;
+    background: rgba(43, 182, 115, 0.2);
+  }
+</style>

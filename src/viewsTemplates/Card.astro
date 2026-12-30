@@ -1,9 +1,10 @@
 ---
 import { Image } from 'astro:assets'
+import AiBadge from '../components/AiBadge.astro'
 import AuthorPhoto from '../components/AuthorPhoto.astro'
 import { t } from '../lib/translate.js'
 
-const { title, date, desc, link, image, author, lang = 'en' } = Astro.props
+const { title, date, desc, link, image, author, ai, lang = 'en' } = Astro.props
 ---
 <div class="blog-post">
   <a href={link}>
@@ -23,6 +24,7 @@ const { title, date, desc, link, image, author, lang = 'en' } = Astro.props
         <span class="blog-date">{ date }</span>
       </div>
       { desc && <p>{ desc }</p> }
+      <AiBadge ai={ai} lang={lang} />
       {/* The author is hidden because, for now, every post has the same one.
       <div class="post-meta">
         {author && (

@@ -6,10 +6,11 @@ const { content, lang = 'en' } = Astro.props
 const item = new ContentFactory().get(content)
 const title = item.title(lang)
 const date = item.date(lang)
+const ai = item.ai(lang)
 const author = await item.author(lang)
 const image = await item.image(lang)
 const desc = await item.desc(lang)
 const link = await item.link(lang)
 ---
 
-<CardTemplate title={title} date={date} desc={desc} link={link} image={image} author={author} lang={lang}/>
+<CardTemplate title={title} date={date} desc={desc} link={link} image={image} author={author} ai={ai} lang={lang}/>

@@ -19,6 +19,14 @@
     "en": "This post has not been translated into English yet.",
     "fr": "Cet article n'est pas encore traduit en français."
   },
+  "ai": {
+    "en": "AI: {text}",
+    "fr": "IA : {text}"
+  },
+  "nonAi": {
+    "en": "100% NON-AI",
+    "fr": "100 % SANS IA"
+  },
   "by": {
     "en": "by",
     "fr": "par"
