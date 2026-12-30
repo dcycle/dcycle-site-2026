@@ -2,7 +2,6 @@
 title: systemd as a replacement for cron every 10 seconds
 translated_title: "systemd pour remplacer cron toutes les 10 secondes"
 id: 112
-image: patent-us5a
 author: albert
 ai:
   en: 0

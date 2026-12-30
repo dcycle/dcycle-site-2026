@@ -2,7 +2,6 @@
 title: Uploading of files within a test
 translated_title: "Téléverser des fichiers dans un test"
 id: 78
-image: patent-us727030a
 author: albert
 ai:
   en: 0

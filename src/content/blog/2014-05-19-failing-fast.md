@@ -2,7 +2,6 @@
 title: Failing fast
 translated_title: "Échouer rapidement"
 id: 61
-image: patent-us941726a
 author: albert
 ai:
   en: 0

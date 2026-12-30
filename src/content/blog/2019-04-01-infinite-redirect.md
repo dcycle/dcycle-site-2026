@@ -5,7 +5,6 @@ date:   2019-04-01
 tags:
   - snippet
 id: 2019-04-01
-image: patent-us37165
 author: albert
 ai:
   en: 0

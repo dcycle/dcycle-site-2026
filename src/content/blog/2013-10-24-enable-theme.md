@@ -2,7 +2,6 @@
 title: Enable theme
 translated_title: "Activer un thème"
 id: 31
-image: patent-us1700840a
 author: albert
 ai:
   en: 0

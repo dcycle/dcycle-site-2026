@@ -2,7 +2,6 @@
 title: Search and replace on the command line
 translated_title: "Rechercher et remplacer en ligne de commande"
 id: 106
-image: patent-us941726a
 author: albert
 ai:
   en: 0

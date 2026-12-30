@@ -13,4 +13,6 @@ sections:
     en: Dcycle Blog
     fr: Blogue Dcycle
 - structure: blog_list
+  tags:
+  - blog
 ---

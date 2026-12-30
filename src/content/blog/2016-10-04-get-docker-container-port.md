@@ -2,7 +2,6 @@
 title: Getting a Docker container's dynamic port on the command line
 translated_title: "Obtenir le port dynamique d'un conteneur Docker en ligne de commande"
 id: 2016-10-04
-image: patent-us941726a
 author: albert
 ai:
   en: 0

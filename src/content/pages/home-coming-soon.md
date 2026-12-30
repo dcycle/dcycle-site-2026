@@ -17,4 +17,5 @@ sections:
     title: 
       en: Contact
       fr: Contact
+- structure: client_list
 ---

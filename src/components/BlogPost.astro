@@ -1,5 +1,5 @@
 ---
-import { postPath, postTitle } from '../lib/blog.js'
+import { isSnippet, postPath, postTitle } from '../lib/blog.js'
 import { hasLanguage } from '../lib/language.js'
 import { getPage } from '../lib/pages.js'
 import { t } from '../lib/translate.js'
@@ -7,12 +7,16 @@ import Layout from '../layouts/Default.astro'
 import AiBadge from './AiBadge.astro'
 import LanguageContent from './LanguageContent.astro'
 import OutOfDateWarning from './OutOfDateWarning.astro'
+import PostDate from './PostDate.astro'
+import HeaderAndBreadcrumb from './sections/HeaderAndBreadcrumb.astro'
 import HeaderWithImageAndBreadcrumb from './sections/HeaderWithImageAndBreadcrumb.astro'
 
 const { post, lang = 'en' } = Astro.props
 const title = postTitle(post, lang)
 // The menu item of the blog is the active one.
 const blogPage = await getPage('blog')
+// Snippets have a header without a picture or an author.
+const snippet = isSnippet(post)
 const { Content } = await post.render()
 const otherLang = lang === 'en' ? 'fr' : 'en'
 const other = [{ lang: otherLang, path: await postPath(post, otherLang) }]
@@ -23,11 +27,16 @@ const contentLang = translated ? lang : post.data.lang
 
 <Layout title={title} lang={lang} other={other}>
   <div class="media-wrapper">
-    <HeaderWithImageAndBreadcrumb ids={['home', 'blog']} post={post} page={blogPage} current={title} lang={lang} other={other} />
+    {snippet ? (
+      <HeaderAndBreadcrumb ids={['home', 'snippets']} page={blogPage} current={title} lang={lang} other={other} />
+    ) : (
+      <HeaderWithImageAndBreadcrumb ids={['home', 'blog']} post={post} page={blogPage} current={title} lang={lang} other={other} />
+    )}
 
     <section class="section">
       <div class="container">
         <div class="post-body is-post">
+          {snippet && <p><small><PostDate post={post} lang={lang} /></small></p>}
           <AiBadge ai={post.data.ai?.[contentLang]} lang={lang} />
           <OutOfDateWarning post={post} lang={lang} />
           {contentLang !== lang && <p class="intro">{t('notTranslated', lang)}</p>}

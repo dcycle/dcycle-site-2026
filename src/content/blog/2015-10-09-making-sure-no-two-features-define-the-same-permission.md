@@ -2,7 +2,6 @@
 title: Making sure no two features define the same permission
 translated_title: "S'assurer que deux features ne définissent pas la même permission"
 id: 101
-image: patent-us1886378a
 author: albert
 ai:
   en: 0

@@ -2,7 +2,6 @@
 title: Basic install file for a deployment module
 translated_title: "Fichier install de base pour un module de déploiement"
 id: 65
-image: patent-us1905133a
 author: albert
 ai:
   en: 0

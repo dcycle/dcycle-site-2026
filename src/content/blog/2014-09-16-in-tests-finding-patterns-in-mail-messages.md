@@ -2,7 +2,6 @@
 title: In tests, finding patterns in mail messages
 translated_title: "Dans les tests, trouver des motifs dans les courriels"
 id: 72
-image: patent-us727030a
 author: albert
 ai:
   en: 0

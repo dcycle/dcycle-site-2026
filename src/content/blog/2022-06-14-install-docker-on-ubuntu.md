@@ -2,7 +2,6 @@
 title: Installing Docker and Docker Compose en Ubuntu 20
 translated_title: "Installer Docker et Docker Compose sur Ubuntu 20"
 id: 2022-06-14
-image: patent-us2007a
 author: albert
 ai:
   en: 0

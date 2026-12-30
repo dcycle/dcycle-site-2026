@@ -2,7 +2,6 @@
 title: Using masquerade on user profiles
 translated_title: "Utiliser masquerade dans les profils d'utilisateurs"
 id: 74
-image: patent-us941726a
 author: albert
 ai:
   en: 0

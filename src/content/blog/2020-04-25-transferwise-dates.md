@@ -2,7 +2,6 @@
 title: Making Transferwise CSV import correctly into Google Sheets
 translated_title: "Importer correctement un fichier CSV de Transferwise dans Google Sheets"
 id: a22db44a
-image: patent-us2007a
 author: albert
 ai:
   en: 0

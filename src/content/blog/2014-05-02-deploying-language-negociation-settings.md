@@ -2,7 +2,6 @@
 title: Deploying language negociation settings
 translated_title: "Déployer les paramètres de négociation de langue"
 id: 60
-image: patent-us1886378a
 author: albert
 ai:
   en: 0

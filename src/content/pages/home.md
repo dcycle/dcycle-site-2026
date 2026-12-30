@@ -37,6 +37,8 @@ sections:
 - structure: h2_and_text
 - structure: blog_list
   max: 3
+  tags:
+  - blog
 - structure: link
   to: blog
 - structure: client_list

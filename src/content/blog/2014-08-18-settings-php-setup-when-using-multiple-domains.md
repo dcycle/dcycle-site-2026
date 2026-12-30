@@ -2,7 +2,6 @@
 title: settings.php setup when using multiple domains
 translated_title: "Configuration de settings.php avec plusieurs domaines"
 id: 67
-image: patent-us2007a
 author: albert
 ai:
   en: 0
