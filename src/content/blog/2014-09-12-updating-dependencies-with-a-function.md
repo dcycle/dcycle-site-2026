@@ -2,7 +2,6 @@
 title: Updating dependencies with a function
 translated_title: "Mettre à jour les dépendances avec une fonction"
 id: 70
-image: patent-us5a
 author: albert
 ai:
   en: 0

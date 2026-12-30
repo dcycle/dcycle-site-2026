@@ -2,7 +2,6 @@
 title: Converting an array to PHP code
 translated_title: "Convertir un tableau en code PHP"
 id: 109
-image: patent-us432742a
 author: albert
 ai:
   en: 0

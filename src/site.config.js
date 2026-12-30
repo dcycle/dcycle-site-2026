@@ -36,6 +36,9 @@ const projects = {
 const approach = {
   id: 'approach',
 };
+const snippets = {
+  id: 'snippets',
+};
 const contact = {
   id: 'contact',
   en: {
@@ -62,6 +65,7 @@ export const topMenuButton = contact;
 
 // The links in the footer. They work like the ones of topMenu.
 export const footerMenu = [
+  snippets,
   blog,
   contact,
 ];

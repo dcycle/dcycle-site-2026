@@ -2,7 +2,6 @@
 title: 'arc diff and ERR_CLOSED: This revision has already been closed.'
 translated_title: "arc diff et « ERR_CLOSED: This revision has already been closed. »"
 id: 93
-image: patent-us1886378a
 author: albert
 ai:
   en: 0

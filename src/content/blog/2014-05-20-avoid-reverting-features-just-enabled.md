@@ -2,7 +2,6 @@
 title: Avoid reverting features just enabled
 translated_title: "Éviter de rétablir des features qui viennent d'être activées"
 id: 62
-image: patent-us5a
 author: albert
 ai:
   en: 0

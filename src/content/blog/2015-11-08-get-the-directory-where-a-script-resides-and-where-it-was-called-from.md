@@ -2,7 +2,6 @@
 title: Get the directory where a script resides and where it was called from
 translated_title: "Obtenir le répertoire où se trouve un script et celui d'où il a été appelé"
 id: 104
-image: patent-us1886378a
 author: albert
 ai:
   en: 0

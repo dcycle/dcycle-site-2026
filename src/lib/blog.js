@@ -14,24 +14,30 @@ export async function postPath(post, lang) {
 export const postTitle = (post, lang) =>
   lang === post.data.lang ? post.data.title : post.data.translated_title ?? post.data.title
 
+// Snippets are less important than other posts, so they are displayed more simply.
+export const isSnippet = (post) => post.data.tags.includes('snippet')
+
 // The date is the one in the front matter or, failing that, in the file name.
 export const postDate = (post) => post.data.date ?? new Date(post.id.slice(0, 10))
 
 // The date of a post's update or, failing that, its date.
 export const lastUpdate = (post) => post.data.updated ?? postDate(post)
 
-// Every post, the most recently written or updated first.
-export async function getPosts() {
+// The posts which have at least one of the tags, or every post if there are no
+// tags, the most recently written or updated first.
+export async function getPosts(tags = []) {
   const posts = await getCollection('blog')
   const ids = posts.map((post) => post.data.id)
   const duplicate = ids.find((id, i) => ids.indexOf(id) !== i)
   if (duplicate) {
     throw new Error(`Several files in src/content/blog have the id "${duplicate}".`)
   }
-  return posts.sort(
-    (a, b) =>
-      lastUpdate(b) - lastUpdate(a) || postDate(b) - postDate(a) || b.id.localeCompare(a.id)
-  )
+  return posts
+    .filter(({ data }) => tags.length === 0 || data.tags.some((tag) => tags.includes(tag)))
+    .sort(
+      (a, b) =>
+        lastUpdate(b) - lastUpdate(a) || postDate(b) - postDate(a) || b.id.localeCompare(a.id)
+    )
 }
 
 // Route parameter for a path: no slashes at the beginning or end.

@@ -2,7 +2,6 @@
 title: 'Docker-compose cp'
 translated_title: "Docker-compose cp"
 id: ae67284c
-image: patent-us432742a
 author: albert
 ai:
   en: 0

@@ -2,7 +2,6 @@
 title: Deploy IMCE profile-role setup
 translated_title: "Déployer la configuration profil-rôle d'IMCE"
 id: 59
-image: patent-us1700840a
 author: albert
 ai:
   en: 0

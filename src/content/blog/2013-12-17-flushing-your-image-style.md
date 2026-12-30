@@ -2,7 +2,6 @@
 title: Flushing your image style
 translated_title: "Vider vos styles d'image"
 id: 47
-image: patent-us941726a
 author: albert
 ai:
   en: 0

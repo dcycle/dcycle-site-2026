@@ -2,7 +2,6 @@
 title: Embedding a view and intercepting its output in your code
 translated_title: "Intégrer une vue et intercepter son résultat dans votre code"
 id: 77
-image: patent-us1886378a
 author: albert
 ai:
   en: 0

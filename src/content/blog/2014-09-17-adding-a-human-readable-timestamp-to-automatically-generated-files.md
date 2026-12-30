@@ -2,7 +2,6 @@
 title: Adding a human-readable timestamp to automatically generated files
 translated_title: "Ajouter un horodatage lisible à des fichiers générés automatiquement"
 id: 73
-image: patent-us34363a
 author: albert
 ai:
   en: 0

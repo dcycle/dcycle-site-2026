@@ -2,7 +2,6 @@
 title: Timing the execution of a command-line script
 translated_title: "Mesurer le temps d'exécution d'un script en ligne de commande"
 id: 86
-image: patent-us432742a
 author: albert
 ai:
   en: 0

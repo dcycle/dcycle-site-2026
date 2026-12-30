@@ -1,0 +1,31 @@
+---
+// The titles of blog posts, as a simple list of links. See also "blog_list", which
+// has pictures, dates and excerpts.
+import { z } from 'astro/zod'
+import { withBase } from '../../site.config.js'
+import { getPosts, postPath, postTitle } from '../../lib/blog.js'
+
+export const id = 'blog_list_simple'
+export const args = z.object({
+  max: z.number().int().positive().optional(),
+  tags: z.array(z.string()).default([]),
+})
+export const examples = {
+  max: 10,
+  tags: ['snippet'],
+}
+
+// Both are optional. "tags": only the posts with at least one of them are listed.
+// "max": only that many posts are listed, the most recent first.
+const { max, tags, lang = 'en' } = Astro.props
+const posts = await Promise.all(
+  (await getPosts(tags)).slice(0, max).map(async (post) => ({
+    title: postTitle(post, lang),
+    path: await postPath(post, lang),
+  }))
+)
+---
+
+<ul>
+  {posts.map(({ title, path }) => <li><a href={withBase(path)}>{title}</a></li>)}
+</ul>

@@ -2,7 +2,6 @@
 title: Erasing old builds on Jenkins to free up space
 translated_title: "Effacer les anciennes constructions de Jenkins pour libérer de l'espace"
 id: 57
-image: patent-us1905133a
 author: albert
 ai:
   en: 0

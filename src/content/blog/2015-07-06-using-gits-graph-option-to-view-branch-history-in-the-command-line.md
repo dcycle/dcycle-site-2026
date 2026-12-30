@@ -2,7 +2,6 @@
 title: Using git's --graph option to view branch history in the command line
 translated_title: "Utiliser l'option --graph de git pour voir l'historique des branches en ligne de commande"
 id: 95
-image: patent-us727030a
 author: albert
 ai:
   en: 0

@@ -2,7 +2,6 @@
 title: Detecting overridden features in an automated test
 translated_title: "Détecter les features modifiées (overridden) dans un test automatisé"
 id: 102
-image: patent-us941726a
 author: albert
 ai:
   en: 0
