@@ -1,8 +1,12 @@
 ---
 title: Installing an evaluation version of Phabricator
 translated_title: "Installer une version d'évaluation de Phabricator"
-author: admin
 id: 79
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1417541158
 tags:
   - blog

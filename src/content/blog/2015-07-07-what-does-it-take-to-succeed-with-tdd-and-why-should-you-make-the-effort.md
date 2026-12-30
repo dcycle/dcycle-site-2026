@@ -1,8 +1,12 @@
 ---
 title: What does it take to succeed with TDD, and why should you make the effort?
 translated_title: "Que faut-il pour réussir le TDD, et pourquoi faire l'effort?"
-author: admin
 id: 97
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1436289626
 tags:
   - blog

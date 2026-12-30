@@ -1,8 +1,12 @@
 ---
 title: Using Gerrit to review a change to your code
 translated_title: "Utiliser Gerrit pour réviser un changement à votre code"
-author: admin
 id: 85
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1417702518
 tags:
   - blog

@@ -1,8 +1,12 @@
 ---
 title:  "PHP and Apache (or Nginx) in separate Docker containers using Docker Compose"
 translated_title: "PHP et Apache (ou Nginx) dans des conteneurs Docker séparés avec Docker Compose"
-author: admin
 id: 2022-03-25
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2022-03-25/php-apache-different-containers/

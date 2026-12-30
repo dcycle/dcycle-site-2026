@@ -1,8 +1,12 @@
 ---
 title: 'Drupal and Docker: Creating a new Docker image based on an existing image'
 translated_title: "Drupal et Docker : créer une nouvelle image Docker à partir d'une image existante"
-author: admin
 id: 89
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1423492015
 tags:
   - blog

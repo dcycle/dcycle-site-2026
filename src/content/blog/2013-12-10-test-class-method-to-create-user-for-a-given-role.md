@@ -2,6 +2,11 @@
 title: Test class method to create user for a given role
 translated_title: "Méthode de classe de test pour créer un utilisateur ayant un rôle donné"
 id: 45
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1386714162
 tags:
   - snippet

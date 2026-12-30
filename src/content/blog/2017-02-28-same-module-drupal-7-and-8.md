@@ -1,8 +1,12 @@
 ---
 title: Can the exact same module code run on Drupal 7 and 8?
 translated_title: "Le même code de module peut-il fonctionner sur Drupal 7 et 8?"
-author: admin
 id: 7b285da4
+image: patent-us1905133a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - planet
   - blog

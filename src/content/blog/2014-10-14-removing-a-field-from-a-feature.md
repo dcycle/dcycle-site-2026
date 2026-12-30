@@ -1,8 +1,12 @@
 ---
 title: Removing a field from a feature
 translated_title: "Retirer un champ d'une feature"
-author: admin
 id: 75
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1413318263
 tags:
   - snippet

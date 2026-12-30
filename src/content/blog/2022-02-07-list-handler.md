@@ -1,8 +1,12 @@
 ---
 title:  "Altering a list view in drupal, using an example with Webform"
 translated_title: "Modifier une vue de liste dans Drupal, avec un exemple utilisant Webform"
-author: admin
 id: 2022-02-07
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
   - planet

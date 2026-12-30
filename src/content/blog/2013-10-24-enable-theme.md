@@ -2,6 +2,11 @@
 title: Enable theme
 translated_title: "Activer un thème"
 id: 31
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1382646771
 tags:
   - snippet

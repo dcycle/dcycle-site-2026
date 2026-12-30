@@ -6,6 +6,11 @@ tags:
   - blog
   - planet
 id: 2018-10-27
+image: patent-us1905133a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2018-10-27/local-https-docker-compose/
 redirect_from:
   - /blog/2018-10-27/

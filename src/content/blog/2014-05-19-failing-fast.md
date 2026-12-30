@@ -2,6 +2,11 @@
 title: Failing fast
 translated_title: "Échouer rapidement"
 id: 61
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1400504659
 tags:
   - snippet

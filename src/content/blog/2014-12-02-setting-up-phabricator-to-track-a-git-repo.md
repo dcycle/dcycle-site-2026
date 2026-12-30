@@ -1,8 +1,12 @@
 ---
 title: Setting up Phabricator to track a git repo
 translated_title: "Configurer Phabricator pour suivre un dépôt git"
-author: admin
 id: 80
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1417546235
 tags:
   - blog

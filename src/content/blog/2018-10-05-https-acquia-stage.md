@@ -6,6 +6,11 @@ tags:
   - blog
   - planet
 id: 2018-10-05
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2018-10-05/https-acquia-stage/
 redirect_from:
   - /blog/2018-10-05/

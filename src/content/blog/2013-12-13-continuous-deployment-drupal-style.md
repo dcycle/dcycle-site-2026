@@ -2,6 +2,11 @@
 title: Continuous deployment, Drupal style
 translated_title: "Le déploiement continu, à la Drupal"
 id: 46
+image: patent-us34363a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1386978624
 tags:
   - blog

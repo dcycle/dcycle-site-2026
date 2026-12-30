@@ -11,9 +11,9 @@ export const examples = {
 }
 
 // "ids" are the parent pages, in order. "parent" is an optional last parent
-// which is not a page, with its title and path. "current" is the title of the page
-// being viewed, which is always added at the end.
-const { ids, parent, current, lang = 'en' } = Astro.props
+// which is not a page, with its title and path. The page being viewed is not
+// included, because its title is already displayed on the page.
+const { ids, parent, lang = 'en' } = Astro.props
 const parents = await Promise.all(ids.map((id) => getPage(id)))
 ---
 
@@ -23,6 +23,5 @@ const parents = await Promise.all(ids.map((id) => getPage(id)))
       <li><a href={withBase(data.path[lang])}>{data.title[lang]}</a></li>
     ))}
     {parent && <li><a href={withBase(parent.path)}>{parent.title}</a></li>}
-    <li class="is-active"><span aria-current="page">{current}</span></li>
   </ul>
 </nav>

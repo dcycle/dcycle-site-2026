@@ -3,7 +3,11 @@ title: "Playwright and Docker"
 translated_title: "Playwright et Docker"
 date: 2026-05-04T00:00:00.003Z
 id: 2026-05-04
-author: admin
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2026-05-04/playwright-docker/

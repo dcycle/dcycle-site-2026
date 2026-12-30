@@ -4,7 +4,11 @@ title: "GTM et les cookies sur les sous-domaines"
 translated_title: "GTM and cookies on subdomains"
 date: 2024-06-19T14:43:30.853Z
 id: 2024-06-19
-author: admin
+image: patent-us1886378a
+author: albert
+ai:
+  en: "AI translation of a non-AI text"
+  fr: 0
 tags:
   - blog
 permalink: /blog/2024-06-19/gtm-sous-domaines/

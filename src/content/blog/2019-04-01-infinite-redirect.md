@@ -5,6 +5,11 @@ date:   2019-04-01
 tags:
   - snippet
 id: 2019-04-01
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2019-04-01/simulate-infinite-redirect/
 redirect_from:
   - /blog/2019-04-01/

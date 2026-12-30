@@ -2,6 +2,11 @@
 title: A typical update script
 translated_title: "Un script de mise à jour typique"
 id: 26
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1379601066
 permalink: /blog/typical-update-script/
 redirect_from:

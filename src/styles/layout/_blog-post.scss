@@ -69,3 +69,55 @@
         max-width: 100%;
     }
 }
+
+//The text of blog posts: larger than on other pages, in a narrower column
+.media-wrapper .post-body.is-post {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 20px 0;
+
+    .blog-content {
+        font-size: 1.35rem;
+        line-height: 1.6;
+
+        p {
+            font-size: inherit;
+        }
+
+        h1, h2 {
+            font-size: 2rem;
+        }
+
+        h3 {
+            font-size: 1.7rem;
+        }
+
+        h4, h5, h6 {
+            font-size: 1.45rem;
+        }
+
+        pre {
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            font-size: 1.15rem;
+
+            h1, h2 {
+                font-size: 1.6rem;
+            }
+
+            h3 {
+                font-size: 1.4rem;
+            }
+
+            h4, h5, h6 {
+                font-size: 1.2rem;
+            }
+
+            pre {
+                font-size: .875rem;
+            }
+        }
+    }
+}

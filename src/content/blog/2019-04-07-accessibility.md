@@ -6,6 +6,11 @@ tags:
   - blog
   - planet
 id: 2019-04-07
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2019-04-07/accessibility/
 redirect_from:
   - /blog/2019-04-07/

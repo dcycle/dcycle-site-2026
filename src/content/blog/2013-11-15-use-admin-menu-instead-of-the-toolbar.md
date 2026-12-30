@@ -2,6 +2,11 @@
 title: Use admin menu instead of the toolbar
 translated_title: "Utiliser admin menu au lieu de la barre d'outils"
 id: 41
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1384547253
 tags:
   - snippet

@@ -2,6 +2,11 @@
 title: Do not clone the database
 translated_title: "Ne clonez pas la base de données"
 id: 48
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1389121643
 tags:
   - blog

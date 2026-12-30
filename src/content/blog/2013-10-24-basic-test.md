@@ -2,6 +2,11 @@
 title: Basic test
 translated_title: "Test de base"
 id: 30
+image: patent-us34363a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1382646579
 tags:
   - snippet

@@ -6,6 +6,11 @@ tags:
   - blog
   - planet
 id: 2018-04-07
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2018-04-07/fast-local-d8-core-patch-dev-testing/
 redirect_from:
   - /blog/2018-04-07/

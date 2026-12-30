@@ -4,7 +4,11 @@ title: "C'est quoi once() et context dans le Javascript Drupal"
 translated_title: "What are once() and context in Drupal JavaScript?"
 date: 2024-09-08T14:43:30.853Z
 id: 2024-09-08
-author: admin
+image: patent-us1700840a
+author: albert
+ai:
+  en: "AI translation of a non-AI text"
+  fr: 0
 tags:
   - blog
 permalink: /blog/2024-09-08/once-context-javascript-drupal/

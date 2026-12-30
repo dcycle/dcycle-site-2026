@@ -2,6 +2,11 @@
 title: Solving The document could not be autosaved. The file name is invalid. on macOS
 translated_title: "Résoudre « The document could not be autosaved. The file name is invalid. » sur macOS"
 id: 2f690fca
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - snippet
 permalink: /blog/2f690fca/could-not-save/

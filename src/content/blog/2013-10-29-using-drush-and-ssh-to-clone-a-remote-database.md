@@ -2,6 +2,11 @@
 title: Using Drush and SSH to clone a remote database
 translated_title: "Utiliser Drush et SSH pour cloner une base de données distante"
 id: 33
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1383067646
 tags:
   - blog

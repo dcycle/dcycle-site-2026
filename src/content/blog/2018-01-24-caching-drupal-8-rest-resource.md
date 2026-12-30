@@ -6,6 +6,11 @@ tags:
   - planet
   - blog
 id: 2018-01-24
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2018-01-24/caching-drupal-8-rest-resource/
 redirect_from:
   - /blog/2018-01-24/

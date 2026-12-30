@@ -1,8 +1,12 @@
 ---
 title: 'Installing Docker and Docker-compose on Ubuntu 16'
 translated_title: "Installer Docker et Docker-compose sur Ubuntu 16"
-author: admin
 id: dbab31ca
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - snippet
 permalink: /blog/dbab31ca/install-docker-ubuntu/

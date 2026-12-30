@@ -2,6 +2,11 @@
 title: 'Simpletest Turbo: how I almost quadrupled the speed of my tests'
 translated_title: "Simpletest Turbo : comment j'ai presque quadruplé la vitesse de mes tests"
 id: 58
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1398194111
 tags:
   - blog

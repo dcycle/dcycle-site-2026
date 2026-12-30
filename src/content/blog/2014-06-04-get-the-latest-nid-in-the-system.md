@@ -2,6 +2,11 @@
 title: Get the latest NID in the system
 translated_title: "Obtenir le dernier NID du système"
 id: 64
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1401889695
 tags:
   - snippet

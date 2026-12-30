@@ -1,8 +1,12 @@
 ---
 title: 'arc diff and ERR_CLOSED: This revision has already been closed.'
 translated_title: "arc diff et « ERR_CLOSED: This revision has already been closed. »"
-author: admin
 id: 93
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1426016613
 tags:
   - snippet

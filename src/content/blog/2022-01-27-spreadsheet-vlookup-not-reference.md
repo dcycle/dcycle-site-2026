@@ -1,8 +1,12 @@
 ---
 title:  "In a spreadsheet, do not reference a cell calculated using UNIQUE() or FILTER()"
 translated_title: "Dans une feuille de calcul, ne faites pas référence à une cellule calculée avec UNIQUE() ou FILTER()"
-author: admin
 id: 2022-01-27
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2022-01-27/spreadsheet-reference-unique-fiter/

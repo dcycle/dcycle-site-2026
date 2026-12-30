@@ -1,8 +1,12 @@
 ---
 title: An approach to code-driven development in Drupal 8
 translated_title: "Une approche du développement piloté par le code dans Drupal 8"
-author: admin
 id: 68
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1410380934
 tags:
   - blog

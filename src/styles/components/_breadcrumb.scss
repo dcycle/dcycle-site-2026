@@ -16,14 +16,13 @@
         }
     }
 
-    //Current page
-    li.is-active span {
-        color: $white;
-        font-weight: 600;
-        padding: 0 .75em;
+    //A ">" after each page, instead of Bulma's "/" between them
+    li + li::before {
+        content: none;
     }
 
-    li + li::before {
+    li::after {
+        content: '>';
         color: $white;
         opacity: 0.4;
     }

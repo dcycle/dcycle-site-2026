@@ -2,6 +2,11 @@
 title: Test your sad path first
 translated_title: "Testez d'abord votre chemin malheureux"
 id: 63
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1400863194
 tags:
   - blog

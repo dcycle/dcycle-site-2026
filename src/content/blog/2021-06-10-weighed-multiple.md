@@ -1,8 +1,12 @@
 ---
 title:  "Weighted average is bad; weighted average from multiple sources is worse"
 translated_title: "La moyenne pondérée, c'est mauvais; la moyenne pondérée à partir de plusieurs sources, c'est pire"
-author: admin
 id: 2021-06-10
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2021-06-10/weighed/

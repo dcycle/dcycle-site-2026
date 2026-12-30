@@ -1,8 +1,12 @@
 ---
 title:  "Translating a Drupal user interface (PHP and Javascript): a workflow"
 translated_title: "Traduire une interface utilisateur Drupal (PHP et Javascript) : un flux de travail"
-author: admin
 id: 2022-02-27
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
   - planet

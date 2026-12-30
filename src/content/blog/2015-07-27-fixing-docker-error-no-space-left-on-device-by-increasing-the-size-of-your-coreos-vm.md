@@ -2,8 +2,12 @@
 title: 'Fixing "Docker error : no space left on device" by increasing the size of
   your CoreOS VM'
 translated_title: "Corriger « Docker error : no space left on device » en augmentant la taille de votre machine virtuelle CoreOS"
-author: admin
 id: 99
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1437961285
 tags:
   - blog

@@ -1,8 +1,12 @@
 ---
 title: Setting up Gerrit on CentOS for evaluation
 translated_title: "Installer Gerrit sur CentOS pour l'évaluer"
-author: admin
 id: 82
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1417556376
 tags:
   - blog

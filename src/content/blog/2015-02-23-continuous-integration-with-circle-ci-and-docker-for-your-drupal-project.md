@@ -1,8 +1,12 @@
 ---
 title: Continuous integration with Circle CI and Docker for your Drupal project
 translated_title: "Intégration continue avec Circle CI et Docker pour votre projet Drupal"
-author: admin
 id: 92
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1424728709
 tags:
   - blog

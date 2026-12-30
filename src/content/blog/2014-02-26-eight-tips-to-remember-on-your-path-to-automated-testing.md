@@ -2,6 +2,11 @@
 title: Eight tips to remember on your path to automated testing
 translated_title: "Huit conseils à retenir sur la voie des tests automatisés"
 id: 52
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1393430169
 tags:
   - blog

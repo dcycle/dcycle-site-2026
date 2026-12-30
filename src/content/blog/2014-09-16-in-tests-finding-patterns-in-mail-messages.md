@@ -1,8 +1,12 @@
 ---
 title: In tests, finding patterns in mail messages
 translated_title: "Dans les tests, trouver des motifs dans les courriels"
-author: admin
 id: 72
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1410886916
 tags:
   - snippet

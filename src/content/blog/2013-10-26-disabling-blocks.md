@@ -2,6 +2,11 @@
 title: Disabling Blocks
 translated_title: "Désactiver des blocs"
 id: 32
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1382788207
 tags:
   - snippet

@@ -1,8 +1,12 @@
 ---
 title: Cleaning up after a failed bash script
 translated_title: "Faire le ménage après l'échec d'un script bash"
-author: admin
 id: 108
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1455314411
 tags:
   - snippet

@@ -6,6 +6,11 @@ tags:
   - planet
   - blog
 id: 2017-12-18
+image: patent-us1905133a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2017-12-18/migrating-webforms-drupal7-to-drupal8/
 redirect_from:
   - /blog/2017-12-18/

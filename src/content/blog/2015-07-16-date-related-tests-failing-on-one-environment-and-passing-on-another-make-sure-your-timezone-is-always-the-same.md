@@ -2,8 +2,12 @@
 title: Date-related tests failing on one environment and passing on another? Make
   sure your timezone is always the same
 translated_title: "Des tests liés aux dates échouent dans un environnement et réussissent dans un autre? Assurez-vous que votre fuseau horaire est toujours le même"
-author: admin
 id: 98
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1437063892
 tags:
   - blog

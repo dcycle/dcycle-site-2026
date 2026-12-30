@@ -4,6 +4,11 @@ title: Écouter des fichiers de musique de votre Mac sur votre téléphone Andro
 translated_title: "Listening to music files from your Mac on your Android phone"
 date: 2019-12-03T14:27:32.381Z
 id: 2019-12-03
+image: patent-us34363a
+author: albert
+ai:
+  en: "AI translation of a non-AI text"
+  fr: 0
 tags:
   - blog
 permalink: /blog/2019-12-03/musique-mac-android/

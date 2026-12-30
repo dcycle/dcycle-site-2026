@@ -1,8 +1,12 @@
 ---
 title:  "hook_update_N(), a powerful and dangerous tool to use sparingly"
 translated_title: "hook_update_N(), un outil puissant et dangereux à utiliser avec parcimonie"
-author: admin
 id: 2021-01-29
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
   - planet

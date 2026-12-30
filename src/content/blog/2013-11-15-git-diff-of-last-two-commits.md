@@ -2,6 +2,11 @@
 title: Git diff of last two commits
 translated_title: "Git diff des deux derniers commits"
 id: 39
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1384529957
 permalink: /blog/39/git-diff-last-two-commits/
 redirect_from:

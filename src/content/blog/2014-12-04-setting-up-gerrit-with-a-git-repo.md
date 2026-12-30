@@ -1,8 +1,12 @@
 ---
 title: Setting up Gerrit with a git repo
 translated_title: "Configurer Gerrit avec un dépôt git"
-author: admin
 id: 84
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1417701225
 tags:
   - blog

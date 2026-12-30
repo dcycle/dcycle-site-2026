@@ -2,6 +2,11 @@
 title: Deploying Letsencrypt with Docker-Compose
 translated_title: "Déployer Letsencrypt avec Docker-Compose"
 id: 7f3ea9e1
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/7f3ea9e1/letsencrypt-docker-compose/

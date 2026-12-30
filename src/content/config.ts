@@ -71,6 +71,15 @@ const blog = defineCollection({
     // When the post was last brought up to date.
     updated: z.date().optional(),
     tags: z.array(z.string()).default([]),
+    // The id of an image in ./src/content/images.
+    image: z.string().optional(),
+    // The id of a person in ./src/content/people.
+    author: z.string().optional(),
+    // How much of each language is made by AI: 0, or an explanation.
+    ai: z.object({
+      en: z.union([z.number(), z.string()]),
+      fr: z.union([z.number(), z.string()]),
+    }).optional(),
     // Address on the old blog; its last part is used in the new address.
     permalink: path,
     // Other old addresses, which redirect to the post.
@@ -94,4 +103,35 @@ const tutorials = defineCollection({
   }),
 });
 
-export const collections = { projects, pages, studies, blog, tutorials };
+// Each markdown file in ./src/content/images describes an image. Only the front
+// matter is used.
+const images = defineCollection({
+  type: 'content',
+  schema: z.object({
+    // Used by other content, such as blog posts, to refer to the image.
+    id: z.string(),
+    ai: z.number().optional(),
+    // An address, or text such as the name of the photographer.
+    source: z.string().optional(),
+    license: z.string().optional(),
+    description: translated,
+    date: z.date().optional(),
+    // From the root of the project. Astro makes a smaller version for the site.
+    file: z.string().startsWith('src/assets/images/'),
+  }),
+});
+
+// Each markdown file in ./src/content/people is a person. Only the front matter
+// is used.
+const people = defineCollection({
+  type: 'content',
+  schema: z.object({
+    // Used by blog posts to refer to their author.
+    id: z.string(),
+    name: z.string(),
+    // The id of an image in ./src/content/images.
+    picture: z.string(),
+  }),
+});
+
+export const collections = { projects, pages, studies, blog, tutorials, images, people };

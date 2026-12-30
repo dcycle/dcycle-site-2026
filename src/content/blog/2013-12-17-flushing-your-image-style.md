@@ -2,6 +2,11 @@
 title: Flushing your image style
 translated_title: "Vider vos styles d'image"
 id: 47
+image: patent-us941726a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1387303332
 tags:
   - snippet

@@ -5,6 +5,11 @@ date:   2016-09-30
 tags:
   - blog
 id: 2016-09-30
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 permalink: /blog/2016-09-30/migrating-drupal-jekyll/
 redirect_from:
   - /blog/2016-09-30/

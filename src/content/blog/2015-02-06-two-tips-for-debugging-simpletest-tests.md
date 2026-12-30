@@ -1,8 +1,12 @@
 ---
 title: Two tips for debugging Simpletest tests
 translated_title: "Deux conseils pour déboguer des tests Simpletest"
-author: admin
 id: 88
+image: patent-us1905133a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1423234378
 tags:
   - blog

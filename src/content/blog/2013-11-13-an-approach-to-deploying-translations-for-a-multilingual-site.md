@@ -2,6 +2,11 @@
 title: An approach to deploying translations for a multilingual site
 translated_title: "Une approche pour déployer les traductions d'un site multilingue"
 id: 28
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1384365195
 tags:
   - blog

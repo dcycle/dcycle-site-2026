@@ -1,8 +1,12 @@
 ---
 title: Rebasing in Git (squashing commits)
 translated_title: "Rebase dans Git (regrouper des commits)"
-author: admin
 id: 90
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1424203011
 tags:
   - blog

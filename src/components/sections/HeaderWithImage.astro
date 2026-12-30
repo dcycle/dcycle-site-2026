@@ -1,15 +1,23 @@
 ---
 // A title and its author, with a picture on the right. Only for the first section of a page: it has the menu
 // and replaces the usual title.
-import { withBase } from '../../site.config.js'
+import { Image } from 'astro:assets'
+import { getImageById } from '../../lib/images.js'
+import { getPersonById } from '../../lib/people.js'
+import { t } from '../../lib/translate.js'
+import AuthorPhoto from '../AuthorPhoto.astro'
 import Navbar from '../Navbar.astro'
 import NavbarClone from '../NavbarClone.astro'
+import PostDate from '../PostDate.astro'
 
 export const id = 'header_with_image'
 export const fullWidth = true
 export const isHeader = true
 
-const { page, other = [], lang = 'en' } = Astro.props
+// "title" and "post" are given by blog posts. Without them, examples are displayed.
+const { post, page, title = 'What is Cryptomining ?', other = [], lang = 'en' } = Astro.props
+const image = await getImageById(post?.data.image ?? 'patent-us37165', lang)
+const author = await getPersonById(post?.data.author ?? 'albert', lang)
 ---
 
 <div class="media-wrapper">
@@ -28,23 +36,22 @@ const { page, other = [], lang = 'en' } = Astro.props
         <div class="columns is-vcentered">
           <!-- Landing page Title -->
           <div class="column is-5 is-offset-1 post-caption">
+            <slot name="above-line" />
             <div class="divider"></div>
-            <h1 class="title is-2 is-light is-semibold is-spaced main-title">What is Cryptomining ?</h1>
+            <h1 class="title is-2 is-light is-semibold is-spaced main-title">{title}</h1>
 
             <div class="author-block">
-              <div class="image is-32x32">
-                <img src={withBase('/img/team/sandra.jpg')} alt="" />
-              </div>
+              <AuthorPhoto person={author} />
               <div class="author-name">
-                <span>by Sandra Bernard</span>
-                <span><small>in</small> Cryptomining<small>, March 28th</small> </span>
+                <span>{t('by', lang)} {author.name}</span>
+                {post && <span><small><PostDate post={post} lang={lang} /></small></span>}
               </div>
             </div>
           </div>
           <!-- Hero image -->
           <div class="column is-5">
             <figure class="image">
-              <img class="blog-featured" src={withBase('/img/media/post3.svg')} alt="" />
+              <Image class="blog-featured" src={image.src} alt="" format="avif" quality={50} loading="eager" />
 
               <a
                 x-data="initLike()"

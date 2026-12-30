@@ -1,8 +1,12 @@
 ---
 title: Compass Sass to CSS using Docker
 translated_title: "De Compass Sass à CSS avec Docker"
-author: admin
 id: 107
+image: patent-us727030a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1455036703
 tags:
   - blog

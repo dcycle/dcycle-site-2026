@@ -1,8 +1,12 @@
 ---
 title: Traccar fleet management software evaluation
 translated_title: "Évaluation du logiciel de gestion de flotte Traccar"
-author: admin
 id: 2020-11-05
+image: patent-us2007a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2020-11-05/evaluating-traccar/

@@ -3,7 +3,11 @@ title: "Ddev, Drupal and Playwright"
 translated_title: "Ddev, Drupal et Playwright"
 date: 2026-04-23T00:00:00.003Z
 id: 2026-04-23
-author: admin
+image: patent-us5a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2026-04-23/ddev-drupal-playwright/

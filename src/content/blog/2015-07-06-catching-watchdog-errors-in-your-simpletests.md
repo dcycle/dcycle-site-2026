@@ -1,8 +1,12 @@
 ---
 title: Catching watchdog errors in your Simpletests
 translated_title: "Détecter les erreurs watchdog dans vos Simpletests"
-author: admin
 id: 96
+image: patent-us432742a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1436205896
 tags:
   - blog

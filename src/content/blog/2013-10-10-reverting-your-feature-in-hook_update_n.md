@@ -2,6 +2,11 @@
 title: Reverting your feature in hook_update_n
 translated_title: "Rétablir votre feature dans hook_update_n"
 id: 29
+image: patent-us1886378a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1381432440
 permalink: /blog/reverting-your-feature-hookupdaten/
 redirect_from:

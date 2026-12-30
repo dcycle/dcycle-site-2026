@@ -3,7 +3,11 @@ title: "Is it worth the hassle to convert currencies with a limit price, or is i
 translated_title: "Vaut-il la peine de convertir des devises avec un prix limite, ou vaut-il mieux utiliser le prix au comptant?"
 date: 2023-06-16T14:43:30.853Z
 id: 2023-06-16
-author: admin
+image: patent-us1700840a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 tags:
   - blog
 permalink: /blog/2023-06-16/market-vs-limit-price-worth-it/

@@ -1,8 +1,12 @@
 ---
 title: A quick intro to Docker for a Drupal project
 translated_title: "Une brève introduction à Docker pour un projet Drupal"
-author: admin
 id: 91
+image: patent-us37165
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1424271955
 tags:
   - blog

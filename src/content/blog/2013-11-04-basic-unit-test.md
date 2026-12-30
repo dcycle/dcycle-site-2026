@@ -2,6 +2,11 @@
 title: Basic Unit test
 translated_title: "Test unitaire de base"
 id: 37
+image: patent-us1905133a
+author: albert
+ai:
+  en: 0
+  fr: "Traduction IA d'un texte non-IA"
 created: 1383583055
 tags:
   - snippet

@@ -1,0 +1,12 @@
+---
+// The small round photo of an author, for the blocks with the class
+// "author-block". The name is next to it, so the photo needs no description.
+import { Image } from 'astro:assets'
+
+// "person" comes from getPersonById().
+const { person } = Astro.props
+---
+
+<div class="image is-32x32">
+  <Image src={person.picture.src} alt="" width={96} format="avif" quality={50} />
+</div>
