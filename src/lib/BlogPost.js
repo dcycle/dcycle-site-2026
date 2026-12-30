@@ -29,6 +29,13 @@ export class BlogPost extends Content {
     return formatDate(postDate(this.content), lang)
   }
 
+  // What the badge says about AI, for the language in which the post is displayed:
+  // see AiBadge.astro.
+  ai(lang) {
+    const { body, data } = this.content
+    return data.ai?.[hasLanguage(body, lang) ? lang : data.lang]
+  }
+
   // The person whose id is in the front matter, if any: see people.js.
   async author(lang) {
     const { author } = this.content.data

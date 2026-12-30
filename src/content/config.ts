@@ -75,10 +75,11 @@ const blog = defineCollection({
     image: z.string().optional(),
     // The id of a person in ./src/content/people.
     author: z.string().optional(),
-    // How much of each language is made by AI: 0, or an explanation.
+    // Displayed in a badge, for each language: 0 if the text is not made by AI, or an
+    // explanation.
     ai: z.object({
-      en: z.union([z.number(), z.string()]),
-      fr: z.union([z.number(), z.string()]),
+      en: z.union([z.literal(0), z.string()]),
+      fr: z.union([z.literal(0), z.string()]),
     }).optional(),
     // Address on the old blog; its last part is used in the new address.
     permalink: path,

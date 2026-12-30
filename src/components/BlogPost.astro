@@ -4,6 +4,7 @@ import { hasLanguage } from '../lib/language.js'
 import { getPage } from '../lib/pages.js'
 import { t } from '../lib/translate.js'
 import Layout from '../layouts/Default.astro'
+import AiBadge from './AiBadge.astro'
 import LanguageContent from './LanguageContent.astro'
 import OutOfDateWarning from './OutOfDateWarning.astro'
 import HeaderWithImageAndBreadcrumb from './sections/HeaderWithImageAndBreadcrumb.astro'
@@ -27,6 +28,7 @@ const contentLang = translated ? lang : post.data.lang
     <section class="section">
       <div class="container">
         <div class="post-body is-post">
+          <AiBadge ai={post.data.ai?.[contentLang]} lang={lang} />
           <OutOfDateWarning post={post} lang={lang} />
           {contentLang !== lang && <p class="intro">{t('notTranslated', lang)}</p>}
           <div class="content blog-content" lang={contentLang}>
