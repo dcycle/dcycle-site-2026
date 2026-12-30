@@ -32,21 +32,36 @@ export async function resolveMenu(menu, lang) {
   )
 }
 
+// The addresses, in each language, to which a page with "redirect_to" redirects.
+async function redirectPaths(page) {
+  const target = await getPage(page.data.redirect_to)
+  if (target.data.redirect_to) {
+    throw new Error(`src/content/pages/${page.id} redirects to "${target.data.id}", which is itself a redirect.`)
+  }
+  return target.data.path
+}
+
 // One route per page in ./src/content/pages and per language, except for pages
 // which have their own file in ./src/pages; and the redirects from the old blog's
 // addresses.
 export async function getPageStaticPaths() {
   const pages = await getPages()
-  return pages
-    .filter((page) => !page.data.custom_route)
-    .flatMap((page) => [
-      ...Object.entries(page.data.path).map(([lang, path]) => ({
-        params: { path: path.replace(/^\/+|\/+$/g, '') || undefined },
-        props: { page, lang },
-      })),
-      ...page.data.redirect_from.map((path) => ({
-        params: { path: path.replace(/^\/+|\/+$/g, '') },
-        props: { redirectTo: page.data.path.en },
-      })),
-    ])
+  const routes = await Promise.all(
+    pages
+      .filter((page) => !page.data.custom_route)
+      .map(async (page) => {
+        const redirects = page.data.redirect_to && (await redirectPaths(page))
+        return [
+          ...Object.entries(page.data.path).map(([lang, path]) => ({
+            params: { path: path.replace(/^\/+|\/+$/g, '') || undefined },
+            props: redirects ? { redirectTo: redirects[lang] } : { page, lang },
+          })),
+          ...page.data.redirect_from.map((path) => ({
+            params: { path: path.replace(/^\/+|\/+$/g, '') },
+            props: { redirectTo: (redirects || page.data.path).en },
+          })),
+        ]
+      })
+  )
+  return routes.flat()
 }

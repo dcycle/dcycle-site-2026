@@ -40,6 +40,9 @@ const pages = defineCollection({
     ai: ai.optional(),
     // Addresses on the old blog, which redirect to the page in English.
     redirect_from: z.array(path).default([]),
+    // The id of another page. If it is set, everything else in this page is
+    // ignored, and its addresses redirect to that page in the same language.
+    redirect_to: z.string().optional(),
     sections: z.array(section).default([]),
     // True if the page has its own file in ./src/pages, like the homepage.
     custom_route: z.boolean().default(false),
