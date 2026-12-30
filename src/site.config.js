@@ -39,16 +39,11 @@ const approach = {
 const snippets = {
   id: 'snippets',
 };
+const about = {
+  id: 'about',
+};
 const contact = {
   id: 'contact',
-  en: {
-    name: 'Contact',
-    path: 'https://blog.dcycle.com/contact/'
-  },
-  fr: {
-    name: 'Contact',
-    path: 'https://blog.dcycle.com/contact/'
-  },
 };
 
 // The id is the one of a page in ./src/content/pages, and is used to highlight
@@ -58,6 +53,7 @@ export const topMenu = [
   projects,
   approach,
   blog,
+  about,
 ];
 
 // The button at the end of the top menu.

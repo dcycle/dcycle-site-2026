@@ -1,13 +1,16 @@
 ---
 // "text" is markdown and can contain HTML. In the front matter, write it after
-// "|" (for example "en: |") if it has several paragraphs or a list.
+// "|" (for example "en: |") if it has several paragraphs or a list. "image" is
+// optional: the id of an image in ./src/content/images, displayed above the text.
+import { Image } from 'astro:assets'
 import { z } from 'astro/zod'
 import { createMarkdownProcessor } from '@astrojs/markdown-remark'
+import { getImageById } from '../../lib/images.js'
 import { translated } from '../../lib/schema.js'
 import LanguageContent from '../LanguageContent.astro'
 
 export const id = 'intro_text'
-export const args = z.object({ text: translated })
+export const args = z.object({ text: translated, image: z.string().optional() })
 export const examples = {
   text: {
     en: 'This is an introduction, with some **bold text** and [a link](/en/blog).',
@@ -15,12 +18,16 @@ export const examples = {
   },
 }
 
-const { text, lang = 'en' } = Astro.props
+const { text, image: imageId, lang = 'en' } = Astro.props
+const image = imageId && (await getImageById(imageId, lang))
+// Twice the width of the text, for high-resolution screens.
+const width = image && Math.min(2200, image.src.width)
 const processor = await createMarkdownProcessor()
 const { code } = await processor.render(text[lang])
 ---
 
 <div class="content blog-content intro-text">
+  {image && <Image src={image.src} width={width} alt={image.alt} format="avif" quality={50} class="intro-image" />}
   <LanguageContent lang={lang}><Fragment set:html={code} /></LanguageContent>
 </div>
 
@@ -29,5 +36,9 @@ const { code } = await processor.render(text[lang])
      section often has all the text of the page. */
   :global(.landing-section) .intro-text {
     font-size: 1.5rem;
+  }
+  /* As transparent as the paragraphs of these pages. */
+  .intro-image {
+    opacity: 0.7;
   }
 </style>

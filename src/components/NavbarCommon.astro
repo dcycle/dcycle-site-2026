@@ -13,6 +13,7 @@ const {
   signupClass = 'navbar-item',
 } = Astro.props
 const menuItems = await resolveMenu(topMenu, lang)
+const [button] = await resolveMenu([topMenuButton], lang)
 ---
 
 <div class="container">
@@ -56,8 +57,8 @@ const menuItems = await resolveMenu(topMenu, lang)
       ))}
       <!-- Button -->
       <div class={signupClass}>
-        <a href={withBase(topMenuButton[lang].path)} class="button k-button k-primary raised has-gradient slanted">
-          <span class="text">{topMenuButton[lang].name}</span>
+        <a href={withBase(button.path)} class="button k-button k-primary raised has-gradient slanted">
+          <span class="text">{button.name}</span>
           <span class="front-gradient"></span>
         </a>
       </div>

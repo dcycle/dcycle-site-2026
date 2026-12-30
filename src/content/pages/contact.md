@@ -9,28 +9,22 @@ path:
 redirect_from:
   - /contact
 sections:
-- structure: breadcrumb
+- structure: header_and_breadcrumb
   ids: ['home']
-- structure: body
-- structure: contact_form
+  title: 
+    en: Contact Us
+    fr: Contactez-nous
+- structure: blog_body
 ---
 
 <!-- lang: en -->
 
-This site is maintained by Albert Albala, Montreal-based Drupal developer specializing in automated tests and continuous integration.
+Dcycle is a consulting firm based in Montreal, working remotely with a small number of partners in Canada and abroad.
 
-* [More about me](https://www.albertalbala.com/en.html)
-* [Follow me on LinkedIn](https://www.linkedin.com/in/albertalbala)
-* [My Drupal.org profile](https://www.drupal.org/u/alberto56)
-* [My GitHub profile](https://github.com/alberto56)
-* [Follow me on X (Twitter)](https://x.com/alberto56)
+To get in touch, email [albert@dcycle.com](mailto:albert@dcycle.com) with a few words about your project and timeline.
 
 <!-- lang: fr -->
 
-Ce site est tenu par Albert Albala, de Montréal, spécialiste du développement Drupal, des tests automatisés et de l'intégration continue.
+Dcycle est une société de conseil basée à Montréal, travaillant à distance avec un petit nombre de partenaires au Canada et à l'étranger.
 
-* [En savoir plus sur moi (en anglais)](https://www.albertalbala.com/en.html)
-* [Suivez-moi sur LinkedIn](https://www.linkedin.com/in/albertalbala)
-* [Mon profil Drupal.org](https://www.drupal.org/u/alberto56)
-* [Mon profil GitHub](https://github.com/alberto56)
-* [Suivez-moi sur X (Twitter)](https://x.com/alberto56)
+Pour nous contacter, envoyez un courriel à [albert@dcycle.com](mailto:albert@dcycle.com) avec quelques mots sur votre projet et votre calendrier.
