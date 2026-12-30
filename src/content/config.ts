@@ -15,6 +15,13 @@ const projects = defineCollection({
 
 const path = z.string().startsWith('/');
 
+// Displayed in a badge, for each language: 0 if the text is not made by AI, or an
+// explanation.
+const ai = z.object({
+  en: z.union([z.literal(0), z.string()]),
+  fr: z.union([z.literal(0), z.string()]),
+});
+
 // A section of a page. "structure" is the id of a file in
 // ./src/components/sections; the rest is passed to it (see ./src/lib/sections.js).
 const section = z.object({ structure: z.string() }).passthrough();
@@ -29,6 +36,8 @@ const pages = defineCollection({
     id: z.string(),
     title: translated,
     path: z.object({ fr: path, en: path }),
+    // Only displayed by the section "blog_body".
+    ai: ai.optional(),
     // Addresses on the old blog, which redirect to the page in English.
     redirect_from: z.array(path).default([]),
     sections: z.array(section).default([]),
@@ -75,12 +84,7 @@ const blog = defineCollection({
     image: z.string().optional(),
     // The id of a person in ./src/content/people.
     author: z.string().optional(),
-    // Displayed in a badge, for each language: 0 if the text is not made by AI, or an
-    // explanation.
-    ai: z.object({
-      en: z.union([z.literal(0), z.string()]),
-      fr: z.union([z.literal(0), z.string()]),
-    }).optional(),
+    ai: ai.optional(),
     // Address on the old blog; its last part is used in the new address.
     permalink: path,
     // Other old addresses, which redirect to the post.

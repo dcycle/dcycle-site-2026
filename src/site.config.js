@@ -33,6 +33,9 @@ const blog = {
 const projects = {
   id: 'projects',
 };
+const approach = {
+  id: 'approach',
+};
 const contact = {
   id: 'contact',
   en: {
@@ -50,6 +53,7 @@ const contact = {
 // they are set here (for example for external links).
 export const topMenu = [
   projects,
+  approach,
   blog,
 ];
 
