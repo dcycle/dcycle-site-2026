@@ -1,0 +1,31 @@
+---
+// Like the section "body", but the text looks like that of a blog post: larger
+// and in a narrower column. See ".is-post" in
+// ./src/styles/layout/_blog-post.scss. Use it after a header such as
+// "header_and_breadcrumb". If the page sets "ai", its badge is displayed
+// under the text.
+import AiBadge from '../AiBadge.astro'
+import Body from './Body.astro'
+
+export const id = 'blog_body'
+// The column is centered, as in blog posts, and not aligned with the header.
+export const hasMargins = true
+
+const { page, lang = 'en' } = Astro.props
+---
+
+<div class="media-wrapper">
+  <div class="post-body is-post">
+    <Body page={page} lang={lang} />
+    <AiBadge ai={page.data.ai?.[lang]} lang={lang} />
+  </div>
+</div>
+
+<style>
+  /* This class is only for the style of what it contains. The space above and
+     below is that of the section which contains the text of a blog post. */
+  .media-wrapper {
+    padding: 3rem 0;
+    background: none;
+  }
+</style>
